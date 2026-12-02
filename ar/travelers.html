@@ -6,6 +6,8 @@
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0f1513" media="(prefers-color-scheme: dark)">
 <title>المسافرون · Jisr</title>
 <link rel="stylesheet" href="../static/core/app.css">
+<script>try{var t=localStorage.getItem("jisr-theme");if(t==="dark"||(t!=="light"&&matchMedia("(prefers-color-scheme: dark)").matches))document.documentElement.classList.add("dark")}catch(e){}</script>
+
 
 <link rel="icon" type="image/png" sizes="32x32" href="../static/core/icons/favicon-32.png">
 <link rel="apple-touch-icon" href="../static/core/icons/apple-touch-icon.png">
@@ -73,6 +75,7 @@
         <div class="menu-pop">
           <div class="menu-head"><strong>Boss</strong><span>المدير · Bureau Démo</span></div>
           <form method="post" action="/language/" class="lang-pick"><input type="hidden" name="next" value="/travelers/"><span>اللغة</span><button type="submit" name="language" value="en" lang="en">الإنجليزية</button><button type="submit" name="language" value="fr" lang="fr">الفرنسية</button><button type="submit" name="language" value="ar" class="on" aria-current="true" lang="ar">العربية</button></form>
+          <div class="lang-pick theme-pick" role="group" aria-label="المظهر"><span>المظهر</span><button type="button" data-theme-set="auto">تلقائي</button><button type="button" data-theme-set="light">فاتح</button><button type="button" data-theme-set="dark">داكن</button></div>
           <a href="ledger.html"><svg class="i"><use href="#i-book"/></svg>السجل المالي</a>
           <a href="cash.html"><svg class="i"><use href="#i-wallet"/></svg>عد الصندوق</a>
           <a href="price-list.html"><svg class="i"><use href="#i-tag"/></svg>قائمة الأسعار</a>
@@ -112,87 +115,87 @@
 <section class="flying card" aria-label="مسافرون سيسافرون قريبا">
   <h2><svg class="i sm"><use href="#i-plane"/></svg>يسافرون قريبا</h2>
   <ul>
-    <li><a href="travelers_165.html"><strong>Karim Ziani</strong>
+    <li><a href="travelers_175.html"><strong>Karim Ziani</strong>
       <span>جمعة 4 ديسمبر · Air Algérie, 30 kg</span></a>
-      <a class="btn small ghost" href="trips_new__traveler-165.html">خطط للرحلة</a></li>
+      <a class="btn small ghost" href="trips_new__traveler-175.html">خطط للرحلة</a></li>
   
-    <li><a href="travelers_167.html"><strong>Samir Ouali</strong>
+    <li><a href="travelers_177.html"><strong>Samir Ouali</strong>
       <span>إثنين 7 ديسمبر · بدون بطاقة</span></a>
-      <a class="btn small ghost" href="trips_new__traveler-167.html">خطط للرحلة</a></li>
+      <a class="btn small ghost" href="trips_new__traveler-177.html">خطط للرحلة</a></li>
   
-    <li><a href="travelers_168.html"><strong>Karim Taleb</strong>
+    <li><a href="travelers_178.html"><strong>Karim Taleb</strong>
       <span>أحد 13 ديسمبر · peut prendre des téléphones</span></a>
-      <a class="btn small ghost" href="trips_new__traveler-168.html">خطط للرحلة</a></li>
+      <a class="btn small ghost" href="trips_new__traveler-178.html">خطط للرحلة</a></li>
   </ul>
 </section>
 
 
 <ul class="rows">
   
-  <li><a href="travelers_173.html">
+  <li><a href="travelers_183.html">
     <span class="avatar t">A</span>
     <div class="row-main"><strong>Asma Brahimi</strong>
       <span class="text-bad">البطاقة منتهية</span></div>
     <div class="row-side"><small>لا رحلات</small></div>
   </a></li>
   
-  <li><a href="travelers_171.html">
+  <li><a href="travelers_181.html">
     <span class="avatar t">A</span>
     <div class="row-main"><strong>Asma Brahimi <span class="stars">5★</span></strong>
       <span class="">البطاقة صالحة حتى إبريل 2028</span></div>
     <div class="row-side"><small>رحلتان</small></div>
   </a></li>
   
-  <li><a href="travelers_168.html">
+  <li><a href="travelers_178.html">
     <span class="avatar t">K</span>
     <div class="row-main"><strong>Karim Taleb <span class="stars">5★</span></strong>
       <span class="">البطاقة صالحة حتى فبراير 2028</span><span class="text-ok">يسافر في أحد 13 ديسمبر</span></div>
     <div class="row-side"><small>4 رحلات</small></div>
   </a></li>
   
-  <li><a href="travelers_165.html">
+  <li><a href="travelers_175.html">
     <span class="avatar t">K</span>
     <div class="row-main"><strong>Karim Ziani <span class="stars">3★</span></strong>
       <span class="">البطاقة صالحة حتى فبراير 2027</span><span class="text-ok">يسافر في جمعة 4 ديسمبر</span></div>
     <div class="row-side"><small>3 رحلات</small></div>
   </a></li>
   
-  <li><a href="travelers_169.html">
+  <li><a href="travelers_179.html">
     <span class="avatar t">M</span>
     <div class="row-main"><strong>Meriem Bouzid <span class="stars">5★</span></strong>
       <span class="">البطاقة صالحة حتى مارس 2028</span></div>
     <div class="row-side"><small>رحلة واحدة</small></div>
   </a></li>
   
-  <li><a href="travelers_166.html">
+  <li><a href="travelers_176.html">
     <span class="avatar t">N</span>
     <div class="row-main"><strong>Nour Rahmani <span class="stars">4★</span></strong>
       <span class="">البطاقة صالحة حتى نوفمبر 2027</span></div>
     <div class="row-side"><small>7 رحلات</small></div>
   </a></li>
   
-  <li><a href="travelers_167.html">
+  <li><a href="travelers_177.html">
     <span class="avatar t">S</span>
     <div class="row-main"><strong>Samir Ouali <span class="stars">3★</span></strong>
       <span class="">مسافر عادي · بدون بطاقة</span><span class="text-ok">يسافر في إثنين 7 ديسمبر</span></div>
     <div class="row-side"><small>رحلة واحدة</small></div>
   </a></li>
   
-  <li><a href="travelers_172.html">
+  <li><a href="travelers_182.html">
     <span class="avatar t">S</span>
     <div class="row-main"><strong>Sofiane Hamidi <span class="stars">3★</span></strong>
       <span class="text-warn">تنتهي البطاقة في 11 ديسمبر</span></div>
     <div class="row-side"><small>5 رحلات</small></div>
   </a></li>
   
-  <li><a href="travelers_170.html">
+  <li><a href="travelers_180.html">
     <span class="avatar t">Y</span>
     <div class="row-main"><strong>Yasmine Messaoudi <span class="stars">3★</span></strong>
       <span class="">مسافر عادي · بدون بطاقة</span></div>
     <div class="row-side"><small>7 رحلات</small></div>
   </a></li>
   
-  <li><a href="travelers_174.html">
+  <li><a href="travelers_184.html">
     <span class="avatar t">B</span>
     <div class="row-main"><strong>Bilal Cherif</strong>
       <span class="">البطاقة صالحة حتى أكتوبر 2027</span></div>

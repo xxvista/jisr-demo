@@ -6,6 +6,8 @@
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0f1513" media="(prefers-color-scheme: dark)">
 <title>الدعم · Jisr</title>
 <link rel="stylesheet" href="../static/core/app.css">
+<script>try{var t=localStorage.getItem("jisr-theme");if(t==="dark"||(t!=="light"&&matchMedia("(prefers-color-scheme: dark)").matches))document.documentElement.classList.add("dark")}catch(e){}</script>
+
 
 <link rel="icon" type="image/png" sizes="32x32" href="../static/core/icons/favicon-32.png">
 <link rel="apple-touch-icon" href="../static/core/icons/apple-touch-icon.png">
@@ -73,6 +75,7 @@
         <div class="menu-pop">
           <div class="menu-head"><strong>Boss</strong><span>المدير · Bureau Démo</span></div>
           <form method="post" action="/language/" class="lang-pick"><input type="hidden" name="next" value="/support/"><span>اللغة</span><button type="submit" name="language" value="en" lang="en">الإنجليزية</button><button type="submit" name="language" value="fr" lang="fr">الفرنسية</button><button type="submit" name="language" value="ar" class="on" aria-current="true" lang="ar">العربية</button></form>
+          <div class="lang-pick theme-pick" role="group" aria-label="المظهر"><span>المظهر</span><button type="button" data-theme-set="auto">تلقائي</button><button type="button" data-theme-set="light">فاتح</button><button type="button" data-theme-set="dark">داكن</button></div>
           <a href="ledger.html"><svg class="i"><use href="#i-book"/></svg>السجل المالي</a>
           <a href="cash.html"><svg class="i"><use href="#i-wallet"/></svg>عد الصندوق</a>
           <a href="price-list.html"><svg class="i"><use href="#i-tag"/></svg>قائمة الأسعار</a>
@@ -106,14 +109,14 @@
 <h1>الدعم</h1>
 <p class="lead">هناك مشكلة؟ أرسل هذه الصفحة إلى دعم جسر: فيها ما يحتاجونه. لا توجد فيها بيانات الزبائن.</p>
 <div class="actions wrap">
-  <a class="btn" href="https://wa.me/?text=Jisr%20-%20%D8%A7%D9%84%D8%AF%D8%B9%D9%85%0A%0A%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1%20Jisr%3A%201.0%0A%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8%3A%20Bureau%20D%C3%A9mo%0A%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%3A%20%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1%202%2C%202026%2C%204%3A11%20%D9%85%0A%D8%A7%D9%84%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%D9%83%3A%20-%0A%D8%A7%D9%84%D8%B5%D9%88%D8%B1%3A%20318%0A%D9%81%D9%8A%20%D9%87%D8%B0%D8%A7%20%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8%3A%204%20%D8%AD%D8%B3%D8%A7%D8%A8%D8%A7%D8%AA%D8%8C%2045%20%D8%B2%D8%A8%D8%A7%D8%A6%D9%86%D8%8C%20241%20%D8%B7%D8%B1%D9%88%D8%AF%D8%8C%2030%20%D8%B1%D8%AD%D9%84%D8%A7%D8%AA%0A%D9%87%D8%B0%D8%A7%20%D8%A7%D9%84%D9%85%D8%AA%D8%B5%D9%81%D8%AD%3A%20%0A%0A%D9%84%D8%A7%20%D8%AA%D9%88%D8%AC%D8%AF%20%D8%A3%D8%AE%D8%B7%D8%A7%D8%A1%20%D9%85%D8%B3%D8%AC%D9%84%D8%A9." target="_blank" rel="noopener"><svg class="i"><use href="#i-phone"/></svg>أرسل عبر واتساب</a>
+  <a class="btn" href="https://wa.me/?text=Jisr%20-%20%D8%A7%D9%84%D8%AF%D8%B9%D9%85%0A%0A%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1%20Jisr%3A%201.0%0A%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8%3A%20Bureau%20D%C3%A9mo%0A%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%3A%20%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1%202%2C%202026%2C%204%3A23%20%D9%85%0A%D8%A7%D9%84%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%D9%83%3A%20-%0A%D8%A7%D9%84%D8%B5%D9%88%D8%B1%3A%20318%0A%D9%81%D9%8A%20%D9%87%D8%B0%D8%A7%20%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8%3A%204%20%D8%AD%D8%B3%D8%A7%D8%A8%D8%A7%D8%AA%D8%8C%2045%20%D8%B2%D8%A8%D8%A7%D8%A6%D9%86%D8%8C%20241%20%D8%B7%D8%B1%D9%88%D8%AF%D8%8C%2030%20%D8%B1%D8%AD%D9%84%D8%A7%D8%AA%0A%D9%87%D8%B0%D8%A7%20%D8%A7%D9%84%D9%85%D8%AA%D8%B5%D9%81%D8%AD%3A%20%0A%0A%D9%84%D8%A7%20%D8%AA%D9%88%D8%AC%D8%AF%20%D8%A3%D8%AE%D8%B7%D8%A7%D8%A1%20%D9%85%D8%B3%D8%AC%D9%84%D8%A9." target="_blank" rel="noopener"><svg class="i"><use href="#i-phone"/></svg>أرسل عبر واتساب</a>
   <button class="btn ghost" type="button" data-copy="#support-text" data-copied="تم النسخ."><svg class="i"><use href="#i-clipboard"/></svg>نسخ</button>
 </div>
 <textarea id="support-text" readonly hidden aria-hidden="true">Jisr - الدعم
 
 إصدار Jisr: 1.0
 المكتب: Bureau Démo
-التاريخ: ديسمبر 2, 2026, 4:11 م
+التاريخ: ديسمبر 2, 2026, 4:23 م
 الاشتراك: -
 الصور: 318
 في هذا المكتب: 4 حسابات، 45 زبائن، 241 طرود، 30 رحلات
@@ -127,7 +130,7 @@
   
     <li class="line"><div class="line-main"><span>المكتب</span><strong dir="auto">Bureau Démo</strong></div></li>
   
-    <li class="line"><div class="line-main"><span>التاريخ</span><strong dir="auto">ديسمبر 2, 2026, 4:11 م</strong></div></li>
+    <li class="line"><div class="line-main"><span>التاريخ</span><strong dir="auto">ديسمبر 2, 2026, 4:23 م</strong></div></li>
   
     <li class="line"><div class="line-main"><span>الاشتراك</span><strong dir="auto">-</strong></div></li>
   

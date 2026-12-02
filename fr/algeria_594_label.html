@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Étiquettes des sacs · Khadidja Haddad (Batna)</title>
+<link rel="stylesheet" href="../static/core/app.css">
+</head>
+<body class="labels-page size-a4">
+<nav class="page-nav noprint">
+  <a class="btn ghost" href="algeria_594.html">←</a>
+  <button class="btn" onclick="window.print()">Imprimer</button>
+  <span class="lang-switch">
+    <a href="?size=a4" class="on">Feuille A4</a>
+    <a href="?size=a6">Imprimante d'étiquettes 10×15</a>
+  </span>
+</nav>
+<p class="help noprint">Une étiquette par client : collez-la sur le sac avec ses produits. Scanner le QR code ouvre sa remise.</p>
+<main class="labels">
+
+  <article class="bag-label" style="--label: #0f6b5c">
+    <div class="bag-office"><span class="jisr-mark" aria-hidden="true"></span><strong>Bureau Démo</strong></div>
+    <header>
+      <div>
+        <strong class="bag-name">Khadidja Haddad (Batna)</strong>
+        <span class="bag-code" dir="ltr">C032</span>
+        <span dir="ltr">0688 74 87 75</span>
+        
+      </div>
+      <div class="bag-qr" data-qr="http://localhost/algeria/594/" role="img" aria-label="QR"></div>
+    </header>
+<div class="demo-banner visitor-demo" role="status">Démo : données inventées, rien n'est enregistré.</div>
+    <p class="bag-trip">Voyage n°389 · Nour Rahmani · 7 Aoû</p>
+    <table class="bag-items">
+      <thead><tr><th>Produit</th><th class="num">Pièces</th><th class="num">kg</th></tr></thead>
+      <tbody><tr><td>Lunettes de soleil<small dir="ltr">YT306484140843</small></td><td class="num">2</td><td class="num">0.1</td></tr><tr><td>Enceinte Bluetooth<small dir="ltr">YT306484140843</small></td><td class="num">5</td><td class="num">2.4</td></tr></tbody>
+      <tfoot><tr><td>1 colis</td><td class="num">7</td><td class="num">2.5</td></tr></tfoot>
+    </table>
+  </article>
+
+</main>
+<script src="../static/core/vendor/zxing-0.21.3.min.js"></script>
+<script>
+// QR codes as SVG (sharp when printed)
+document.querySelectorAll("[data-qr]").forEach(function (box) {
+  if (window.ZXing) box.appendChild(new ZXing.BrowserQRCodeSvgWriter().write(box.dataset.qr, 96, 96));
+});
+</script>
+<script src="../static/demo.js" data-lang="fr"></script></body>
+</html>

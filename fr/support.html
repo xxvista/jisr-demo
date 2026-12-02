@@ -6,6 +6,8 @@
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0f1513" media="(prefers-color-scheme: dark)">
 <title>Assistance · Jisr</title>
 <link rel="stylesheet" href="../static/core/app.css">
+<script>try{var t=localStorage.getItem("jisr-theme");if(t==="dark"||(t!=="light"&&matchMedia("(prefers-color-scheme: dark)").matches))document.documentElement.classList.add("dark")}catch(e){}</script>
+
 
 <link rel="icon" type="image/png" sizes="32x32" href="../static/core/icons/favicon-32.png">
 <link rel="apple-touch-icon" href="../static/core/icons/apple-touch-icon.png">
@@ -73,6 +75,7 @@
         <div class="menu-pop">
           <div class="menu-head"><strong>Boss</strong><span>Patron · Bureau Démo</span></div>
           <form method="post" action="/language/" class="lang-pick"><input type="hidden" name="next" value="/support/"><span>Langue</span><button type="submit" name="language" value="en" lang="en">Anglais</button><button type="submit" name="language" value="fr" class="on" aria-current="true" lang="fr">Français</button><button type="submit" name="language" value="ar" lang="ar">العربية</button></form>
+          <div class="lang-pick theme-pick" role="group" aria-label="Thème"><span>Thème</span><button type="button" data-theme-set="auto">Auto</button><button type="button" data-theme-set="light">Clair</button><button type="button" data-theme-set="dark">Sombre</button></div>
           <a href="ledger.html"><svg class="i"><use href="#i-book"/></svg>Registre</a>
           <a href="cash.html"><svg class="i"><use href="#i-wallet"/></svg>Comptage de caisse</a>
           <a href="price-list.html"><svg class="i"><use href="#i-tag"/></svg>Liste de prix</a>
@@ -106,14 +109,14 @@
 <h1>Assistance</h1>
 <p class="lead">Un problème ? Envoyez cette page au support Jisr : elle contient ce dont il a besoin. Aucune donnée client n'y figure.</p>
 <div class="actions wrap">
-  <a class="btn" href="https://wa.me/?text=Jisr%20-%20Assistance%0A%0AVersion%20de%20Jisr%3A%201.0%0ABureau%3A%20Bureau%20D%C3%A9mo%0ADate%3A%202%20d%C3%A9cembre%202026%2016%3A10%0AAbonnement%3A%20-%0APhotos%3A%20318%0ADans%20ce%20bureau%3A%204%20comptes%2C%2045%20clients%2C%20241%20colis%2C%2030%20voyages%0ACe%20navigateur%3A%20%0A%0AAucune%20erreur%20enregistr%C3%A9e." target="_blank" rel="noopener"><svg class="i"><use href="#i-phone"/></svg>Envoyer sur WhatsApp</a>
+  <a class="btn" href="https://wa.me/?text=Jisr%20-%20Assistance%0A%0AVersion%20de%20Jisr%3A%201.0%0ABureau%3A%20Bureau%20D%C3%A9mo%0ADate%3A%202%20d%C3%A9cembre%202026%2016%3A22%0AAbonnement%3A%20-%0APhotos%3A%20318%0ADans%20ce%20bureau%3A%204%20comptes%2C%2045%20clients%2C%20241%20colis%2C%2030%20voyages%0ACe%20navigateur%3A%20%0A%0AAucune%20erreur%20enregistr%C3%A9e." target="_blank" rel="noopener"><svg class="i"><use href="#i-phone"/></svg>Envoyer sur WhatsApp</a>
   <button class="btn ghost" type="button" data-copy="#support-text" data-copied="Copié."><svg class="i"><use href="#i-clipboard"/></svg>Copier</button>
 </div>
 <textarea id="support-text" readonly hidden aria-hidden="true">Jisr - Assistance
 
 Version de Jisr: 1.0
 Bureau: Bureau Démo
-Date: 2 décembre 2026 16:10
+Date: 2 décembre 2026 16:22
 Abonnement: -
 Photos: 318
 Dans ce bureau: 4 comptes, 45 clients, 241 colis, 30 voyages
@@ -127,7 +130,7 @@ Aucune erreur enregistrée.</textarea>
   
     <li class="line"><div class="line-main"><span>Bureau</span><strong dir="auto">Bureau Démo</strong></div></li>
   
-    <li class="line"><div class="line-main"><span>Date</span><strong dir="auto">2 décembre 2026 16:10</strong></div></li>
+    <li class="line"><div class="line-main"><span>Date</span><strong dir="auto">2 décembre 2026 16:22</strong></div></li>
   
     <li class="line"><div class="line-main"><span>Abonnement</span><strong dir="auto">-</strong></div></li>
   

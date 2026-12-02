@@ -6,6 +6,8 @@
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0f1513" media="(prefers-color-scheme: dark)">
 <title>Home · Jisr</title>
 <link rel="stylesheet" href="../static/core/app.css">
+<script>try{var t=localStorage.getItem("jisr-theme");if(t==="dark"||(t!=="light"&&matchMedia("(prefers-color-scheme: dark)").matches))document.documentElement.classList.add("dark")}catch(e){}</script>
+
 
 <link rel="icon" type="image/png" sizes="32x32" href="../static/core/icons/favicon-32.png">
 <link rel="apple-touch-icon" href="../static/core/icons/apple-touch-icon.png">
@@ -73,6 +75,7 @@
         <div class="menu-pop">
           <div class="menu-head"><strong>Boss</strong><span>Boss · Bureau Démo</span></div>
           <form method="post" action="/language/" class="lang-pick"><input type="hidden" name="next" value="/"><span>Language</span><button type="submit" name="language" value="en" class="on" aria-current="true" lang="en">English</button><button type="submit" name="language" value="fr" lang="fr">Français</button><button type="submit" name="language" value="ar" lang="ar">العربية</button></form>
+          <div class="lang-pick theme-pick" role="group" aria-label="Theme"><span>Theme</span><button type="button" data-theme-set="auto">Automatic</button><button type="button" data-theme-set="light">Light</button><button type="button" data-theme-set="dark">Dark</button></div>
           <a href="ledger.html"><svg class="i"><use href="#i-book"/></svg>Ledger</a>
           <a href="cash.html"><svg class="i"><use href="#i-wallet"/></svg>Cash count</a>
           <a href="price-list.html"><svg class="i"><use href="#i-tag"/></svg>Price list</a>
@@ -120,7 +123,7 @@
 
 <div class="home-layout">
 
-<a class="next-card bad" href="parcels_3441.html">
+<a class="next-card bad" href="parcels_3682.html">
   <span class="next-label">Do this next</span>
   <strong>Parcel SF312889233395: not as ordered (1 difference)</strong>
   <span class="btn small">Open<svg class="i sm"><use href="#i-next"/></svg></span>
@@ -180,16 +183,16 @@
     </li>
   
     <li class="bad">
-      <a href="parcels_3445.html">
+      <a href="parcels_3686.html">
         <span class="dot"><svg class="i"><use href="#i-alert"/></svg></span>
         <span>Parcel SF970937702543: not as ordered (1 difference)</span>
       </a>
     </li>
   
     <li class="warn">
-      <a href="handovers_337.html">
+      <a href="handovers_367.html">
         <span class="dot"><svg class="i"><use href="#i-clipboard"/></svg></span>
-        <span>Trip #337 arrived: enter received quantities</span>
+        <span>Trip #367 arrived: enter received quantities</span>
       </a>
     </li>
   
@@ -201,16 +204,16 @@
     </li>
   
     <li class="bad">
-      <a href="parcels_3455.html">
+      <a href="parcels_3696.html">
         <span class="dot"><svg class="i"><use href="#i-alert"/></svg></span>
         <span>Parcel SF473692281277: problem / seized / returned</span>
       </a>
     </li>
   
     <li class="warn">
-      <a href="trips_337_arrival.html">
+      <a href="trips_367_arrival.html">
         <span class="dot"><svg class="i"><use href="#i-alert"/></svg></span>
-        <span>Trip #337: 1 product at customs for 5+ days</span>
+        <span>Trip #367: 1 product at customs for 5+ days</span>
       </a>
     </li>
   
@@ -226,9 +229,9 @@
   <ul class="today-list">
     
     
-    <li><a href="handovers_333.html"><span class="ico-tile info"><svg class="i"><use href="#i-plane"/></svg></span>
-      <div class="row-main"><strong>Sofiane Hamidi flies today</strong><span>#333 Saudia SV313</span></div></a></li>
-    <li><a href="customers_536.html"><span class="ico-tile"><svg class="i"><use href="#i-check"/></svg></span>
+    <li><a href="handovers_363.html"><span class="ico-tile info"><svg class="i"><use href="#i-plane"/></svg></span>
+      <div class="row-main"><strong>Sofiane Hamidi flies today</strong><span>#363 Saudia SV313</span></div></a></li>
+    <li><a href="customers_581.html"><span class="ico-tile"><svg class="i"><use href="#i-check"/></svg></span>
       <div class="row-main"><strong>11 customers collected</strong>
       <span>Amina Benali (Constantine), Amina Taleb (Constantine), Ayoub Benali (Annaba), Houda Ouali (Tizi Ouzou) +7</span></div></a></li>
     <li><a href="ledger__today-1.html"><span class="ico-tile"><svg class="i"><use href="#i-wallet"/></svg></span>
@@ -243,45 +246,45 @@
   
   <ul class="rows">
     
-    <li><a href="trips_330.html">
+    <li><a href="trips_360.html">
       <span class="lead-icon"><svg class="i"><use href="#i-plane"/></svg></span>
       <div class="row-main"><strong>Nour Rahmani</strong>
-        <span>#330 · 9 Dec · 11 products · 34.9 kg</span></div>
+        <span>#360 · 9 Dec · 11 products · 34.9 kg</span></div>
       <div class="row-side"><span class="pill s-planned">Packing</span><small>243,531 DA</small></div>
     </a></li>
     
-    <li><a href="trips_331.html">
+    <li><a href="trips_361.html">
       <span class="lead-icon"><svg class="i"><use href="#i-plane"/></svg></span>
       <div class="row-main"><strong>Karim Taleb</strong>
-        <span>#331 · 6 Dec · 8 products · 27.2 kg</span></div>
+        <span>#361 · 6 Dec · 8 products · 27.2 kg</span></div>
       <div class="row-side"><span class="pill s-planned">Packing</span><small>74,150 DA</small></div>
     </a></li>
     
-    <li><a href="trips_332.html">
+    <li><a href="trips_362.html">
       <span class="lead-icon"><svg class="i"><use href="#i-plane"/></svg></span>
       <div class="row-main"><strong>Sofiane Hamidi</strong>
-        <span>#332 · 4 Dec · 13 products · 43.8 kg</span></div>
+        <span>#362 · 4 Dec · 13 products · 43.8 kg</span></div>
       <div class="row-side"><span class="pill s-planned">Packing</span><small>105,680 DA</small></div>
     </a></li>
     
-    <li><a href="handovers_333.html">
+    <li><a href="handovers_363.html">
       <span class="lead-icon"><svg class="i"><use href="#i-plane"/></svg></span>
       <div class="row-main"><strong>Sofiane Hamidi</strong>
-        <span>#333 · 2 Dec · 16 products · 38.6 kg</span></div>
+        <span>#363 · 2 Dec · 16 products · 38.6 kg</span></div>
       <div class="row-side"><span class="pill s-handed">With traveler</span><small>207,364 DA</small></div>
     </a></li>
     
-    <li><a href="handovers_334.html">
+    <li><a href="handovers_364.html">
       <span class="lead-icon"><svg class="i"><use href="#i-plane"/></svg></span>
       <div class="row-main"><strong>Karim Taleb</strong>
-        <span>#334 · 1 Dec · 24 products · 62.0 kg</span></div>
+        <span>#364 · 1 Dec · 24 products · 62.0 kg</span></div>
       <div class="row-side"><span class="pill s-problem">Problem</span><small>311,497 DA</small></div>
     </a></li>
     
-    <li><a href="handovers_335.html">
+    <li><a href="handovers_365.html">
       <span class="lead-icon"><svg class="i"><use href="#i-plane"/></svg></span>
       <div class="row-main"><strong>Nour Rahmani</strong>
-        <span>#335 · 30 Nov · 9 products · 38.0 kg</span></div>
+        <span>#365 · 30 Nov · 9 products · 38.0 kg</span></div>
       <div class="row-side"><span class="pill s-flown">Flown</span><small>142,123 DA</small></div>
     </a></li>
     
@@ -294,37 +297,37 @@
   <div class="section-head"><h2>To hand out <span class="muted">21</span></h2><a href="algeria.html">All<svg class="i sm"><use href="#i-next"/></svg></a></div>
   <ul class="rows">
     
-    <li><a href="algeria_549.html">
+    <li><a href="algeria_594.html">
       <span class="avatar">K</span>
       <div class="row-main"><strong>Khadidja Haddad (Batna)</strong><span>C032 &middot; 1 parcel at the office</span></div>
       <div class="row-side"><span class="pill s-arrived">Hand out</span></div>
     </a></li>
     
-    <li><a href="algeria_533.html">
+    <li><a href="algeria_578.html">
       <span class="avatar">A</span>
       <div class="row-main"><strong>Ayoub Saidi (Oran)</strong><span>C016 &middot; 2 parcels at the office</span></div>
       <div class="row-side"><span class="pill s-arrived">Hand out</span></div>
     </a></li>
     
-    <li><a href="algeria_562.html">
+    <li><a href="algeria_607.html">
       <span class="avatar">A</span>
       <div class="row-main"><strong>Amina Meziane (Constantine)</strong><span>C045 &middot; 2 parcels at the office</span></div>
       <div class="row-side"><span class="pill s-arrived">Hand out</span></div>
     </a></li>
     
-    <li><a href="algeria_538.html">
+    <li><a href="algeria_583.html">
       <span class="avatar">N</span>
       <div class="row-main"><strong>Nour Cherif (Constantine)</strong><span>C021 &middot; 2 parcels at the office</span></div>
       <div class="row-side"><span class="pill s-arrived">Hand out</span></div>
     </a></li>
     
-    <li><a href="algeria_544.html">
+    <li><a href="algeria_589.html">
       <span class="avatar">A</span>
       <div class="row-main"><strong>Asma Mansouri (Béjaïa)</strong><span>C027 &middot; 1 parcel at the office</span></div>
       <div class="row-side"><span class="pill s-arrived">Hand out</span></div>
     </a></li>
     
-    <li><a href="algeria_543.html">
+    <li><a href="algeria_588.html">
       <span class="avatar">I</span>
       <div class="row-main"><strong>Imane Belkacem (El Eulma)</strong><span>C026 &middot; 2 parcels at the office</span></div>
       <div class="row-side"><span class="pill s-arrived">Hand out</span></div>
@@ -340,37 +343,37 @@
   
   <ul class="rows">
     
-    <li><a href="parcels_3441.html">
+    <li><a href="parcels_3682.html">
       <span class="lead-icon"><svg class="i"><use href="#i-box"/></svg></span>
       <div class="row-main"><strong>SF312889233395</strong><span>Islam Kaci (Oran) (C002) · 1 day</span></div>
       <div class="row-side"><span class="pill s-stored">In storage</span></div>
     </a></li>
     
-    <li><a href="parcels_3215.html">
+    <li><a href="parcels_3456.html">
       <span class="lead-icon"><svg class="i"><use href="#i-box"/></svg></span>
       <div class="row-main"><strong>YT243278191631</strong><span>Islam Mansouri (Tizi Ouzou) (C034) · 1 day</span></div>
       <div class="row-side"><span class="pill s-checked">Checked</span></div>
     </a></li>
     
-    <li><a href="parcels_3220.html">
+    <li><a href="parcels_3461.html">
       <span class="lead-icon"><svg class="i"><use href="#i-box"/></svg></span>
       <div class="row-main"><strong>ZTO261468445814</strong><span>Yasmine Saidi (Blida) (C043) · 3 days</span></div>
       <div class="row-side"><span class="pill s-checked">Checked</span></div>
     </a></li>
     
-    <li><a href="parcels_3217.html">
+    <li><a href="parcels_3458.html">
       <span class="lead-icon"><svg class="i"><use href="#i-box"/></svg></span>
       <div class="row-main"><strong>JT431737540268</strong><span>Riad Ziani (Alger) (C042) · 3 days</span></div>
       <div class="row-side"><span class="pill s-checked">Checked</span></div>
     </a></li>
     
-    <li><a href="parcels_3428.html">
+    <li><a href="parcels_3669.html">
       <span class="lead-icon"><svg class="i"><use href="#i-box"/></svg></span>
       <div class="row-main"><strong>ZTO832078711782</strong><span>Islam Mansouri (Tizi Ouzou) (C034) · 4 days</span></div>
       <div class="row-side"><span class="pill s-checked">Checked</span></div>
     </a></li>
     
-    <li><a href="parcels_3225.html">
+    <li><a href="parcels_3466.html">
       <span class="lead-icon"><svg class="i"><use href="#i-box"/></svg></span>
       <div class="row-main"><strong>YT399339488972</strong><span>Imane Belkacem (El Eulma) (C026) · 4 days</span></div>
       <div class="row-side"><span class="pill s-checked">Checked</span></div>
@@ -391,32 +394,32 @@
     <li class="day-head">Today</li>
     <li><time datetime="2026-12-02T16:08:00+01:00">16:08</time>
       <div><strong>Alg</strong> Delivered (Delivery company)
-        <a href="parcels_3362.html">YT162696391990</a></div></li>
+        <a href="parcels_3603.html">YT162696391990</a></div></li>
     
     
     <li><time datetime="2026-12-02T16:03:00+01:00">16:03</time>
       <div><strong>Boss</strong> Trip created for Sofiane Hamidi
-        <a href="handovers_332.html">trip #332</a></div></li>
+        <a href="handovers_362.html">trip #362</a></div></li>
     
     
     <li><time datetime="2026-12-02T15:48:00+01:00">15:48</time>
       <div><strong>Staff</strong> Handed to Sofiane Hamidi
-        <a href="handovers_333.html">trip #333</a></div></li>
+        <a href="handovers_363.html">trip #363</a></div></li>
     
     
     <li><time datetime="2026-12-02T15:28:00+01:00">15:28</time>
       <div><strong>Boss</strong> Trip created for Karim Taleb
-        <a href="handovers_331.html">trip #331</a></div></li>
+        <a href="handovers_361.html">trip #361</a></div></li>
     
     
-    <li><time datetime="2026-12-02T14:01:51.014573+01:00">14:01</time>
+    <li><time datetime="2026-12-02T14:13:56.822995+01:00">14:13</time>
       <div><strong>Alg</strong> Delivered (Picked up at the office)
-        <a href="parcels_3277.html">JT981934577532</a></div></li>
+        <a href="parcels_3518.html">JT981934577532</a></div></li>
     
     
-    <li><time datetime="2026-12-02T13:36:49.877785+01:00">13:36</time>
+    <li><time datetime="2026-12-02T13:48:55.448399+01:00">13:48</time>
       <div><strong>Boss</strong> Trip created for Nour Rahmani
-        <a href="handovers_330.html">trip #330</a></div></li>
+        <a href="handovers_360.html">trip #360</a></div></li>
     
   </ol>
 </details>

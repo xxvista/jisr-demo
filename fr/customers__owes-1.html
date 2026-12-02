@@ -6,6 +6,8 @@
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0f1513" media="(prefers-color-scheme: dark)">
 <title>Clients · Jisr</title>
 <link rel="stylesheet" href="../static/core/app.css">
+<script>try{var t=localStorage.getItem("jisr-theme");if(t==="dark"||(t!=="light"&&matchMedia("(prefers-color-scheme: dark)").matches))document.documentElement.classList.add("dark")}catch(e){}</script>
+
 
 <link rel="icon" type="image/png" sizes="32x32" href="../static/core/icons/favicon-32.png">
 <link rel="apple-touch-icon" href="../static/core/icons/apple-touch-icon.png">
@@ -73,6 +75,7 @@
         <div class="menu-pop">
           <div class="menu-head"><strong>Boss</strong><span>Patron · Bureau Démo</span></div>
           <form method="post" action="/language/" class="lang-pick"><input type="hidden" name="next" value="/customers/?owes=1"><span>Langue</span><button type="submit" name="language" value="en" lang="en">Anglais</button><button type="submit" name="language" value="fr" class="on" aria-current="true" lang="fr">Français</button><button type="submit" name="language" value="ar" lang="ar">العربية</button></form>
+          <div class="lang-pick theme-pick" role="group" aria-label="Thème"><span>Thème</span><button type="button" data-theme-set="auto">Auto</button><button type="button" data-theme-set="light">Clair</button><button type="button" data-theme-set="dark">Sombre</button></div>
           <a href="ledger.html"><svg class="i"><use href="#i-book"/></svg>Registre</a>
           <a href="cash.html"><svg class="i"><use href="#i-wallet"/></svg>Comptage de caisse</a>
           <a href="price-list.html"><svg class="i"><use href="#i-tag"/></svg>Liste de prix</a>
@@ -125,187 +128,187 @@
     <span class="avatar">I</span>
     <div class="row-main"><strong>Imane Belkacem (El Eulma)</strong><span class="c-sub"><span class="c-code">C026</span><i class="dot"> &middot; </i><span class="c-phone" dir="ltr">0770 94 54 29</span></span></div>
     <div class="row-side"><strong class="text-bad">422,800 DA</strong><small>6 colis</small><span class="pill s-checked">1 en Chine</span></div>
-  </a><div class="row-actions"><a class="btn ghost small" href="https://wa.me/213770945429?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Imane%20Belkacem%D8%8C%20%D8%A8%D9%82%D9%8A%20%D8%B9%D9%84%D9%8A%D9%83%20422%2C800%20%D8%AF%D8%AC%20%D9%84%D8%B7%D8%B1%D9%88%D8%AF%D9%83.%20%D9%8A%D8%B1%D8%AC%D9%89%20%D8%A7%D9%84%D9%85%D8%B1%D9%88%D8%B1%20%D8%A8%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8%20%D8%A3%D9%88%20%D8%A7%D9%84%D8%AF%D9%81%D8%B9%20%D8%B9%D8%A8%D8%B1%20%D8%A8%D8%B1%D9%8A%D8%AF%D9%8A%20%D9%85%D9%88%D8%A8.%0A%D8%AA%D8%A7%D8%A8%D8%B9%20%D8%B7%D8%B1%D9%88%D8%AF%D9%83%3A%20http%3A//localhost/t/zjBQNdYUoDT7ofN9fbHJF5WV/" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>Rappeler</a>
+  </a><div class="row-actions"><a class="btn ghost small" href="https://wa.me/213770945429?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Imane%20Belkacem%D8%8C%20%D8%A8%D9%82%D9%8A%20%D8%B9%D9%84%D9%8A%D9%83%20422%2C800%20%D8%AF%D8%AC%20%D9%84%D8%B7%D8%B1%D9%88%D8%AF%D9%83.%20%D9%8A%D8%B1%D8%AC%D9%89%20%D8%A7%D9%84%D9%85%D8%B1%D9%88%D8%B1%20%D8%A8%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8%20%D8%A3%D9%88%20%D8%A7%D9%84%D8%AF%D9%81%D8%B9%20%D8%B9%D8%A8%D8%B1%20%D8%A8%D8%B1%D9%8A%D8%AF%D9%8A%20%D9%85%D9%88%D8%A8.%0A%D8%AA%D8%A7%D8%A8%D8%B9%20%D8%B7%D8%B1%D9%88%D8%AF%D9%83%3A%20http%3A//localhost/t/-QiV107C4Tk7kzk1qbV9KWBN/" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>Rappeler</a>
 </div></li>
   
   <li class="with-actions"><a href="#" data-off>
     <span class="avatar">I</span>
     <div class="row-main"><strong>Islam Mansouri (Tizi Ouzou)</strong><span class="c-sub"><span class="c-code">C034</span><i class="dot"> &middot; </i><span class="c-phone" dir="ltr">0650 19 95 40</span></span></div>
     <div class="row-side"><strong class="text-bad">243,477 DA</strong><small>9 colis</small><span class="pill s-checked">5 en Chine</span></div>
-  </a><div class="row-actions"><a class="btn ghost small" href="https://wa.me/213650199540?text=Bonjour%20Islam%20Mansouri%2C%20il%20vous%20reste%20243%2C477%20DA%20%C3%A0%20payer%20pour%20vos%20colis.%20Merci%20de%20passer%20au%20bureau%20ou%20de%20payer%20par%20BaridiMob.%0ASuivez%20vos%20colis%20%3A%20http%3A//localhost/t/6-KIK8NGa8LCvksaFadsnPYT/" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>WhatsApp</a><button class="btn ghost small wechat" type="button" data-wechat="demo_wx3004" data-text="Bonjour Islam Mansouri, il vous reste 243,477 DA à payer pour vos colis. Merci de passer au bureau ou de payer par BaridiMob.
-Suivez vos colis : http://localhost/t/6-KIK8NGa8LCvksaFadsnPYT/"><svg class="i"><use href="#i-wechat"/></svg>WeChat</button>
+  </a><div class="row-actions"><a class="btn ghost small" href="https://wa.me/213650199540?text=Bonjour%20Islam%20Mansouri%2C%20il%20vous%20reste%20243%2C477%20DA%20%C3%A0%20payer%20pour%20vos%20colis.%20Merci%20de%20passer%20au%20bureau%20ou%20de%20payer%20par%20BaridiMob.%0ASuivez%20vos%20colis%20%3A%20http%3A//localhost/t/5Wtj4usAXvIkX7M9l7BGe-HV/" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>WhatsApp</a><button class="btn ghost small wechat" type="button" data-wechat="demo_wx3004" data-text="Bonjour Islam Mansouri, il vous reste 243,477 DA à payer pour vos colis. Merci de passer au bureau ou de payer par BaridiMob.
+Suivez vos colis : http://localhost/t/5Wtj4usAXvIkX7M9l7BGe-HV/"><svg class="i"><use href="#i-wechat"/></svg>WeChat</button>
 </div></li>
   
   <li class="with-actions"><a href="#" data-off>
     <span class="avatar">R</span>
     <div class="row-main"><strong>Riad Ziani (Alger)</strong><span class="c-sub"><span class="c-code">C042</span><i class="dot"> &middot; </i><span class="c-phone" dir="ltr">0535 49 90 49</span></span></div>
     <div class="row-side"><strong class="text-bad">219,871 DA</strong><small>5 colis</small><span class="pill s-checked">1 en Chine</span></div>
-  </a><div class="row-actions"><a class="btn ghost small" href="https://wa.me/213535499049?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Riad%20Ziani%D8%8C%20%D8%A8%D9%82%D9%8A%20%D8%B9%D9%84%D9%8A%D9%83%20219%2C871%20%D8%AF%D8%AC%20%D9%84%D8%B7%D8%B1%D9%88%D8%AF%D9%83.%20%D9%8A%D8%B1%D8%AC%D9%89%20%D8%A7%D9%84%D9%85%D8%B1%D9%88%D8%B1%20%D8%A8%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8%20%D8%A3%D9%88%20%D8%A7%D9%84%D8%AF%D9%81%D8%B9%20%D8%B9%D8%A8%D8%B1%20%D8%A8%D8%B1%D9%8A%D8%AF%D9%8A%20%D9%85%D9%88%D8%A8.%0A%D8%AA%D8%A7%D8%A8%D8%B9%20%D8%B7%D8%B1%D9%88%D8%AF%D9%83%3A%20http%3A//localhost/t/ImACbaaCKlq8bHS_lA5Mpjgk/" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>Rappeler</a>
+  </a><div class="row-actions"><a class="btn ghost small" href="https://wa.me/213535499049?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Riad%20Ziani%D8%8C%20%D8%A8%D9%82%D9%8A%20%D8%B9%D9%84%D9%8A%D9%83%20219%2C871%20%D8%AF%D8%AC%20%D9%84%D8%B7%D8%B1%D9%88%D8%AF%D9%83.%20%D9%8A%D8%B1%D8%AC%D9%89%20%D8%A7%D9%84%D9%85%D8%B1%D9%88%D8%B1%20%D8%A8%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8%20%D8%A3%D9%88%20%D8%A7%D9%84%D8%AF%D9%81%D8%B9%20%D8%B9%D8%A8%D8%B1%20%D8%A8%D8%B1%D9%8A%D8%AF%D9%8A%20%D9%85%D9%88%D8%A8.%0A%D8%AA%D8%A7%D8%A8%D8%B9%20%D8%B7%D8%B1%D9%88%D8%AF%D9%83%3A%20http%3A//localhost/t/eTwLpzfU2OrMWZS6xwshmYlg/" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>Rappeler</a>
 </div></li>
   
-  <li class="with-actions"><a href="customers_533.html">
+  <li class="with-actions"><a href="customers_578.html">
     <span class="avatar">A</span>
     <div class="row-main"><strong>Ayoub Saidi (Oran)</strong><span class="c-sub"><span class="c-code">C016</span><i class="dot"> &middot; </i><span class="c-phone" dir="ltr">0686 16 23 10</span></span></div>
     <div class="row-side"><strong class="text-bad">175,193 DA</strong><small>9 colis</small></div>
-  </a><div class="row-actions"><a class="btn ghost small" href="https://wa.me/213686162310?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Ayoub%20Saidi%D8%8C%20%D8%A8%D9%82%D9%8A%20%D8%B9%D9%84%D9%8A%D9%83%20175%2C193%20%D8%AF%D8%AC%20%D9%84%D8%B7%D8%B1%D9%88%D8%AF%D9%83.%20%D9%8A%D8%B1%D8%AC%D9%89%20%D8%A7%D9%84%D9%85%D8%B1%D9%88%D8%B1%20%D8%A8%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8%20%D8%A3%D9%88%20%D8%A7%D9%84%D8%AF%D9%81%D8%B9%20%D8%B9%D8%A8%D8%B1%20%D8%A8%D8%B1%D9%8A%D8%AF%D9%8A%20%D9%85%D9%88%D8%A8.%0A%D8%AA%D8%A7%D8%A8%D8%B9%20%D8%B7%D8%B1%D9%88%D8%AF%D9%83%3A%20http%3A//localhost/t/vjTgMioAbgrKGjqS7VZpd3v8/" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>Rappeler</a>
+  </a><div class="row-actions"><a class="btn ghost small" href="https://wa.me/213686162310?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Ayoub%20Saidi%D8%8C%20%D8%A8%D9%82%D9%8A%20%D8%B9%D9%84%D9%8A%D9%83%20175%2C193%20%D8%AF%D8%AC%20%D9%84%D8%B7%D8%B1%D9%88%D8%AF%D9%83.%20%D9%8A%D8%B1%D8%AC%D9%89%20%D8%A7%D9%84%D9%85%D8%B1%D9%88%D8%B1%20%D8%A8%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8%20%D8%A3%D9%88%20%D8%A7%D9%84%D8%AF%D9%81%D8%B9%20%D8%B9%D8%A8%D8%B1%20%D8%A8%D8%B1%D9%8A%D8%AF%D9%8A%20%D9%85%D9%88%D8%A8.%0A%D8%AA%D8%A7%D8%A8%D8%B9%20%D8%B7%D8%B1%D9%88%D8%AF%D9%83%3A%20http%3A//localhost/t/r1zNxOVFY4oDjp-ymmOTrxkh/" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>Rappeler</a>
 </div></li>
   
   <li class="with-actions"><a href="#" data-off>
     <span class="avatar">S</span>
     <div class="row-main"><strong>Sara Bouzid (Constantine)</strong><span class="c-sub"><span class="c-code">C011</span><i class="dot"> &middot; </i><span class="c-phone" dir="ltr">0626 41 60 60</span></span></div>
     <div class="row-side"><strong class="text-bad">158,757 DA</strong><small>6 colis</small></div>
-  </a><div class="row-actions"><a class="btn ghost small" href="https://wa.me/213626416060?text=Hello%20Sara%20Bouzid%2C%20you%20still%20have%20158%2C757%20DA%20to%20pay%20for%20your%20parcels.%20Please%20come%20to%20the%20office%20or%20pay%20by%20BaridiMob.%0AFollow%20your%20parcels%3A%20http%3A//localhost/t/5dECkrgB_3xFLpMXGWqOhr3Z/" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>WhatsApp</a><button class="btn ghost small wechat" type="button" data-wechat="demo_wx7580" data-text="Hello Sara Bouzid, you still have 158,757 DA to pay for your parcels. Please come to the office or pay by BaridiMob.
-Follow your parcels: http://localhost/t/5dECkrgB_3xFLpMXGWqOhr3Z/"><svg class="i"><use href="#i-wechat"/></svg>WeChat</button>
+  </a><div class="row-actions"><a class="btn ghost small" href="https://wa.me/213626416060?text=Hello%20Sara%20Bouzid%2C%20you%20still%20have%20158%2C757%20DA%20to%20pay%20for%20your%20parcels.%20Please%20come%20to%20the%20office%20or%20pay%20by%20BaridiMob.%0AFollow%20your%20parcels%3A%20http%3A//localhost/t/bkRg8Au6oEX5uoicRSNvdIL4/" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>WhatsApp</a><button class="btn ghost small wechat" type="button" data-wechat="demo_wx7580" data-text="Hello Sara Bouzid, you still have 158,757 DA to pay for your parcels. Please come to the office or pay by BaridiMob.
+Follow your parcels: http://localhost/t/bkRg8Au6oEX5uoicRSNvdIL4/"><svg class="i"><use href="#i-wechat"/></svg>WeChat</button>
 </div></li>
   
   <li class="with-actions"><a href="#" data-off>
     <span class="avatar">K</span>
     <div class="row-main"><strong>Khadidja Haddad (Batna)</strong><span class="c-sub"><span class="c-code">C032</span><i class="dot"> &middot; </i><span class="c-phone" dir="ltr">0688 74 87 75</span></span></div>
     <div class="row-side"><strong class="text-bad">88,378 DA</strong><small>9 colis</small></div>
-  </a><div class="row-actions"><a class="btn ghost small" href="https://wa.me/213688748775?text=Bonjour%20Khadidja%20Haddad%2C%20il%20vous%20reste%2088%2C378%20DA%20%C3%A0%20payer%20pour%20vos%20colis.%20Merci%20de%20passer%20au%20bureau%20ou%20de%20payer%20par%20BaridiMob.%0ASuivez%20vos%20colis%20%3A%20http%3A//localhost/t/BJI-qTXqIom5--waT3tquouv/" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>Rappeler</a>
+  </a><div class="row-actions"><a class="btn ghost small" href="https://wa.me/213688748775?text=Bonjour%20Khadidja%20Haddad%2C%20il%20vous%20reste%2088%2C378%20DA%20%C3%A0%20payer%20pour%20vos%20colis.%20Merci%20de%20passer%20au%20bureau%20ou%20de%20payer%20par%20BaridiMob.%0ASuivez%20vos%20colis%20%3A%20http%3A//localhost/t/UDNQUgXskc6XVvXYwmXBfqOM/" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>Rappeler</a>
 </div></li>
   
   <li class="with-actions"><a href="#" data-off>
     <span class="avatar">H</span>
     <div class="row-main"><strong>Houda Ouali (Tizi Ouzou)</strong><span class="c-sub"><span class="c-code">C015</span><i class="dot"> &middot; </i><span class="c-phone" dir="ltr">0661 60 23 71</span></span></div>
     <div class="row-side"><strong class="text-bad">77,881 DA</strong><small>8 colis</small><span class="pill s-checked">2 en Chine</span></div>
-  </a><div class="row-actions"><a class="btn ghost small" href="https://wa.me/213661602371?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Houda%20Ouali%D8%8C%20%D8%A8%D9%82%D9%8A%20%D8%B9%D9%84%D9%8A%D9%83%2077%2C881%20%D8%AF%D8%AC%20%D9%84%D8%B7%D8%B1%D9%88%D8%AF%D9%83.%20%D9%8A%D8%B1%D8%AC%D9%89%20%D8%A7%D9%84%D9%85%D8%B1%D9%88%D8%B1%20%D8%A8%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8%20%D8%A3%D9%88%20%D8%A7%D9%84%D8%AF%D9%81%D8%B9%20%D8%B9%D8%A8%D8%B1%20%D8%A8%D8%B1%D9%8A%D8%AF%D9%8A%20%D9%85%D9%88%D8%A8.%0A%D8%AA%D8%A7%D8%A8%D8%B9%20%D8%B7%D8%B1%D9%88%D8%AF%D9%83%3A%20http%3A//localhost/t/83nvbE7Xdl4LsvwYEpnESVk0/" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>Rappeler</a>
+  </a><div class="row-actions"><a class="btn ghost small" href="https://wa.me/213661602371?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Houda%20Ouali%D8%8C%20%D8%A8%D9%82%D9%8A%20%D8%B9%D9%84%D9%8A%D9%83%2077%2C881%20%D8%AF%D8%AC%20%D9%84%D8%B7%D8%B1%D9%88%D8%AF%D9%83.%20%D9%8A%D8%B1%D8%AC%D9%89%20%D8%A7%D9%84%D9%85%D8%B1%D9%88%D8%B1%20%D8%A8%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8%20%D8%A3%D9%88%20%D8%A7%D9%84%D8%AF%D9%81%D8%B9%20%D8%B9%D8%A8%D8%B1%20%D8%A8%D8%B1%D9%8A%D8%AF%D9%8A%20%D9%85%D9%88%D8%A8.%0A%D8%AA%D8%A7%D8%A8%D8%B9%20%D8%B7%D8%B1%D9%88%D8%AF%D9%83%3A%20http%3A//localhost/t/yIX78pL_2fTnxWSq_Yb3ieTJ/" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>Rappeler</a>
 </div></li>
   
-  <li class="with-actions"><a href="customers_531.html">
+  <li class="with-actions"><a href="customers_576.html">
     <span class="avatar">F</span>
     <div class="row-main"><strong>Fares Messaoudi (El Eulma)</strong><span class="c-sub"><span class="c-code">C014</span><i class="dot"> &middot; </i><span class="c-phone" dir="ltr">0626 98 75 89</span></span></div>
     <div class="row-side"><strong class="text-bad">74,811 DA</strong><small>2 colis</small></div>
-  </a><div class="row-actions"><a class="btn ghost small" href="https://wa.me/213626987589?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Fares%20Messaoudi%D8%8C%20%D8%A8%D9%82%D9%8A%20%D8%B9%D9%84%D9%8A%D9%83%2074%2C811%20%D8%AF%D8%AC%20%D9%84%D8%B7%D8%B1%D9%88%D8%AF%D9%83.%20%D9%8A%D8%B1%D8%AC%D9%89%20%D8%A7%D9%84%D9%85%D8%B1%D9%88%D8%B1%20%D8%A8%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8%20%D8%A3%D9%88%20%D8%A7%D9%84%D8%AF%D9%81%D8%B9%20%D8%B9%D8%A8%D8%B1%20%D8%A8%D8%B1%D9%8A%D8%AF%D9%8A%20%D9%85%D9%88%D8%A8.%0A%D8%AA%D8%A7%D8%A8%D8%B9%20%D8%B7%D8%B1%D9%88%D8%AF%D9%83%3A%20http%3A//localhost/t/UF7xXf3gPBK5B-Ej-8nVUF43/" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>Rappeler</a>
+  </a><div class="row-actions"><a class="btn ghost small" href="https://wa.me/213626987589?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Fares%20Messaoudi%D8%8C%20%D8%A8%D9%82%D9%8A%20%D8%B9%D9%84%D9%8A%D9%83%2074%2C811%20%D8%AF%D8%AC%20%D9%84%D8%B7%D8%B1%D9%88%D8%AF%D9%83.%20%D9%8A%D8%B1%D8%AC%D9%89%20%D8%A7%D9%84%D9%85%D8%B1%D9%88%D8%B1%20%D8%A8%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8%20%D8%A3%D9%88%20%D8%A7%D9%84%D8%AF%D9%81%D8%B9%20%D8%B9%D8%A8%D8%B1%20%D8%A8%D8%B1%D9%8A%D8%AF%D9%8A%20%D9%85%D9%88%D8%A8.%0A%D8%AA%D8%A7%D8%A8%D8%B9%20%D8%B7%D8%B1%D9%88%D8%AF%D9%83%3A%20http%3A//localhost/t/t3zsmmoS4XkGrYRD3hKcT05Q/" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>Rappeler</a>
 </div></li>
   
   <li class="with-actions"><a href="#" data-off>
     <span class="avatar">Y</span>
     <div class="row-main"><strong>Yasmine Saidi (Blida)</strong><span class="c-sub"><span class="c-code">C043</span><i class="dot"> &middot; </i><span class="c-phone" dir="ltr">0612 42 14 11</span></span></div>
     <div class="row-side"><strong class="text-bad">66,924 DA</strong><small>7 colis</small><span class="pill s-checked">2 en Chine</span></div>
-  </a><div class="row-actions"><a class="btn ghost small" href="https://wa.me/213612421411?text=Bonjour%20Yasmine%20Saidi%2C%20il%20vous%20reste%2066%2C924%20DA%20%C3%A0%20payer%20pour%20vos%20colis.%20Merci%20de%20passer%20au%20bureau%20ou%20de%20payer%20par%20BaridiMob.%0ASuivez%20vos%20colis%20%3A%20http%3A//localhost/t/i19yGYgOioo0q3gmJAavdEH1/" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>Rappeler</a>
+  </a><div class="row-actions"><a class="btn ghost small" href="https://wa.me/213612421411?text=Bonjour%20Yasmine%20Saidi%2C%20il%20vous%20reste%2066%2C924%20DA%20%C3%A0%20payer%20pour%20vos%20colis.%20Merci%20de%20passer%20au%20bureau%20ou%20de%20payer%20par%20BaridiMob.%0ASuivez%20vos%20colis%20%3A%20http%3A//localhost/t/w_opvHAj6QtVr0epvs8FkuhO/" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>Rappeler</a>
 </div></li>
   
-  <li class="with-actions"><a href="customers_552.html">
+  <li class="with-actions"><a href="customers_597.html">
     <span class="avatar">D</span>
     <div class="row-main"><strong>Djamel Belkacem (Annaba)</strong><span class="c-sub"><span class="c-code">C035</span><i class="dot"> &middot; </i><span class="c-phone" dir="ltr">0542 27 69 38</span></span></div>
     <div class="row-side"><strong class="text-bad">65,102 DA</strong><small>5 colis</small></div>
-  </a><div class="row-actions"><a class="btn ghost small" href="https://wa.me/213542276938?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Djamel%20Belkacem%D8%8C%20%D8%A8%D9%82%D9%8A%20%D8%B9%D9%84%D9%8A%D9%83%2065%2C102%20%D8%AF%D8%AC%20%D9%84%D8%B7%D8%B1%D9%88%D8%AF%D9%83.%20%D9%8A%D8%B1%D8%AC%D9%89%20%D8%A7%D9%84%D9%85%D8%B1%D9%88%D8%B1%20%D8%A8%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8%20%D8%A3%D9%88%20%D8%A7%D9%84%D8%AF%D9%81%D8%B9%20%D8%B9%D8%A8%D8%B1%20%D8%A8%D8%B1%D9%8A%D8%AF%D9%8A%20%D9%85%D9%88%D8%A8.%0A%D8%AA%D8%A7%D8%A8%D8%B9%20%D8%B7%D8%B1%D9%88%D8%AF%D9%83%3A%20http%3A//localhost/t/5FlHMGiTvK2NmsQE2qvrCLJ3/" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>WhatsApp</a><button class="btn ghost small wechat" type="button" data-wechat="demo_wx4665" data-text="مرحبا Djamel Belkacem، بقي عليك 65,102 دج لطرودك. يرجى المرور بالمكتب أو الدفع عبر بريدي موب.
-تابع طرودك: http://localhost/t/5FlHMGiTvK2NmsQE2qvrCLJ3/"><svg class="i"><use href="#i-wechat"/></svg>WeChat</button>
+  </a><div class="row-actions"><a class="btn ghost small" href="https://wa.me/213542276938?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Djamel%20Belkacem%D8%8C%20%D8%A8%D9%82%D9%8A%20%D8%B9%D9%84%D9%8A%D9%83%2065%2C102%20%D8%AF%D8%AC%20%D9%84%D8%B7%D8%B1%D9%88%D8%AF%D9%83.%20%D9%8A%D8%B1%D8%AC%D9%89%20%D8%A7%D9%84%D9%85%D8%B1%D9%88%D8%B1%20%D8%A8%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8%20%D8%A3%D9%88%20%D8%A7%D9%84%D8%AF%D9%81%D8%B9%20%D8%B9%D8%A8%D8%B1%20%D8%A8%D8%B1%D9%8A%D8%AF%D9%8A%20%D9%85%D9%88%D8%A8.%0A%D8%AA%D8%A7%D8%A8%D8%B9%20%D8%B7%D8%B1%D9%88%D8%AF%D9%83%3A%20http%3A//localhost/t/aBuwgg_OhevaGFiaLJNJb87b/" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>WhatsApp</a><button class="btn ghost small wechat" type="button" data-wechat="demo_wx4665" data-text="مرحبا Djamel Belkacem، بقي عليك 65,102 دج لطرودك. يرجى المرور بالمكتب أو الدفع عبر بريدي موب.
+تابع طرودك: http://localhost/t/aBuwgg_OhevaGFiaLJNJb87b/"><svg class="i"><use href="#i-wechat"/></svg>WeChat</button>
 </div></li>
   
   <li class="with-actions"><a href="#" data-off>
     <span class="avatar">R</span>
     <div class="row-main"><strong>Riad Kaci (Oran)</strong><span class="c-sub"><span class="c-code">C040</span><i class="dot"> &middot; </i><span class="c-phone" dir="ltr">0612 91 21 43</span></span></div>
     <div class="row-side"><strong class="text-bad">55,760 DA</strong><small>3 colis</small><span class="pill s-checked">1 en Chine</span></div>
-  </a><div class="row-actions"><a class="btn ghost small" href="https://wa.me/213612912143?text=Bonjour%20Riad%20Kaci%2C%20il%20vous%20reste%2055%2C760%20DA%20%C3%A0%20payer%20pour%20vos%20colis.%20Merci%20de%20passer%20au%20bureau%20ou%20de%20payer%20par%20BaridiMob.%0ASuivez%20vos%20colis%20%3A%20http%3A//localhost/t/O5p0dHNjIhPwczUGNF_Y0Kea/" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>WhatsApp</a><button class="btn ghost small wechat" type="button" data-wechat="demo_wx2993" data-text="Bonjour Riad Kaci, il vous reste 55,760 DA à payer pour vos colis. Merci de passer au bureau ou de payer par BaridiMob.
-Suivez vos colis : http://localhost/t/O5p0dHNjIhPwczUGNF_Y0Kea/"><svg class="i"><use href="#i-wechat"/></svg>WeChat</button>
+  </a><div class="row-actions"><a class="btn ghost small" href="https://wa.me/213612912143?text=Bonjour%20Riad%20Kaci%2C%20il%20vous%20reste%2055%2C760%20DA%20%C3%A0%20payer%20pour%20vos%20colis.%20Merci%20de%20passer%20au%20bureau%20ou%20de%20payer%20par%20BaridiMob.%0ASuivez%20vos%20colis%20%3A%20http%3A//localhost/t/6nRqeaESNaoTwjvUi7Fd8HCH/" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>WhatsApp</a><button class="btn ghost small wechat" type="button" data-wechat="demo_wx2993" data-text="Bonjour Riad Kaci, il vous reste 55,760 DA à payer pour vos colis. Merci de passer au bureau ou de payer par BaridiMob.
+Suivez vos colis : http://localhost/t/6nRqeaESNaoTwjvUi7Fd8HCH/"><svg class="i"><use href="#i-wechat"/></svg>WeChat</button>
 </div></li>
   
   <li class="with-actions"><a href="#" data-off>
     <span class="avatar">L</span>
     <div class="row-main"><strong>Lina Taleb (Oran)</strong><span class="c-sub"><span class="c-code">C031</span><i class="dot"> &middot; </i><span class="c-phone" dir="ltr">0717 41 34 45</span></span></div>
     <div class="row-side"><strong class="text-bad">52,866 DA</strong><small>10 colis</small><span class="pill s-checked">1 en Chine</span></div>
-  </a><div class="row-actions"><a class="btn ghost small" href="https://wa.me/213717413445?text=Bonjour%20Lina%20Taleb%2C%20il%20vous%20reste%2052%2C866%20DA%20%C3%A0%20payer%20pour%20vos%20colis.%20Merci%20de%20passer%20au%20bureau%20ou%20de%20payer%20par%20BaridiMob.%0ASuivez%20vos%20colis%20%3A%20http%3A//localhost/t/gza7_VcK-KWgbhXgT78SbiP_/" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>Rappeler</a>
+  </a><div class="row-actions"><a class="btn ghost small" href="https://wa.me/213717413445?text=Bonjour%20Lina%20Taleb%2C%20il%20vous%20reste%2052%2C866%20DA%20%C3%A0%20payer%20pour%20vos%20colis.%20Merci%20de%20passer%20au%20bureau%20ou%20de%20payer%20par%20BaridiMob.%0ASuivez%20vos%20colis%20%3A%20http%3A//localhost/t/dHHojks75QNI2oifyEZDlor5/" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>Rappeler</a>
 </div></li>
   
   <li class="with-actions"><a href="#" data-off>
     <span class="avatar">M</span>
     <div class="row-main"><strong>Meriem Meziane (Béjaïa)</strong><span class="c-sub"><span class="c-code">C004</span><i class="dot"> &middot; </i><span class="c-phone" dir="ltr">0733 23 84 83</span></span></div>
     <div class="row-side"><strong class="text-bad">49,522 DA</strong><small>6 colis</small><span class="pill s-checked">1 en Chine</span></div>
-  </a><div class="row-actions"><a class="btn ghost small" href="https://wa.me/213733238483?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Meriem%20Meziane%D8%8C%20%D8%A8%D9%82%D9%8A%20%D8%B9%D9%84%D9%8A%D9%83%2049%2C522%20%D8%AF%D8%AC%20%D9%84%D8%B7%D8%B1%D9%88%D8%AF%D9%83.%20%D9%8A%D8%B1%D8%AC%D9%89%20%D8%A7%D9%84%D9%85%D8%B1%D9%88%D8%B1%20%D8%A8%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8%20%D8%A3%D9%88%20%D8%A7%D9%84%D8%AF%D9%81%D8%B9%20%D8%B9%D8%A8%D8%B1%20%D8%A8%D8%B1%D9%8A%D8%AF%D9%8A%20%D9%85%D9%88%D8%A8.%0A%D8%AA%D8%A7%D8%A8%D8%B9%20%D8%B7%D8%B1%D9%88%D8%AF%D9%83%3A%20http%3A//localhost/t/TmrgVBRvjcoqq9CeKFQSOTH4/" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>Rappeler</a>
+  </a><div class="row-actions"><a class="btn ghost small" href="https://wa.me/213733238483?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Meriem%20Meziane%D8%8C%20%D8%A8%D9%82%D9%8A%20%D8%B9%D9%84%D9%8A%D9%83%2049%2C522%20%D8%AF%D8%AC%20%D9%84%D8%B7%D8%B1%D9%88%D8%AF%D9%83.%20%D9%8A%D8%B1%D8%AC%D9%89%20%D8%A7%D9%84%D9%85%D8%B1%D9%88%D8%B1%20%D8%A8%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8%20%D8%A3%D9%88%20%D8%A7%D9%84%D8%AF%D9%81%D8%B9%20%D8%B9%D8%A8%D8%B1%20%D8%A8%D8%B1%D9%8A%D8%AF%D9%8A%20%D9%85%D9%88%D8%A8.%0A%D8%AA%D8%A7%D8%A8%D8%B9%20%D8%B7%D8%B1%D9%88%D8%AF%D9%83%3A%20http%3A//localhost/t/sUK9N0DLD_K4EKZL5hVrJMfg/" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>Rappeler</a>
 </div></li>
   
   <li class="with-actions"><a href="#" data-off>
     <span class="avatar">K</span>
     <div class="row-main"><strong>Karim Mansouri (Tizi Ouzou)</strong><span class="c-sub"><span class="c-code">C024</span><i class="dot"> &middot; </i><span class="c-phone" dir="ltr">0735 71 32 65</span></span></div>
     <div class="row-side"><strong class="text-bad">42,774 DA</strong><small>4 colis</small></div>
-  </a><div class="row-actions"><a class="btn ghost small" href="https://wa.me/213735713265?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Karim%20Mansouri%D8%8C%20%D8%A8%D9%82%D9%8A%20%D8%B9%D9%84%D9%8A%D9%83%2042%2C774%20%D8%AF%D8%AC%20%D9%84%D8%B7%D8%B1%D9%88%D8%AF%D9%83.%20%D9%8A%D8%B1%D8%AC%D9%89%20%D8%A7%D9%84%D9%85%D8%B1%D9%88%D8%B1%20%D8%A8%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8%20%D8%A3%D9%88%20%D8%A7%D9%84%D8%AF%D9%81%D8%B9%20%D8%B9%D8%A8%D8%B1%20%D8%A8%D8%B1%D9%8A%D8%AF%D9%8A%20%D9%85%D9%88%D8%A8.%0A%D8%AA%D8%A7%D8%A8%D8%B9%20%D8%B7%D8%B1%D9%88%D8%AF%D9%83%3A%20http%3A//localhost/t/_9J58kOlCHNJ6335ILOC1uuL/" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>Rappeler</a>
+  </a><div class="row-actions"><a class="btn ghost small" href="https://wa.me/213735713265?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Karim%20Mansouri%D8%8C%20%D8%A8%D9%82%D9%8A%20%D8%B9%D9%84%D9%8A%D9%83%2042%2C774%20%D8%AF%D8%AC%20%D9%84%D8%B7%D8%B1%D9%88%D8%AF%D9%83.%20%D9%8A%D8%B1%D8%AC%D9%89%20%D8%A7%D9%84%D9%85%D8%B1%D9%88%D8%B1%20%D8%A8%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8%20%D8%A3%D9%88%20%D8%A7%D9%84%D8%AF%D9%81%D8%B9%20%D8%B9%D8%A8%D8%B1%20%D8%A8%D8%B1%D9%8A%D8%AF%D9%8A%20%D9%85%D9%88%D8%A8.%0A%D8%AA%D8%A7%D8%A8%D8%B9%20%D8%B7%D8%B1%D9%88%D8%AF%D9%83%3A%20http%3A//localhost/t/2Ls4L_oWPvSK25q2Vp5_pDdg/" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>Rappeler</a>
 </div></li>
   
   <li class="with-actions"><a href="#" data-off>
     <span class="avatar">H</span>
     <div class="row-main"><strong>Hichem Hamidi (Sétif)</strong><span class="c-sub"><span class="c-code">C039</span><i class="dot"> &middot; </i><span class="c-phone" dir="ltr">0775 83 73 99</span></span></div>
     <div class="row-side"><strong class="text-bad">42,566 DA</strong><small>4 colis</small><span class="pill s-checked">1 en Chine</span></div>
-  </a><div class="row-actions"><a class="btn ghost small" href="https://wa.me/213775837399?text=Bonjour%20Hichem%20Hamidi%2C%20il%20vous%20reste%2042%2C566%20DA%20%C3%A0%20payer%20pour%20vos%20colis.%20Merci%20de%20passer%20au%20bureau%20ou%20de%20payer%20par%20BaridiMob.%0ASuivez%20vos%20colis%20%3A%20http%3A//localhost/t/5nXjHyOQgHa3jiImolyho8tD/" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>Rappeler</a>
+  </a><div class="row-actions"><a class="btn ghost small" href="https://wa.me/213775837399?text=Bonjour%20Hichem%20Hamidi%2C%20il%20vous%20reste%2042%2C566%20DA%20%C3%A0%20payer%20pour%20vos%20colis.%20Merci%20de%20passer%20au%20bureau%20ou%20de%20payer%20par%20BaridiMob.%0ASuivez%20vos%20colis%20%3A%20http%3A//localhost/t/abkZXDMf29jRBA-fo-YDGYE8/" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>Rappeler</a>
 </div></li>
   
-  <li class="with-actions"><a href="customers_524.html">
+  <li class="with-actions"><a href="customers_569.html">
     <span class="avatar">A</span>
     <div class="row-main"><strong>Asma Amrani (Blida)</strong><span class="c-sub"><span class="c-code">C007</span><i class="dot"> &middot; </i><span class="c-phone" dir="ltr">0719 25 75 63</span></span></div>
     <div class="row-side"><strong class="text-bad">36,336 DA</strong><small>2 colis</small></div>
-  </a><div class="row-actions"><a class="btn ghost small" href="https://wa.me/213719257563?text=Bonjour%20Asma%20Amrani%2C%20il%20vous%20reste%2036%2C336%20DA%20%C3%A0%20payer%20pour%20vos%20colis.%20Merci%20de%20passer%20au%20bureau%20ou%20de%20payer%20par%20BaridiMob.%0ASuivez%20vos%20colis%20%3A%20http%3A//localhost/t/dUYeTDrloPeJAlh3OFJfQuYV/" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>Rappeler</a>
+  </a><div class="row-actions"><a class="btn ghost small" href="https://wa.me/213719257563?text=Bonjour%20Asma%20Amrani%2C%20il%20vous%20reste%2036%2C336%20DA%20%C3%A0%20payer%20pour%20vos%20colis.%20Merci%20de%20passer%20au%20bureau%20ou%20de%20payer%20par%20BaridiMob.%0ASuivez%20vos%20colis%20%3A%20http%3A//localhost/t/PMrYk2i7LbXl5dAUe9InUyGX/" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>Rappeler</a>
 </div></li>
   
   <li class="with-actions"><a href="#" data-off>
     <span class="avatar">R</span>
     <div class="row-main"><strong>Riad Belkacem (Constantine)</strong><span class="c-sub"><span class="c-code">C013</span><i class="dot"> &middot; </i><span class="c-phone" dir="ltr">0739 11 72 85</span></span></div>
     <div class="row-side"><strong class="text-bad">30,918 DA</strong><small>3 colis</small><span class="pill s-checked">1 en Chine</span></div>
-  </a><div class="row-actions"><a class="btn ghost small" href="https://wa.me/213739117285?text=Bonjour%20Riad%20Belkacem%2C%20il%20vous%20reste%2030%2C918%20DA%20%C3%A0%20payer%20pour%20vos%20colis.%20Merci%20de%20passer%20au%20bureau%20ou%20de%20payer%20par%20BaridiMob.%0ASuivez%20vos%20colis%20%3A%20http%3A//localhost/t/KZ26L4xUj5nedwHNHcxqUtdu/" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>WhatsApp</a><button class="btn ghost small wechat" type="button" data-wechat="demo_wx9758" data-text="Bonjour Riad Belkacem, il vous reste 30,918 DA à payer pour vos colis. Merci de passer au bureau ou de payer par BaridiMob.
-Suivez vos colis : http://localhost/t/KZ26L4xUj5nedwHNHcxqUtdu/"><svg class="i"><use href="#i-wechat"/></svg>WeChat</button>
+  </a><div class="row-actions"><a class="btn ghost small" href="https://wa.me/213739117285?text=Bonjour%20Riad%20Belkacem%2C%20il%20vous%20reste%2030%2C918%20DA%20%C3%A0%20payer%20pour%20vos%20colis.%20Merci%20de%20passer%20au%20bureau%20ou%20de%20payer%20par%20BaridiMob.%0ASuivez%20vos%20colis%20%3A%20http%3A//localhost/t/Gjx-B3XvL-HPNWn4H1kjuWdm/" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>WhatsApp</a><button class="btn ghost small wechat" type="button" data-wechat="demo_wx9758" data-text="Bonjour Riad Belkacem, il vous reste 30,918 DA à payer pour vos colis. Merci de passer au bureau ou de payer par BaridiMob.
+Suivez vos colis : http://localhost/t/Gjx-B3XvL-HPNWn4H1kjuWdm/"><svg class="i"><use href="#i-wechat"/></svg>WeChat</button>
 </div></li>
   
   <li class="with-actions"><a href="#" data-off>
     <span class="avatar">R</span>
     <div class="row-main"><strong>Rania Ziani (Béjaïa)</strong><span class="c-sub"><span class="c-code">C020</span><i class="dot"> &middot; </i><span class="c-phone" dir="ltr">0631 55 38 78</span></span></div>
     <div class="row-side"><strong class="text-bad">18,558 DA</strong><small>5 colis</small></div>
-  </a><div class="row-actions"><a class="btn ghost small" href="https://wa.me/213631553878?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Rania%20Ziani%D8%8C%20%D8%A8%D9%82%D9%8A%20%D8%B9%D9%84%D9%8A%D9%83%2018%2C558%20%D8%AF%D8%AC%20%D9%84%D8%B7%D8%B1%D9%88%D8%AF%D9%83.%20%D9%8A%D8%B1%D8%AC%D9%89%20%D8%A7%D9%84%D9%85%D8%B1%D9%88%D8%B1%20%D8%A8%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8%20%D8%A3%D9%88%20%D8%A7%D9%84%D8%AF%D9%81%D8%B9%20%D8%B9%D8%A8%D8%B1%20%D8%A8%D8%B1%D9%8A%D8%AF%D9%8A%20%D9%85%D9%88%D8%A8.%0A%D8%AA%D8%A7%D8%A8%D8%B9%20%D8%B7%D8%B1%D9%88%D8%AF%D9%83%3A%20http%3A//localhost/t/1IFZnQ4FTEnJJ3OL-lmvG4sj/" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>Rappeler</a>
+  </a><div class="row-actions"><a class="btn ghost small" href="https://wa.me/213631553878?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Rania%20Ziani%D8%8C%20%D8%A8%D9%82%D9%8A%20%D8%B9%D9%84%D9%8A%D9%83%2018%2C558%20%D8%AF%D8%AC%20%D9%84%D8%B7%D8%B1%D9%88%D8%AF%D9%83.%20%D9%8A%D8%B1%D8%AC%D9%89%20%D8%A7%D9%84%D9%85%D8%B1%D9%88%D8%B1%20%D8%A8%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8%20%D8%A3%D9%88%20%D8%A7%D9%84%D8%AF%D9%81%D8%B9%20%D8%B9%D8%A8%D8%B1%20%D8%A8%D8%B1%D9%8A%D8%AF%D9%8A%20%D9%85%D9%88%D8%A8.%0A%D8%AA%D8%A7%D8%A8%D8%B9%20%D8%B7%D8%B1%D9%88%D8%AF%D9%83%3A%20http%3A//localhost/t/VImd1_2MgBFW2uPcbJJ1Q0HI/" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>Rappeler</a>
 </div></li>
   
-  <li class="with-actions"><a href="customers_561.html">
+  <li class="with-actions"><a href="customers_606.html">
     <span class="avatar">A</span>
     <div class="row-main"><strong>Amina Taleb (Constantine)</strong><span class="c-sub"><span class="c-code">C044</span><i class="dot"> &middot; </i><span class="c-phone" dir="ltr">0623 94 93 65</span></span></div>
     <div class="row-side"><strong class="text-bad">13,717 DA</strong><small>5 colis</small></div>
-  </a><div class="row-actions"><a class="btn ghost small" href="https://wa.me/213623949365?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Amina%20Taleb%D8%8C%20%D8%A8%D9%82%D9%8A%20%D8%B9%D9%84%D9%8A%D9%83%2013%2C717%20%D8%AF%D8%AC%20%D9%84%D8%B7%D8%B1%D9%88%D8%AF%D9%83.%20%D9%8A%D8%B1%D8%AC%D9%89%20%D8%A7%D9%84%D9%85%D8%B1%D9%88%D8%B1%20%D8%A8%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8%20%D8%A3%D9%88%20%D8%A7%D9%84%D8%AF%D9%81%D8%B9%20%D8%B9%D8%A8%D8%B1%20%D8%A8%D8%B1%D9%8A%D8%AF%D9%8A%20%D9%85%D9%88%D8%A8.%0A%D8%AA%D8%A7%D8%A8%D8%B9%20%D8%B7%D8%B1%D9%88%D8%AF%D9%83%3A%20http%3A//localhost/t/pA8iDTkwUgnJyDP60OStzOLy/" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>Rappeler</a>
+  </a><div class="row-actions"><a class="btn ghost small" href="https://wa.me/213623949365?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Amina%20Taleb%D8%8C%20%D8%A8%D9%82%D9%8A%20%D8%B9%D9%84%D9%8A%D9%83%2013%2C717%20%D8%AF%D8%AC%20%D9%84%D8%B7%D8%B1%D9%88%D8%AF%D9%83.%20%D9%8A%D8%B1%D8%AC%D9%89%20%D8%A7%D9%84%D9%85%D8%B1%D9%88%D8%B1%20%D8%A8%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8%20%D8%A3%D9%88%20%D8%A7%D9%84%D8%AF%D9%81%D8%B9%20%D8%B9%D8%A8%D8%B1%20%D8%A8%D8%B1%D9%8A%D8%AF%D9%8A%20%D9%85%D9%88%D8%A8.%0A%D8%AA%D8%A7%D8%A8%D8%B9%20%D8%B7%D8%B1%D9%88%D8%AF%D9%83%3A%20http%3A//localhost/t/Mjj6UihHaqVUFj0oZDCq0xrk/" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>Rappeler</a>
 </div></li>
   
-  <li class="with-actions"><a href="customers_544.html">
+  <li class="with-actions"><a href="customers_589.html">
     <span class="avatar">A</span>
     <div class="row-main"><strong>Asma Mansouri (Béjaïa)</strong><span class="c-sub"><span class="c-code">C027</span><i class="dot"> &middot; </i><span class="c-phone" dir="ltr">0727 65 34 37</span></span></div>
     <div class="row-side"><strong class="text-bad">9,733 DA</strong><small>3 colis</small><span class="pill s-checked">2 en Chine</span></div>
-  </a><div class="row-actions"><a class="btn ghost small" href="https://wa.me/213727653437?text=Bonjour%20Asma%20Mansouri%2C%20il%20vous%20reste%209%2C733%20DA%20%C3%A0%20payer%20pour%20vos%20colis.%20Merci%20de%20passer%20au%20bureau%20ou%20de%20payer%20par%20BaridiMob.%0ASuivez%20vos%20colis%20%3A%20http%3A//localhost/t/WptbKnD2WnQAT-JbjRBpl_Vp/" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>Rappeler</a>
+  </a><div class="row-actions"><a class="btn ghost small" href="https://wa.me/213727653437?text=Bonjour%20Asma%20Mansouri%2C%20il%20vous%20reste%209%2C733%20DA%20%C3%A0%20payer%20pour%20vos%20colis.%20Merci%20de%20passer%20au%20bureau%20ou%20de%20payer%20par%20BaridiMob.%0ASuivez%20vos%20colis%20%3A%20http%3A//localhost/t/OjLQ6IQ848j7sTgdvoBRqaFi/" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>Rappeler</a>
 </div></li>
   
   <li class="with-actions"><a href="#" data-off>
     <span class="avatar">K</span>
     <div class="row-main"><strong>Khadidja Djebbar (Annaba)</strong><span class="c-sub"><span class="c-code">C028</span><i class="dot"> &middot; </i><span class="c-phone" dir="ltr">0679 63 26 17</span></span></div>
     <div class="row-side"><strong class="text-bad">6,976 DA</strong><small>3 colis</small></div>
-  </a><div class="row-actions"><a class="btn ghost small" href="https://wa.me/213679632617?text=Hello%20Khadidja%20Djebbar%2C%20you%20still%20have%206%2C976%20DA%20to%20pay%20for%20your%20parcels.%20Please%20come%20to%20the%20office%20or%20pay%20by%20BaridiMob.%0AFollow%20your%20parcels%3A%20http%3A//localhost/t/ywwUo1Zwg3gdmqIK0Fs05Avi/" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>Rappeler</a>
+  </a><div class="row-actions"><a class="btn ghost small" href="https://wa.me/213679632617?text=Hello%20Khadidja%20Djebbar%2C%20you%20still%20have%206%2C976%20DA%20to%20pay%20for%20your%20parcels.%20Please%20come%20to%20the%20office%20or%20pay%20by%20BaridiMob.%0AFollow%20your%20parcels%3A%20http%3A//localhost/t/8P2e5RnMuR7Hn0yKl7VuzHmi/" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>Rappeler</a>
 </div></li>
   
-  <li class="with-actions"><a href="customers_554.html">
+  <li class="with-actions"><a href="customers_599.html">
     <span class="avatar">A</span>
     <div class="row-main"><strong>Ayoub Benali (Tizi Ouzou)</strong><span class="c-sub"><span class="c-code">C037</span><i class="dot"> &middot; </i><span class="c-phone" dir="ltr">0676 89 47 75</span></span></div>
     <div class="row-side"><strong class="text-bad">2 DA</strong><small>2 colis</small></div>
-  </a><div class="row-actions"><a class="btn ghost small" href="https://wa.me/213676894775?text=Hello%20Ayoub%20Benali%2C%20you%20still%20have%202%20DA%20to%20pay%20for%20your%20parcels.%20Please%20come%20to%20the%20office%20or%20pay%20by%20BaridiMob.%0AFollow%20your%20parcels%3A%20http%3A//localhost/t/1ij7zyFwbT_Xlc0i6i8Ggm9B/" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>Rappeler</a>
+  </a><div class="row-actions"><a class="btn ghost small" href="https://wa.me/213676894775?text=Hello%20Ayoub%20Benali%2C%20you%20still%20have%202%20DA%20to%20pay%20for%20your%20parcels.%20Please%20come%20to%20the%20office%20or%20pay%20by%20BaridiMob.%0AFollow%20your%20parcels%3A%20http%3A//localhost/t/oXKK44NtBVjVWc2tlrYfR9M5/" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>Rappeler</a>
 </div></li>
   
   <li class="with-actions"><a href="#" data-off>
     <span class="avatar">I</span>
     <div class="row-main"><strong>Islam Bouzid (Oran)</strong><span class="c-sub"><span class="c-code">C008</span><i class="dot"> &middot; </i><span class="c-phone" dir="ltr">0783 50 53 98</span></span></div>
     <div class="row-side"><strong class="text-bad">1 DA</strong><small>7 colis</small><span class="pill s-checked">1 en Chine</span></div>
-  </a><div class="row-actions"><a class="btn ghost small" href="https://wa.me/213783505398?text=Bonjour%20Islam%20Bouzid%2C%20il%20vous%20reste%201%20DA%20%C3%A0%20payer%20pour%20vos%20colis.%20Merci%20de%20passer%20au%20bureau%20ou%20de%20payer%20par%20BaridiMob.%0ASuivez%20vos%20colis%20%3A%20http%3A//localhost/t/R3Yy4fCJ_DUkxoD_U_J028gx/" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>Rappeler</a>
+  </a><div class="row-actions"><a class="btn ghost small" href="https://wa.me/213783505398?text=Bonjour%20Islam%20Bouzid%2C%20il%20vous%20reste%201%20DA%20%C3%A0%20payer%20pour%20vos%20colis.%20Merci%20de%20passer%20au%20bureau%20ou%20de%20payer%20par%20BaridiMob.%0ASuivez%20vos%20colis%20%3A%20http%3A//localhost/t/Ueu82ZLqtT1YpP7DsVzY9oNq/" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>Rappeler</a>
 </div></li>
   
   <li class="with-actions"><a href="#" data-off>
     <span class="avatar">N</span>
     <div class="row-main"><strong>Nour Cherif (Constantine)</strong><span class="c-sub"><span class="c-code">C021</span><i class="dot"> &middot; </i><span class="c-phone" dir="ltr">0639 35 76 73</span></span></div>
     <div class="row-side"><strong class="text-bad">1 DA</strong><small>4 colis</small><span class="pill s-checked">1 en Chine</span></div>
-  </a><div class="row-actions"><a class="btn ghost small" href="https://wa.me/213639357673?text=Bonjour%20Nour%20Cherif%2C%20il%20vous%20reste%201%20DA%20%C3%A0%20payer%20pour%20vos%20colis.%20Merci%20de%20passer%20au%20bureau%20ou%20de%20payer%20par%20BaridiMob.%0ASuivez%20vos%20colis%20%3A%20http%3A//localhost/t/o4oQ4CUANE9yp23Ijnv5z7Yx/" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>Rappeler</a>
+  </a><div class="row-actions"><a class="btn ghost small" href="https://wa.me/213639357673?text=Bonjour%20Nour%20Cherif%2C%20il%20vous%20reste%201%20DA%20%C3%A0%20payer%20pour%20vos%20colis.%20Merci%20de%20passer%20au%20bureau%20ou%20de%20payer%20par%20BaridiMob.%0ASuivez%20vos%20colis%20%3A%20http%3A//localhost/t/qHVVEz2DmHjbR8K9lxG3Mzx2/" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>Rappeler</a>
 </div></li>
   
   <li class="with-actions"><a href="#" data-off>
     <span class="avatar">K</span>
     <div class="row-main"><strong>Karim Djebbar (Alger)</strong><span class="c-sub"><span class="c-code">C005</span><i class="dot"> &middot; </i><span class="c-phone" dir="ltr">0736 73 97 78</span></span></div>
     <div class="row-side"><strong class="text-bad">1 DA</strong><small>7 colis</small><span class="pill s-checked">1 en Chine</span></div>
-  </a><div class="row-actions"><a class="btn ghost small" href="https://wa.me/213736739778?text=Bonjour%20Karim%20Djebbar%2C%20il%20vous%20reste%201%20DA%20%C3%A0%20payer%20pour%20vos%20colis.%20Merci%20de%20passer%20au%20bureau%20ou%20de%20payer%20par%20BaridiMob.%0ASuivez%20vos%20colis%20%3A%20http%3A//localhost/t/_S0ehQRprjJvk24aRcbLqVd8/" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>Rappeler</a>
+  </a><div class="row-actions"><a class="btn ghost small" href="https://wa.me/213736739778?text=Bonjour%20Karim%20Djebbar%2C%20il%20vous%20reste%201%20DA%20%C3%A0%20payer%20pour%20vos%20colis.%20Merci%20de%20passer%20au%20bureau%20ou%20de%20payer%20par%20BaridiMob.%0ASuivez%20vos%20colis%20%3A%20http%3A//localhost/t/Onw35Xiz14CTsCX_LhZjj68R/" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>Rappeler</a>
 </div></li>
   
   <li class="with-actions"><a href="#" data-off>
     <span class="avatar">I</span>
     <div class="row-main"><strong>Islam Kaci (Oran)</strong><span class="c-sub"><span class="c-code">C002</span><i class="dot"> &middot; </i><span class="c-phone" dir="ltr">0521 80 64 17</span></span></div>
     <div class="row-side"><strong class="text-bad">1 DA</strong><small>5 colis</small><span class="pill s-checked">1 en Chine</span></div>
-  </a><div class="row-actions"><a class="btn ghost small" href="https://wa.me/213521806417?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Islam%20Kaci%D8%8C%20%D8%A8%D9%82%D9%8A%20%D8%B9%D9%84%D9%8A%D9%83%201%20%D8%AF%D8%AC%20%D9%84%D8%B7%D8%B1%D9%88%D8%AF%D9%83.%20%D9%8A%D8%B1%D8%AC%D9%89%20%D8%A7%D9%84%D9%85%D8%B1%D9%88%D8%B1%20%D8%A8%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8%20%D8%A3%D9%88%20%D8%A7%D9%84%D8%AF%D9%81%D8%B9%20%D8%B9%D8%A8%D8%B1%20%D8%A8%D8%B1%D9%8A%D8%AF%D9%8A%20%D9%85%D9%88%D8%A8.%0A%D8%AA%D8%A7%D8%A8%D8%B9%20%D8%B7%D8%B1%D9%88%D8%AF%D9%83%3A%20http%3A//localhost/t/RqchUi_uNnp_E7x2_4IXgnWb/" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>Rappeler</a>
+  </a><div class="row-actions"><a class="btn ghost small" href="https://wa.me/213521806417?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Islam%20Kaci%D8%8C%20%D8%A8%D9%82%D9%8A%20%D8%B9%D9%84%D9%8A%D9%83%201%20%D8%AF%D8%AC%20%D9%84%D8%B7%D8%B1%D9%88%D8%AF%D9%83.%20%D9%8A%D8%B1%D8%AC%D9%89%20%D8%A7%D9%84%D9%85%D8%B1%D9%88%D8%B1%20%D8%A8%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8%20%D8%A3%D9%88%20%D8%A7%D9%84%D8%AF%D9%81%D8%B9%20%D8%B9%D8%A8%D8%B1%20%D8%A8%D8%B1%D9%8A%D8%AF%D9%8A%20%D9%85%D9%88%D8%A8.%0A%D8%AA%D8%A7%D8%A8%D8%B9%20%D8%B7%D8%B1%D9%88%D8%AF%D9%83%3A%20http%3A//localhost/t/4WieCpTk7sqaHRzU_RdEZFJY/" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>Rappeler</a>
 </div></li>
   
 </ul>

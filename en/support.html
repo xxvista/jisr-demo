@@ -6,6 +6,8 @@
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0f1513" media="(prefers-color-scheme: dark)">
 <title>Support · Jisr</title>
 <link rel="stylesheet" href="../static/core/app.css">
+<script>try{var t=localStorage.getItem("jisr-theme");if(t==="dark"||(t!=="light"&&matchMedia("(prefers-color-scheme: dark)").matches))document.documentElement.classList.add("dark")}catch(e){}</script>
+
 
 <link rel="icon" type="image/png" sizes="32x32" href="../static/core/icons/favicon-32.png">
 <link rel="apple-touch-icon" href="../static/core/icons/apple-touch-icon.png">
@@ -73,6 +75,7 @@
         <div class="menu-pop">
           <div class="menu-head"><strong>Boss</strong><span>Boss · Bureau Démo</span></div>
           <form method="post" action="/language/" class="lang-pick"><input type="hidden" name="next" value="/support/"><span>Language</span><button type="submit" name="language" value="en" class="on" aria-current="true" lang="en">English</button><button type="submit" name="language" value="fr" lang="fr">Français</button><button type="submit" name="language" value="ar" lang="ar">العربية</button></form>
+          <div class="lang-pick theme-pick" role="group" aria-label="Theme"><span>Theme</span><button type="button" data-theme-set="auto">Automatic</button><button type="button" data-theme-set="light">Light</button><button type="button" data-theme-set="dark">Dark</button></div>
           <a href="ledger.html"><svg class="i"><use href="#i-book"/></svg>Ledger</a>
           <a href="cash.html"><svg class="i"><use href="#i-wallet"/></svg>Cash count</a>
           <a href="price-list.html"><svg class="i"><use href="#i-tag"/></svg>Price list</a>
@@ -106,14 +109,14 @@
 <h1>Support</h1>
 <p class="lead">Something is wrong? Send this page to Jisr support: it shows them what they need. No customer data is on it.</p>
 <div class="actions wrap">
-  <a class="btn" href="https://wa.me/?text=Jisr%20-%20Support%0A%0AJisr%20version%3A%201.0%0AOffice%3A%20Bureau%20D%C3%A9mo%0ADate%3A%20Dec.%202%2C%202026%2C%204%3A11%20p.m.%0APlan%3A%20-%0APhotos%3A%20318%0AIn%20this%20office%3A%204%20logins%2C%2045%20customers%2C%20241%20parcels%2C%2030%20trips%0AThis%20browser%3A%20%0A%0ANo%20errors%20recorded." target="_blank" rel="noopener"><svg class="i"><use href="#i-phone"/></svg>Send on WhatsApp</a>
+  <a class="btn" href="https://wa.me/?text=Jisr%20-%20Support%0A%0AJisr%20version%3A%201.0%0AOffice%3A%20Bureau%20D%C3%A9mo%0ADate%3A%20Dec.%202%2C%202026%2C%204%3A23%20p.m.%0APlan%3A%20-%0APhotos%3A%20318%0AIn%20this%20office%3A%204%20logins%2C%2045%20customers%2C%20241%20parcels%2C%2030%20trips%0AThis%20browser%3A%20%0A%0ANo%20errors%20recorded." target="_blank" rel="noopener"><svg class="i"><use href="#i-phone"/></svg>Send on WhatsApp</a>
   <button class="btn ghost" type="button" data-copy="#support-text" data-copied="Copied."><svg class="i"><use href="#i-clipboard"/></svg>Copy</button>
 </div>
 <textarea id="support-text" readonly hidden aria-hidden="true">Jisr - Support
 
 Jisr version: 1.0
 Office: Bureau Démo
-Date: Dec. 2, 2026, 4:11 p.m.
+Date: Dec. 2, 2026, 4:23 p.m.
 Plan: -
 Photos: 318
 In this office: 4 logins, 45 customers, 241 parcels, 30 trips
@@ -127,7 +130,7 @@ No errors recorded.</textarea>
   
     <li class="line"><div class="line-main"><span>Office</span><strong dir="auto">Bureau Démo</strong></div></li>
   
-    <li class="line"><div class="line-main"><span>Date</span><strong dir="auto">Dec. 2, 2026, 4:11 p.m.</strong></div></li>
+    <li class="line"><div class="line-main"><span>Date</span><strong dir="auto">Dec. 2, 2026, 4:23 p.m.</strong></div></li>
   
     <li class="line"><div class="line-main"><span>Plan</span><strong dir="auto">-</strong></div></li>
   

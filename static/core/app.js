@@ -271,6 +271,26 @@
     if (e.target.closest && e.target.closest(".tabbar a, .topnav a, .brand")) save([]);
   });
 
+  // ---- Theme (menu): Automatic follows the phone, Light / Dark stay on this device (core/_theme_head.html) ----
+  function themeNow() { try { return localStorage.getItem("jisr-theme") || "auto"; } catch (e) { return "auto"; } }
+  function themeApply() {
+    var t = themeNow(), dark = t === "dark" || (t !== "light" && window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches);
+    document.documentElement.classList.toggle("dark", dark);
+    Array.prototype.forEach.call(document.querySelectorAll("[data-theme-set]"), function (b) {
+      var on = b.dataset.themeSet === t;
+      b.classList.toggle("on", on);
+      b.setAttribute("aria-pressed", on ? "true" : "false");
+    });
+  }
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest && e.target.closest("[data-theme-set]");
+    if (!b) return;
+    try { localStorage.setItem("jisr-theme", b.dataset.themeSet); } catch (err) {}
+    themeApply();
+  });
+  if (window.matchMedia) { var mq = matchMedia("(prefers-color-scheme: dark)"); if (mq.addEventListener) mq.addEventListener("change", themeApply); }
+  themeApply();
+
   // ---- [data-reveal]: the eye beside a password shows what was typed (typed once, no "Password again") ----
   document.addEventListener("click", function (e) {
     var b = e.target.closest && e.target.closest("[data-reveal]");

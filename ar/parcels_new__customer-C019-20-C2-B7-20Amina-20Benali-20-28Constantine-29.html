@@ -6,6 +6,8 @@
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0f1513" media="(prefers-color-scheme: dark)">
 <title>Receive or record a parcel · Jisr</title>
 <link rel="stylesheet" href="../static/core/app.css">
+<script>try{var t=localStorage.getItem("jisr-theme");if(t==="dark"||(t!=="light"&&matchMedia("(prefers-color-scheme: dark)").matches))document.documentElement.classList.add("dark")}catch(e){}</script>
+
 
 <link rel="icon" type="image/png" sizes="32x32" href="../static/core/icons/favicon-32.png">
 <link rel="apple-touch-icon" href="../static/core/icons/apple-touch-icon.png">
@@ -73,6 +75,7 @@
         <div class="menu-pop">
           <div class="menu-head"><strong>Boss</strong><span>المدير · Bureau Démo</span></div>
           <form method="post" action="/language/" class="lang-pick"><input type="hidden" name="next" value="/parcels/new/?customer=C019%20%C2%B7%20Amina%20Benali%20%28Constantine%29"><span>اللغة</span><button type="submit" name="language" value="en" lang="en">الإنجليزية</button><button type="submit" name="language" value="fr" lang="fr">الفرنسية</button><button type="submit" name="language" value="ar" class="on" aria-current="true" lang="ar">العربية</button></form>
+          <div class="lang-pick theme-pick" role="group" aria-label="المظهر"><span>المظهر</span><button type="button" data-theme-set="auto">تلقائي</button><button type="button" data-theme-set="light">فاتح</button><button type="button" data-theme-set="dark">داكن</button></div>
           <a href="ledger.html"><svg class="i"><use href="#i-book"/></svg>السجل المالي</a>
           <a href="cash.html"><svg class="i"><use href="#i-wallet"/></svg>عد الصندوق</a>
           <a href="price-list.html"><svg class="i"><use href="#i-tag"/></svg>قائمة الأسعار</a>
@@ -107,7 +110,7 @@
 <p class="lead">Type the products that were ordered: when the box is opened, the app compares.</p>
 
 
-<form method="post" class="stack-form" data-enter-next><input type="hidden" name="once" value="342d2e8f5bf9493fb78d8c846cd25de6">
+<form method="post" class="stack-form" data-enter-next><input type="hidden" name="once" value="382bd47331e54eff84dd5e9507d6814b">
   
   
     
@@ -243,13 +246,13 @@
       <select name="taken_by" id="id_taken_by">
   <option value="">---------</option>
 
-  <option value="194">Alg</option>
+  <option value="198">Alg</option>
 
-  <option value="191" selected>Boss</option>
+  <option value="195" selected>Boss</option>
 
-  <option value="193">Sourcing</option>
+  <option value="197">Sourcing</option>
 
-  <option value="192">Staff</option>
+  <option value="196">Staff</option>
 
 </select>
       

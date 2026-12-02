@@ -6,6 +6,8 @@
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0f1513" media="(prefers-color-scheme: dark)">
 <title>Price list · Jisr</title>
 <link rel="stylesheet" href="../static/core/app.css">
+<script>try{var t=localStorage.getItem("jisr-theme");if(t==="dark"||(t!=="light"&&matchMedia("(prefers-color-scheme: dark)").matches))document.documentElement.classList.add("dark")}catch(e){}</script>
+
 
 <link rel="icon" type="image/png" sizes="32x32" href="../static/core/icons/favicon-32.png">
 <link rel="apple-touch-icon" href="../static/core/icons/apple-touch-icon.png">
@@ -73,6 +75,7 @@
         <div class="menu-pop">
           <div class="menu-head"><strong>Boss</strong><span>Boss · Bureau Démo</span></div>
           <form method="post" action="/language/" class="lang-pick"><input type="hidden" name="next" value="/price-list/"><span>Language</span><button type="submit" name="language" value="en" class="on" aria-current="true" lang="en">English</button><button type="submit" name="language" value="fr" lang="fr">Français</button><button type="submit" name="language" value="ar" lang="ar">العربية</button></form>
+          <div class="lang-pick theme-pick" role="group" aria-label="Theme"><span>Theme</span><button type="button" data-theme-set="auto">Automatic</button><button type="button" data-theme-set="light">Light</button><button type="button" data-theme-set="dark">Dark</button></div>
           <a href="ledger.html"><svg class="i"><use href="#i-book"/></svg>Ledger</a>
           <a href="cash.html"><svg class="i"><use href="#i-wallet"/></svg>Cash count</a>
           <a href="price-list.html"><svg class="i"><use href="#i-tag"/></svg>Price list</a>

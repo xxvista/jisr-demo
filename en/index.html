@@ -24,6 +24,8 @@
 <meta name="twitter:image" content="http://localhost/static/core/og-image.png">
 
 <link rel="stylesheet" href="../static/core/public.css">
+<script>try{var t=localStorage.getItem("jisr-theme");if(t==="dark"||(t!=="light"&&matchMedia("(prefers-color-scheme: dark)").matches))document.documentElement.classList.add("dark")}catch(e){}</script>
+
 <link rel="alternate" hreflang="fr" href="http://localhost/?lang=fr">
 <link rel="alternate" hreflang="ar" href="http://localhost/?lang=ar">
 <link rel="alternate" hreflang="en" href="http://localhost/?lang=en">
@@ -289,6 +291,7 @@
     <div class="pub-foot-end">
       <nav aria-label="Language"><a href="?lang=fr" lang="fr">Français</a><a href="?lang=ar" lang="ar">العربية</a><a href="?lang=en" lang="en" aria-current="true">English</a>
 </nav>
+      <div class="theme-foot" role="group" aria-label="Theme"><button type="button" data-theme-set="auto">Automatic</button><button type="button" data-theme-set="light">Light</button><button type="button" data-theme-set="dark">Dark</button></div>
       <p>© 2026 Jisr</p>
     </div>
   </div>

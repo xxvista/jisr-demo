@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ملصقات الأكياس · Lina Taleb (Oran)</title>
+<link rel="stylesheet" href="../static/core/app.css">
+</head>
+<body class="labels-page size-a4">
+<nav class="page-nav noprint">
+  <a class="btn ghost" href="algeria_593.html">←</a>
+  <button class="btn" onclick="window.print()">طباعة</button>
+  <span class="lang-switch">
+    <a href="?size=a4" class="on">ورقة A4</a>
+    <a href="?size=a6">طابعة ملصقات 10×15</a>
+  </span>
+</nav>
+<p class="help noprint">ملصق لكل زبون: ألصقه على الكيس الذي فيه منتجاته. مسح رمز QR يفتح صفحة تسليمه.</p>
+<main class="labels">
+
+  <article class="bag-label" style="--label: #0f6b5c">
+    <div class="bag-office"><span class="jisr-mark" aria-hidden="true"></span><strong>Bureau Démo</strong></div>
+    <header>
+      <div>
+        <strong class="bag-name">Lina Taleb (Oran)</strong>
+        <span class="bag-code" dir="ltr">C031</span>
+        <span dir="ltr">0717 41 34 45</span>
+        
+      </div>
+      <div class="bag-qr" data-qr="http://localhost/algeria/593/" role="img" aria-label="QR"></div>
+    </header>
+<div class="demo-banner visitor-demo" role="status">عرض تجريبي: بيانات وهمية، لا يُحفظ شيء.</div>
+    <p class="bag-trip">الرحلة رقم 376 · Yasmine Messaoudi · 12 نوفمبر<br>الرحلة رقم 385 · Yasmine Messaoudi · 11 نوفمبر</p>
+    <table class="bag-items">
+      <thead><tr><th>المنتج</th><th class="num">القطع</th><th class="num">كغ</th></tr></thead>
+      <tbody><tr><td>Coffret maquillage<small dir="ltr">YT292943178581</small></td><td class="num">3</td><td class="num">1.0</td></tr><tr><td>Câble USB-C<small dir="ltr">YT292943178581</small></td><td class="num">30</td><td class="num">0.9</td></tr><tr><td>Câble USB-C<small dir="ltr">JT538004022866</small></td><td class="num">10</td><td class="num">0.3</td></tr><tr><td>Support téléphone voiture<small dir="ltr">JT538004022866</small></td><td class="num">5</td><td class="num">0.5</td></tr></tbody>
+      <tfoot><tr><td>طردان</td><td class="num">48</td><td class="num">2.7</td></tr></tfoot>
+    </table>
+  </article>
+
+</main>
+<script src="../static/core/vendor/zxing-0.21.3.min.js"></script>
+<script>
+// QR codes as SVG (sharp when printed)
+document.querySelectorAll("[data-qr]").forEach(function (box) {
+  if (window.ZXing) box.appendChild(new ZXing.BrowserQRCodeSvgWriter().write(box.dataset.qr, 96, 96));
+});
+</script>
+<script src="../static/demo.js" data-lang="ar"></script></body>
+</html>

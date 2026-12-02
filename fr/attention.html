@@ -6,6 +6,8 @@
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0f1513" media="(prefers-color-scheme: dark)">
 <title>À traiter · Jisr</title>
 <link rel="stylesheet" href="../static/core/app.css">
+<script>try{var t=localStorage.getItem("jisr-theme");if(t==="dark"||(t!=="light"&&matchMedia("(prefers-color-scheme: dark)").matches))document.documentElement.classList.add("dark")}catch(e){}</script>
+
 
 <link rel="icon" type="image/png" sizes="32x32" href="../static/core/icons/favicon-32.png">
 <link rel="apple-touch-icon" href="../static/core/icons/apple-touch-icon.png">
@@ -73,6 +75,7 @@
         <div class="menu-pop">
           <div class="menu-head"><strong>Boss</strong><span>Patron · Bureau Démo</span></div>
           <form method="post" action="/language/" class="lang-pick"><input type="hidden" name="next" value="/attention/"><span>Langue</span><button type="submit" name="language" value="en" lang="en">Anglais</button><button type="submit" name="language" value="fr" class="on" aria-current="true" lang="fr">Français</button><button type="submit" name="language" value="ar" lang="ar">العربية</button></form>
+          <div class="lang-pick theme-pick" role="group" aria-label="Thème"><span>Thème</span><button type="button" data-theme-set="auto">Auto</button><button type="button" data-theme-set="light">Clair</button><button type="button" data-theme-set="dark">Sombre</button></div>
           <a href="ledger.html"><svg class="i"><use href="#i-book"/></svg>Registre</a>
           <a href="cash.html"><svg class="i"><use href="#i-wallet"/></svg>Comptage de caisse</a>
           <a href="price-list.html"><svg class="i"><use href="#i-tag"/></svg>Liste de prix</a>
@@ -116,23 +119,23 @@
     </li>
   
     <li class="bad">
-      <a href="parcels_3441.html">
+      <a href="parcels_3682.html">
         <span class="dot"><svg class="i"><use href="#i-alert"/></svg></span>
         <span>Colis SF312889233395 : pas comme commandé (1 différence)</span>
       </a>
     </li>
   
     <li class="bad">
-      <a href="parcels_3445.html">
+      <a href="parcels_3686.html">
         <span class="dot"><svg class="i"><use href="#i-alert"/></svg></span>
         <span>Colis SF970937702543 : pas comme commandé (1 différence)</span>
       </a>
     </li>
   
     <li class="warn">
-      <a href="handovers_337.html">
+      <a href="handovers_367.html">
         <span class="dot"><svg class="i"><use href="#i-clipboard"/></svg></span>
-        <span>Voyage n°337 arrivé : saisissez les quantités reçues</span>
+        <span>Voyage n°367 arrivé : saisissez les quantités reçues</span>
       </a>
     </li>
   
@@ -144,16 +147,16 @@
     </li>
   
     <li class="bad">
-      <a href="parcels_3455.html">
+      <a href="parcels_3696.html">
         <span class="dot"><svg class="i"><use href="#i-alert"/></svg></span>
         <span>Colis SF473692281277 : problème / saisi / retourné</span>
       </a>
     </li>
   
     <li class="warn">
-      <a href="trips_337_arrival.html">
+      <a href="trips_367_arrival.html">
         <span class="dot"><svg class="i"><use href="#i-alert"/></svg></span>
-        <span>Voyage n°337 : 1 produit à la douane depuis 5 jours ou plus</span>
+        <span>Voyage n°367 : 1 produit à la douane depuis 5 jours ou plus</span>
       </a>
     </li>
   

@@ -6,6 +6,8 @@
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0f1513" media="(prefers-color-scheme: dark)">
 <title>السجل المالي · Jisr</title>
 <link rel="stylesheet" href="../static/core/app.css">
+<script>try{var t=localStorage.getItem("jisr-theme");if(t==="dark"||(t!=="light"&&matchMedia("(prefers-color-scheme: dark)").matches))document.documentElement.classList.add("dark")}catch(e){}</script>
+
 
 <link rel="icon" type="image/png" sizes="32x32" href="../static/core/icons/favicon-32.png">
 <link rel="apple-touch-icon" href="../static/core/icons/apple-touch-icon.png">
@@ -73,6 +75,7 @@
         <div class="menu-pop">
           <div class="menu-head"><strong>Boss</strong><span>المدير · Bureau Démo</span></div>
           <form method="post" action="/language/" class="lang-pick"><input type="hidden" name="next" value="/ledger/?today=1"><span>اللغة</span><button type="submit" name="language" value="en" lang="en">الإنجليزية</button><button type="submit" name="language" value="fr" lang="fr">الفرنسية</button><button type="submit" name="language" value="ar" class="on" aria-current="true" lang="ar">العربية</button></form>
+          <div class="lang-pick theme-pick" role="group" aria-label="المظهر"><span>المظهر</span><button type="button" data-theme-set="auto">تلقائي</button><button type="button" data-theme-set="light">فاتح</button><button type="button" data-theme-set="dark">داكن</button></div>
           <a href="ledger.html"><svg class="i"><use href="#i-book"/></svg>السجل المالي</a>
           <a href="cash.html"><svg class="i"><use href="#i-wallet"/></svg>عد الصندوق</a>
           <a href="price-list.html"><svg class="i"><use href="#i-tag"/></svg>قائمة الأسعار</a>
@@ -156,7 +159,7 @@
 
 <details class="card-form" id="add-entry">
   <summary><svg class="i"><use href="#i-plus"/></svg>أضف عملية</summary>
-  <form method="post" class="stack-form" id="ledger-form"><input type="hidden" name="once" value="b85fff64dfd740edb94993ae77b857e9">
+  <form method="post" class="stack-form" id="ledger-form"><input type="hidden" name="once" value="3e51bdb77b4e4608a6c09153ef39d0b3">
     <div class="inout" role="radiogroup" aria-label="الاتجاه">
       <label class="inout-in"><input type="radio" name="e-direction" value="in" id="id_e-direction_0" required checked><span>دخول مال</span></label><label class="inout-out"><input type="radio" name="e-direction" value="out" id="id_e-direction_1" required><span>خروج مال</span></label>
     </div>
@@ -200,95 +203,95 @@
     <label class="field"><span>زبون <small>اختياري</small></span><select name="e-customer" id="id_e-customer">
   <option value="" selected>---------</option>
 
-  <option value="536">Amina Benali (Constantine) (C019)</option>
+  <option value="581">Amina Benali (Constantine) (C019)</option>
 
-  <option value="562">Amina Meziane (Constantine) (C045)</option>
+  <option value="607">Amina Meziane (Constantine) (C045)</option>
 
-  <option value="561">Amina Taleb (Constantine) (C044)</option>
+  <option value="606">Amina Taleb (Constantine) (C044)</option>
 
-  <option value="524">Asma Amrani (Blida) (C007)</option>
+  <option value="569">Asma Amrani (Blida) (C007)</option>
 
-  <option value="542">Asma Hamidi (Batna) (C025)</option>
+  <option value="587">Asma Hamidi (Batna) (C025)</option>
 
-  <option value="544">Asma Mansouri (Béjaïa) (C027)</option>
+  <option value="589">Asma Mansouri (Béjaïa) (C027)</option>
 
-  <option value="558">Ayoub Benali (Annaba) (C041)</option>
+  <option value="603">Ayoub Benali (Annaba) (C041)</option>
 
-  <option value="554">Ayoub Benali (Tizi Ouzou) (C037)</option>
+  <option value="599">Ayoub Benali (Tizi Ouzou) (C037)</option>
 
-  <option value="523">Ayoub Larbi (Blida) (C006)</option>
+  <option value="568">Ayoub Larbi (Blida) (C006)</option>
 
-  <option value="533">Ayoub Saidi (Oran) (C016)</option>
+  <option value="578">Ayoub Saidi (Oran) (C016)</option>
 
-  <option value="552">Djamel Belkacem (Annaba) (C035)</option>
+  <option value="597">Djamel Belkacem (Annaba) (C035)</option>
 
-  <option value="531">Fares Messaoudi (El Eulma) (C014)</option>
+  <option value="576">Fares Messaoudi (El Eulma) (C014)</option>
 
-  <option value="556">Hichem Hamidi (Sétif) (C039)</option>
+  <option value="601">Hichem Hamidi (Sétif) (C039)</option>
 
-  <option value="532">Houda Ouali (Tizi Ouzou) (C015)</option>
+  <option value="577">Houda Ouali (Tizi Ouzou) (C015)</option>
 
-  <option value="543">Imane Belkacem (El Eulma) (C026)</option>
+  <option value="588">Imane Belkacem (El Eulma) (C026)</option>
 
-  <option value="525">Islam Bouzid (Oran) (C008)</option>
+  <option value="570">Islam Bouzid (Oran) (C008)</option>
 
-  <option value="519">Islam Kaci (Oran) (C002)</option>
+  <option value="564">Islam Kaci (Oran) (C002)</option>
 
-  <option value="551">Islam Mansouri (Tizi Ouzou) (C034)</option>
+  <option value="596">Islam Mansouri (Tizi Ouzou) (C034)</option>
 
-  <option value="522">Karim Djebbar (Alger) (C005)</option>
+  <option value="567">Karim Djebbar (Alger) (C005)</option>
 
-  <option value="526">Karim Haddad (Blida) (C009)</option>
+  <option value="571">Karim Haddad (Blida) (C009)</option>
 
-  <option value="541">Karim Mansouri (Tizi Ouzou) (C024)</option>
+  <option value="586">Karim Mansouri (Tizi Ouzou) (C024)</option>
 
-  <option value="545">Khadidja Djebbar (Annaba) (C028)</option>
+  <option value="590">Khadidja Djebbar (Annaba) (C028)</option>
 
-  <option value="549">Khadidja Haddad (Batna) (C032)</option>
+  <option value="594">Khadidja Haddad (Batna) (C032)</option>
 
-  <option value="548">Lina Taleb (Oran) (C031)</option>
+  <option value="593">Lina Taleb (Oran) (C031)</option>
 
-  <option value="529">Lina Ziani (Sétif) (C012)</option>
+  <option value="574">Lina Ziani (Sétif) (C012)</option>
 
-  <option value="520">Meriem Bouzid (El Eulma) (C003)</option>
+  <option value="565">Meriem Bouzid (El Eulma) (C003)</option>
 
-  <option value="546">Meriem Brahimi (Tizi Ouzou) (C029)</option>
+  <option value="591">Meriem Brahimi (Tizi Ouzou) (C029)</option>
 
-  <option value="521">Meriem Meziane (Béjaïa) (C004)</option>
+  <option value="566">Meriem Meziane (Béjaïa) (C004)</option>
 
-  <option value="534">Nour Benali (Oran) (C017)</option>
+  <option value="579">Nour Benali (Oran) (C017)</option>
 
-  <option value="547">Nour Benali (Sétif) (C030)</option>
+  <option value="592">Nour Benali (Sétif) (C030)</option>
 
-  <option value="538">Nour Cherif (Constantine) (C021)</option>
+  <option value="583">Nour Cherif (Constantine) (C021)</option>
 
-  <option value="537">Rania Ziani (Béjaïa) (C020)</option>
+  <option value="582">Rania Ziani (Béjaïa) (C020)</option>
 
-  <option value="530">Riad Belkacem (Constantine) (C013)</option>
+  <option value="575">Riad Belkacem (Constantine) (C013)</option>
 
-  <option value="553">Riad Kaci (Béjaïa) (C036)</option>
+  <option value="598">Riad Kaci (Béjaïa) (C036)</option>
 
-  <option value="557">Riad Kaci (Oran) (C040)</option>
+  <option value="602">Riad Kaci (Oran) (C040)</option>
 
-  <option value="559">Riad Ziani (Alger) (C042)</option>
+  <option value="604">Riad Ziani (Alger) (C042)</option>
 
-  <option value="518">Samir Belkacem (Tizi Ouzou) (C001)</option>
+  <option value="563">Samir Belkacem (Tizi Ouzou) (C001)</option>
 
-  <option value="528">Sara Bouzid (Constantine) (C011)</option>
+  <option value="573">Sara Bouzid (Constantine) (C011)</option>
 
-  <option value="540">Sara Cherif (Annaba) (C023)</option>
+  <option value="585">Sara Cherif (Annaba) (C023)</option>
 
-  <option value="539">Sara Ziani (Constantine) (C022)</option>
+  <option value="584">Sara Ziani (Constantine) (C022)</option>
 
-  <option value="550">Selma Taleb (Béjaïa) (C033)</option>
+  <option value="595">Selma Taleb (Béjaïa) (C033)</option>
 
-  <option value="555">Sofiane Haddad (Blida) (C038)</option>
+  <option value="600">Sofiane Haddad (Blida) (C038)</option>
 
-  <option value="535">Sofiane Taleb (Batna) (C018)</option>
+  <option value="580">Sofiane Taleb (Batna) (C018)</option>
 
-  <option value="527">Yasmine Amrani (Blida) (C010)</option>
+  <option value="572">Yasmine Amrani (Blida) (C010)</option>
 
-  <option value="560">Yasmine Saidi (Blida) (C043)</option>
+  <option value="605">Yasmine Saidi (Blida) (C043)</option>
 
 </select></label>
     <label class="field"><span>ملاحظة <small>اختياري</small></span><input type="text" name="e-note" maxlength="200" id="id_e-note"></label>

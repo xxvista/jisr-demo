@@ -500,13 +500,8 @@ textarea,input[name^="t_"],select[name^="t_"]{min-height: 44px;}
 .field em::before{content: "!"; display: inline-grid; place-items: center; width: 16px; height: 16px; margin-inline-end: 6px; border-radius: 50%; background: var(--bad); color: #fff; font-size: var(--fs-xs); font-weight: 800; vertical-align: 1px;}
 .field.has-error > span{color: var(--bad);}
 .field.has-error input,.field.has-error select,.field.has-error textarea{border-width: 2px;}
-@media screen and (prefers-color-scheme: dark) {
-  body.site{--ink: #e6ece9; --ink-2: #c4cdc9; --muted: #a0aba7; --faint: #6b7873; --line: #2a3431; --line-2: #3a4642; --soft: #1b2321; --soft-2: #242e2b; --canvas: #0f1513; --card: #161e1c; --glass: rgba(22, 30, 28, .94); --glass-page: rgba(15, 21, 19, .92); --ink-fill: #2c3835; --accent: #62c9b0; --accent-600: #86d8c3; --accent-50: #133129; --accent-100: #1d4339; --accent-fill: #13705f; --sand: #d6a94c; --sand-ink: #e4bc6c; --sand-50: #2a2417; --warn: #f2bd5a; --warn-50: #2b2314; --warn-200: #5c4822; --bad: #ff8f80; --bad-50: #341a17; --bad-200: #6e2e27; --info: #9bb8f6; --info-50: #182137; --info-200: #2e3d66; --violet: #bba6f6; --violet-50: #211a37; --violet-200: #3c3066; --sand-200: #5a4822; --shadow-1: 0 1px 2px rgba(0, 0, 0, .4); --shadow-2: 0 10px 30px rgba(0, 0, 0, .45); --shadow-up: 0 -6px 24px rgba(0, 0, 0, .4); color-scheme: dark; background: var(--canvas); color: var(--ink);}
-  body.site.landing{background: var(--card);}
-  body.site .toast.error,body.site .field em::before{background: #b42318; border-color: #b42318;}
-  body.site .phone-mock{background: #000;}
-  body.site img{opacity: .92;}
-  body.site .jisr-mark{box-shadow: inset 0 -3px 0 var(--sand);}
+@media screen {
+  body.site .field em::before{background: #b42318; border-color: #b42318;}
 }
 .pill.s-received{background: var(--violet-50); color: var(--violet); border-color: var(--violet-200);}
 .pill.s-checked{background: var(--sand-50); color: var(--sand-ink); border-color: var(--sand-200);}
@@ -519,3 +514,6 @@ textarea,input[name^="t_"],select[name^="t_"]{min-height: 44px;}
 .job-tablist label{flex: 1 1 auto; justify-content: center;}
 .pub-foot-end > nav{display: flex; flex-wrap: wrap; gap: 4px; min-width: 0; max-width: 100%;}
 .land-maker > div{flex: 1; min-width: 0; overflow-wrap: anywhere;}
+.theme-foot{display: inline-flex; gap: 4px;}
+.theme-foot button{min-height: 44px; padding: 0 12px; border: 1px solid var(--line); border-radius: var(--r-pill); background: none; color: var(--ink-2); font: 600 13px var(--font); cursor: pointer;}
+.theme-foot button.on{background: var(--accent-fill); border-color: var(--accent-fill); color: #fff;}
