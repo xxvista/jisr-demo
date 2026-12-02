@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Commercial invoice INV-48-00333-20261202</title>
+<link rel="stylesheet" href="../static/core/app.css">
+</head>
+<body>
+<main class="page invoice">
+  <nav class="page-nav noprint">
+    <a class="btn ghost" href="handovers_333.html">←</a>
+    <button class="btn" onclick="window.print()">Print / save as PDF</button>
+    <span class="lang-switch">
+      <a href="?lang=en" class="on">EN</a>
+      <a href="?lang=fr">FR</a>
+      <a href="?lang=ar">AR</a>
+    </span>
+  </nav>
+
+
+  <div class="alert bad"><strong>Invoice cannot be generated: real data is missing:</strong>
+    <ul><li>Câble USB-C: real unit price (CNY) is missing</li></ul>
+  </div>
+  
+  <form method="post" class="stack-form invoice-fix">
+    <p class="help">Type the real data from the supplier&#x27;s invoice, then save: the invoice is made at once.</p>
+    
+    <fieldset class="card-form">
+      <legend><strong>Câble USB-C</strong> <small dir="ltr">YT992971423495</small></legend>
+      
+      <label class="field"><span>Unit price (CNY)</span><input name="price_6584" inputmode="decimal" placeholder="12.5"></label>
+    </fieldset>
+    
+    <button class="btn block" type="submit">Save and make the invoice</button>
+  </form>
+  
+
+</main>
+<script src="../static/core/vendor/zxing-0.21.3.min.js"></script>
+<script>
+// Draw the trip QR code as SVG (sharp when printed).
+(function () {
+  var box = document.getElementById("trip-qr");
+  if (!box || !window.ZXing) return;
+  var svg = new ZXing.BrowserQRCodeSvgWriter().write(box.dataset.qr, 112, 112);
+  box.appendChild(svg);
+})();
+</script>
+<script src="../static/demo.js" data-lang="fr"></script></body>
+</html>

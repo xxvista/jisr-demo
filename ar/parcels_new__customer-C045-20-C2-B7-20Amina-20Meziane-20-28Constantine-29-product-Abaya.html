@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0f1513" media="(prefers-color-scheme: dark)">
+<title>Receive or record a parcel · Jisr</title>
+<link rel="stylesheet" href="../static/core/app.css">
+
+<link rel="icon" type="image/png" sizes="32x32" href="../static/core/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="../static/core/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Bureau Démo">
+</head>
+<body class="site task" data-no-trail>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5z"/><path d="M3 7.5 12 12l9-4.5"/><path d="M12 12v9"/></symbol>
+  <symbol id="i-inbox" viewBox="0 0 24 24"><path d="M3 13h5l1.5 3h5l1.5-3h5"/><path d="M5.5 5h13L21 13v6H3v-6z"/></symbol>
+  <symbol id="i-plane" viewBox="0 0 24 24"><path d="M21.5 2.5 10.5 13.5"/><path d="M21.5 2.5 14.5 21.5l-4-8-8-4z"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.5 3.4-5.5 6.5-5.5s5.7 2 6.5 5.5"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8"/><path d="M18 14.8c1.8.7 3 2.5 3.5 5.2"/></symbol>
+  <symbol id="i-user-plus" viewBox="0 0 24 24"><circle cx="10" cy="8" r="3.5"/><path d="M3.5 20c.8-3.5 3.4-5.5 6.5-5.5 1.5 0 2.9.5 4 1.3"/><path d="M19 14v6M16 17h6"/></symbol>
+  <symbol id="i-card" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2.2"/><path d="M5.8 16c.6-1.5 1.8-2.3 3.2-2.3s2.6.8 3.2 2.3"/><path d="M15 10h3M15 13.5h3"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.4A8.5 8.5 0 1 1 21 12z"/></symbol>
+  <symbol id="i-edit" viewBox="0 0 24 24"><path d="M4 20h4L19 9a2.8 2.8 0 0 0-4-4L4 16z"/><path d="m13.5 6.5 4 4"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+  <symbol id="i-battery" viewBox="0 0 24 24"><rect x="2" y="7" width="17" height="10" rx="2"/><path d="M22 11v2"/><path d="M6 10v4M9.5 10v4"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M10.3 4.2 2.6 17.5A2 2 0 0 0 4.3 20.5h15.4a2 2 0 0 0 1.7-3L13.7 4.2a2 2 0 0 0-3.4 0z"/><path d="M12 9.5v4M12 17h.01"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
+  <symbol id="i-logout" viewBox="0 0 24 24"><path d="M15 4h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3"/><path d="M10 17l-5-5 5-5M5 12h11"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M11 12l8-8M16 7l3 3"/></symbol>
+  <symbol id="i-wechat" viewBox="0 0 24 24"><path d="M9.5 4C5.4 4 2 6.8 2 10.2c0 1.9 1 3.6 2.7 4.7L4 17.5l2.9-1.5c.8.2 1.7.4 2.6.4"/><path d="M15.5 9.5c-3.6 0-6.5 2.4-6.5 5.3s2.9 5.3 6.5 5.3c.7 0 1.4-.1 2-.3l2.5 1.2-.6-2.2c1.6-1 2.6-2.4 2.6-4 0-2.9-2.9-5.3-6.5-5.3z"/><circle cx="7" cy="9" r=".6"/><circle cx="12" cy="9" r=".6"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-6.5 10-6.5S22 12 22 12s-3.5 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.5"/></symbol>
+  <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h13v4"/><path d="M3 7v11a2 2 0 0 0 2 2h15V9H5a2 2 0 0 1-2-2z"/><circle cx="16" cy="14.5" r="1"/></symbol>
+  <symbol id="i-clipboard" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1"/><path d="m9 13 2 2 4-4"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2z"/><path d="M4 20a2 2 0 0 0 2 1h13v-3"/><path d="M8 7h7"/></symbol>
+  <symbol id="i-settings" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1 7 17M17 7l2.1-2.1"/></symbol>
+  <symbol id="i-scan" viewBox="0 0 24 24"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3"/><path d="M7.5 9v6M10.5 9v6M13.5 9v6M16.5 9v6"/></symbol>
+  <symbol id="i-scale" viewBox="0 0 24 24"><path d="M6 8h12l2 12H4z"/><circle cx="12" cy="5" r="2"/></symbol>
+  <symbol id="i-store" viewBox="0 0 24 24"><path d="M4 9.5 5.5 4h13L20 9.5"/><path d="M4 9.5a2.7 2.7 0 0 0 5.3 0 2.7 2.7 0 0 0 5.4 0 2.7 2.7 0 0 0 5.3 0"/><path d="M5 11.5V20h14v-8.5"/><path d="M10 20v-5h4v5"/></symbol>
+</svg>
+
+<header class="appbar">
+  <div class="appbar-in">
+    <a class="brand" href="home.html"><span class="jisr-mark" aria-hidden="true"></span>Jisr</a>
+    <span class="office">Bureau Démo</span>
+    <nav class="topnav" aria-label="Main">
+      <a href="home.html"><svg class="i"><use href="#i-home"/></svg>الرئيسية</a>
+      <a href="parcels.html" class="on" aria-current="page"><svg class="i"><use href="#i-box"/></svg>الطرود</a>
+      <a href="trips.html"><svg class="i"><use href="#i-plane"/></svg>الرحلات</a>
+      <a href="customers.html"><svg class="i"><use href="#i-users"/></svg>الأشخاص</a>
+      <a href="ledger.html"><svg class="i"><use href="#i-book"/></svg>السجل المالي</a>
+    </nav>
+    <div class="appbar-end">
+      <form class="topsearch" action="/search/" method="get" role="search">
+        <svg class="i"><use href="#i-search"/></svg>
+        <input type="search" name="q" value="" placeholder="ابحث برقم التتبع أو الاسم أو الهاتف…" aria-label="بحث" enterkeyhint="search">
+      </form>
+      <button class="btn small new-btn" type="button" popovertarget="create"><svg class="i"><use href="#i-plus"/></svg>جديد</button>
+      <a class="icon-btn search-btn" href="search.html" aria-label="بحث"><svg class="i"><use href="#i-search"/></svg></a>
+      <details class="menu">
+        <summary class="me" aria-label="الحساب">B</summary>
+        <div class="menu-pop">
+          <div class="menu-head"><strong>Boss</strong><span>المدير · Bureau Démo</span></div>
+          <form method="post" action="/language/" class="lang-pick"><input type="hidden" name="next" value="/parcels/new/?customer=C045%20%C2%B7%20Amina%20Meziane%20%28Constantine%29&amp;product=Abaya"><span>اللغة</span><button type="submit" name="language" value="en" lang="en">الإنجليزية</button><button type="submit" name="language" value="fr" lang="fr">الفرنسية</button><button type="submit" name="language" value="ar" class="on" aria-current="true" lang="ar">العربية</button></form>
+          <a href="ledger.html"><svg class="i"><use href="#i-book"/></svg>السجل المالي</a>
+          <a href="cash.html"><svg class="i"><use href="#i-wallet"/></svg>عد الصندوق</a>
+          <a href="price-list.html"><svg class="i"><use href="#i-tag"/></svg>قائمة الأسعار</a>
+          <a href="rates.html"><svg class="i"><use href="#i-wallet"/></svg>أسعار اليوم</a>
+          <a href="office.html"><svg class="i"><use href="#i-settings"/></svg>إعدادات المكتب</a>
+          <a href="staff.html"><svg class="i"><use href="#i-users"/></svg>الموظفون</a>
+          <a href="trash.html"><svg class="i"><use href="#i-x"/></svg>المحذوفة مؤخرا</a>
+          <a href="guide.html"><svg class="i"><use href="#i-book"/></svg>كيف تستعمل Jisr</a>
+          
+          <a href="support.html"><svg class="i"><use href="#i-phone"/></svg>الدعم</a>
+          <a href="#" data-off><svg class="i"><use href="#i-key"/></svg>تغيير كلمة السر</a>
+          <a href="report.html"><svg class="i"><use href="#i-book"/></svg>التقارير</a>
+          
+          
+          <form method="post" action="/logout/"><button type="submit"><svg class="i"><use href="#i-logout"/></svg>تسجيل الخروج</button></form>
+          <small class="menu-version">Jisr 1.0</small>
+        </div>
+      </details>
+    </div>
+  </div>
+</header>
+<div class="demo-banner visitor-demo" role="status">عرض تجريبي: بيانات وهمية، لا يُحفظ شيء.</div>
+
+
+
+
+
+<main class="page narrow">
+
+<a class="back" href="parcels.html"><svg class="i"><use href="#i-back"/></svg>رجوع</a>
+<h1>Receive or record a parcel</h1>
+<p class="lead">Type the products that were ordered: when the box is opened, the app compares.</p>
+
+
+<form method="post" class="stack-form" data-enter-next><input type="hidden" name="once" value="09d9fad1e18e4df5afc94ae751f88c7c">
+  
+  
+    
+    
+    
+    
+    <label class="field">
+      <span>رقم التتبع <small>اختياري</small></span>
+      <span class="with-scan"><input type="text" name="tracking_number" autocapitalize="characters" autocomplete="off" maxlength="80" id="id_tracking_number"><button type="button" class="scan-btn" data-scan="#id_tracking_number" aria-label="امسح الرمز الشريطي"><svg class="i"><use href="#i-scan"/></svg></button></span>
+      
+      
+    </label>
+    
+    
+    
+    
+    
+  
+    <div class="pick" data-pick><div class="seg-pick" role="radiogroup" aria-label="Existing customer أو new customer">
+  <label><input type="radio" name="customer_pick" value="old" data-pick-choice checked><span>Existing customer</span></label>
+  <label><input type="radio" name="customer_pick" value="new" data-pick-choice><span><svg class="i sm"><use href="#i-plus"/></svg>New customer</span></label>
+</div>
+<div data-pick-pane="old">
+    
+    
+    
+    <label class="field">
+      <span>زبون <small>اختياري</small></span>
+      <input type="text" name="customer_q" value="C045 · Amina Meziane (Constantine)" list="customers" autocomplete="off" placeholder="Code, name or phone" id="id_customer_q">
+      
+      
+    </label>
+    
+    
+    
+    </div>
+    
+  
+    
+    <div data-pick-pane="new" hidden>
+    
+    
+    <label class="field">
+      <span>الاسم</span>
+      <input type="text" name="new_customer_name" id="id_new_customer_name">
+      
+      
+    </label>
+    
+    
+    
+    
+    
+  
+    
+    
+    
+    
+    <label class="field">
+      <span>الهاتف <small>اختياري</small></span>
+      <input type="text" name="new_customer_phone" inputmode="tel" id="id_new_customer_phone">
+      
+      
+    </label>
+    
+    
+    
+    
+    
+  
+    
+    
+    
+    
+    <label class="field">
+      <span>لغة الرسائل <small>اختياري</small></span>
+      <select name="new_customer_language" id="id_new_customer_language">
+  <option value="fr" selected>Français</option>
+
+  <option value="ar">العربية</option>
+
+  <option value="en">English</option>
+
+</select>
+      
+      
+    </label>
+    
+    
+    
+    
+    </div></div>
+  
+    
+    
+    
+    
+    <div class="field">
+      <span>Kind</span>
+      <span class="seg-pick big" role="radiogroup" style="grid-template-columns: repeat(2, 1fr)"><label><input type="radio" name="kind" value="sourcing"><span>مشترى للزبون</span></label><label><input type="radio" name="kind" value="forward" checked><span>طلبية الزبون الخاصة</span></label></span>
+      
+      
+      
+    </div>
+    
+    
+    
+    
+    
+  
+    
+    
+    
+    
+    <label class="field">
+      <span>المورد <small>اختياري</small></span>
+      <input type="text" name="supplier_q" list="suppliers" autocomplete="off" placeholder="Start typing: suggestions appear" maxlength="160" id="id_supplier_q">
+      
+      
+    </label>
+    
+    
+    
+    
+    
+  
+    
+    
+    
+    
+    <label class="field">
+      <span>الطلبية أخذها <small>اختياري</small></span>
+      <select name="taken_by" id="id_taken_by">
+  <option value="">---------</option>
+
+  <option value="194">Alg</option>
+
+  <option value="191" selected>Boss</option>
+
+  <option value="193">Sourcing</option>
+
+  <option value="192">Staff</option>
+
+</select>
+      
+      
+    </label>
+    
+    
+    
+    
+    
+  
+    
+    
+    
+    
+    <div class="field">
+      <span>Status</span>
+      <span class="seg-pick big" role="radiogroup" style="grid-template-columns: repeat(3, 1fr)"><label><input type="radio" name="status" value="ordered" checked><span>مطلوب</span></label><label><input type="radio" name="status" value="received"><span>مستلم في الصين</span></label><label><input type="radio" name="status" value="stored"><span>في المخزن</span></label></span>
+      
+      
+      
+    </div>
+    
+    
+    
+    
+    
+  
+    
+    
+    
+    
+    <label class="field">
+      <span>التاريخ <small>اختياري</small></span>
+      <input type="date" name="received_on" value="2026-12-02" id="id_received_on">
+      
+      
+    </label>
+    
+    
+    
+    
+    
+  
+    
+    
+    
+    <details class="add-note"><summary>+ إضافة ملاحظة</summary>
+    <label class="field">
+      <span>ملاحظات <small>اختياري</small></span>
+      <textarea name="notes" cols="40" rows="2" id="id_notes">
+</textarea>
+      
+      
+    </label>
+    </details>
+    
+    
+    
+    
+  
+  
+  <fieldset class="order-lines">
+    <legend>المنتجات المطلوبة <small>يقارن الطرد بهذا عند فتحه</small></legend>
+    <div id="order-rows" class="priced">
+      
+      <div class="order-row priced">
+        <input class="desc" name="p_desc" value="Abaya" list="products" autocomplete="off" placeholder="المنتج، مثال: غطاء هاتف" aria-label="المنتج">
+        <label><span>الكمية</span><input name="p_qty" value="" inputmode="numeric" placeholder="0"></label>
+        <label><span>الوزن كغ</span><input name="p_kg" value="" inputmode="decimal" placeholder="اختياري"></label>
+        <label><span>يوان للقطعة</span><input name="p_price" value="" inputmode="decimal" placeholder="اختياري"></label>
+        
+        <label class="wide"><span>النقل دج</span><input name="p_cprice" value="" inputmode="decimal" placeholder="اختياري"></label>
+        <label><span>لكل</span><select name="p_cunit"><option value="kg">للكيلو</option><option value="piece">للقطعة</option></select></label>
+        
+        <details class="row-more">
+          <summary>تفاصيل أكثر <small data-more-sum data-icon="🔋"></small></summary>
+          <div class="row-more-in">
+            <label class="check"><input type="checkbox" data-flag="p_battery"> <span>يحتوي على بطارية</span></label>
+            <input type="hidden" name="p_battery" value="0">
+            <label class="check"><input type="checkbox" data-flag="p_restricted"> <span>خارج الاستيراد المصغر (هواتف، قطع غيار…)</span></label>
+            <input type="hidden" name="p_restricted" value="0">
+          </div>
+        </details>
+      </div>
+      
+    </div>
+    <button class="btn ghost small" type="button" id="add-row"><svg class="i"><use href="#i-plus"/></svg>أضف منتجا</button>
+    <p class="help">يمكن ترك الوزن والأسعار فارغة وإضافتها أو تغييرها لاحقا في صفحة الطرد. النقل دج هو ما يدفعه الزبون لجلب المنتج (للكيلو أو للقطعة).</p>
+  </fieldset>
+  
+  <datalist id="customers"><option value="C012 · Lina Ziani (Sétif)"><option value="C006 · Ayoub Larbi (Blida)"><option value="C011 · Sara Bouzid (Constantine)"><option value="C032 · Khadidja Haddad (Batna)"><option value="C010 · Yasmine Amrani (Blida)"><option value="C043 · Yasmine Saidi (Blida)"><option value="C029 · Meriem Brahimi (Tizi Ouzou)"><option value="C023 · Sara Cherif (Annaba)"><option value="C041 · Ayoub Benali (Annaba)"><option value="C018 · Sofiane Taleb (Batna)"><option value="C034 · Islam Mansouri (Tizi Ouzou)"><option value="C015 · Houda Ouali (Tizi Ouzou)"><option value="C002 · Islam Kaci (Oran)"><option value="C038 · Sofiane Haddad (Blida)"><option value="C027 · Asma Mansouri (Béjaïa)"><option value="C008 · Islam Bouzid (Oran)"><option value="C036 · Riad Kaci (Béjaïa)"><option value="C031 · Lina Taleb (Oran)"><option value="C001 · Samir Belkacem (Tizi Ouzou)"><option value="C039 · Hichem Hamidi (Sétif)"><option value="C021 · Nour Cherif (Constantine)"><option value="C040 · Riad Kaci (Oran)"><option value="C033 · Selma Taleb (Béjaïa)"><option value="C005 · Karim Djebbar (Alger)"><option value="C035 · Djamel Belkacem (Annaba)"><option value="C003 · Meriem Bouzid (El Eulma)"><option value="C009 · Karim Haddad (Blida)"><option value="C004 · Meriem Meziane (Béjaïa)"><option value="C030 · Nour Benali (Sétif)"><option value="C016 · Ayoub Saidi (Oran)"><option value="C026 · Imane Belkacem (El Eulma)"><option value="C045 · Amina Meziane (Constantine)"><option value="C028 · Khadidja Djebbar (Annaba)"><option value="C037 · Ayoub Benali (Tizi Ouzou)"><option value="C022 · Sara Ziani (Constantine)"><option value="C014 · Fares Messaoudi (El Eulma)"><option value="C020 · Rania Ziani (Béjaïa)"><option value="C042 · Riad Ziani (Alger)"><option value="C019 · Amina Benali (Constantine)"><option value="C044 · Amina Taleb (Constantine)"><option value="C025 · Asma Hamidi (Batna)"><option value="C013 · Riad Belkacem (Constantine)"><option value="C024 · Karim Mansouri (Tizi Ouzou)"><option value="C007 · Asma Amrani (Blida)"><option value="C017 · Nour Benali (Oran)"></datalist>
+  <datalist id="suppliers"><option value="DEMO Foshan Factory"><option value="DEMO Taobao Shop"><option value="DEMO 1688 Seller"><option value="DEMO Pinduoduo Shop"><option value="DEMO Baiyun Leather Store"><option value="DEMO Shahe Clothes"><option value="DEMO Huaqiang Phone Parts"><option value="DEMO Yiwu Trading"></datalist>
+  <datalist id="products"><option value="Console de jeu portable" data-price="274.20" label="274.20 CNY last time"><option value="Ruban LED 5m" data-price="12.48" label="12.48 CNY last time"><option value="Brosse à dents électrique" data-price="48.82" label="48.82 CNY last time"><option value="Batterie externe 10000mAh" data-price="38.79" label="38.79 CNY last time"><option value="Lunettes de soleil" data-price="23.92" label="23.92 CNY last time"><option value="Téléphone Redmi Note 13" data-price="874.39" label="874.39 CNY last time"><option value="Coffret maquillage" data-price="33.68" label="33.68 CNY last time"><option value="Foulard femme" data-price="8.48" label="8.48 CNY last time"><option value="Coque de téléphone" data-price="4.60" label="4.60 CNY last time"><option value="Support téléphone voiture" data-price="8.22" label="8.22 CNY last time"><option value="Montre connectée" data-price="105.72" label="105.72 CNY last time"><option value="Pièces de rechange auto (plaquettes de frein)" data-price="55.87" label="55.87 CNY last time"><option value="Câble USB-C" data-price="2.21" label="2.21 CNY last time"><option value="Écouteurs sans fil" data-price="48.54" label="48.54 CNY last time"><option value="Abaya" data-price="90.19" label="90.19 CNY last time"><option value="Pièces Kia Picanto (filtres)" data-price="31.72" label="31.72 CNY last time"><option value="Bracelet de montre" data-price="8.69" label="8.69 CNY last time"><option value="Parfum 50ml" data-price="16.26" label="16.26 CNY last time"><option value="Set de couteaux de cuisine" data-price="38.96" label="38.96 CNY last time"><option value="Enceinte Bluetooth" data-price="73.39" label="73.39 CNY last time"><option value="Sac à main" data-price="44.54" label="44.54 CNY last time"><option value="Baskets" data-price="94.08" label="94.08 CNY last time"><option value="Sèche-cheveux" data-price="76.26" label="76.26 CNY last time"><option value="T-shirt enfant" data-price="15.30" label="15.30 CNY last time"><option value="Smartphone"></datalist>
+  <script id="cust-products" type="application/json">{"C012 \u00b7 Lina Ziani (S\u00e9tif)": ["Console de jeu portable", "Ruban LED 5m", "T\u00e9l\u00e9phone Redmi Note 13", "Lunettes de soleil", "\u00c9couteurs sans fil", "Baskets", "Pi\u00e8ces Kia Picanto (filtres)", "Bracelet de montre", "Smartphone", "T-shirt enfant"], "C006 \u00b7 Ayoub Larbi (Blida)": ["Brosse \u00e0 dents \u00e9lectrique", "Ruban LED 5m", "Montre connect\u00e9e", "Coffret maquillage", "\u00c9couteurs sans fil", "C\u00e2ble USB-C", "Pi\u00e8ces de rechange auto (plaquettes de frein)", "T-shirt enfant", "Lunettes de soleil", "Support t\u00e9l\u00e9phone voiture", "Coque de t\u00e9l\u00e9phone", "Pi\u00e8ces Kia Picanto (filtres)", "Baskets"], "C011 \u00b7 Sara Bouzid (Constantine)": ["Batterie externe 10000mAh", "Lunettes de soleil", "T\u00e9l\u00e9phone Redmi Note 13", "Sac \u00e0 main", "Smartphone", "Console de jeu portable", "C\u00e2ble USB-C", "Parfum 50ml", "Baskets", "Pi\u00e8ces de rechange auto (plaquettes de frein)", "Brosse \u00e0 dents \u00e9lectrique"], "C032 \u00b7 Khadidja Haddad (Batna)": ["Coffret maquillage", "Foulard femme", "Enceinte Bluetooth", "Lunettes de soleil", "Coque de t\u00e9l\u00e9phone", "Parfum 50ml", "C\u00e2ble USB-C", "Ruban LED 5m", "T\u00e9l\u00e9phone Redmi Note 13", "Abaya", "S\u00e8che-cheveux", "Montre connect\u00e9e", "T-shirt enfant", "Console de jeu portable"], "C010 \u00b7 Yasmine Amrani (Blida)": ["Coque de t\u00e9l\u00e9phone", "Support t\u00e9l\u00e9phone voiture", "Montre connect\u00e9e", "Pi\u00e8ces de rechange auto (plaquettes de frein)", "Batterie externe 10000mAh", "C\u00e2ble USB-C", "Baskets", "Sac \u00e0 main", "Console de jeu portable", "Coffret maquillage", "Abaya", "\u00c9couteurs sans fil", "Brosse \u00e0 dents \u00e9lectrique", "S\u00e8che-cheveux", "Lunettes de soleil"], "C043 \u00b7 Yasmine Saidi (Blida)": ["C\u00e2ble USB-C", "\u00c9couteurs sans fil", "Abaya", "Enceinte Bluetooth", "Coffret maquillage", "S\u00e8che-cheveux", "Parfum 50ml", "Console de jeu portable", "Set de couteaux de cuisine", "Pi\u00e8ces Kia Picanto (filtres)", "Ruban LED 5m", "Foulard femme", "Sac \u00e0 main"], "C029 \u00b7 Meriem Brahimi (Tizi Ouzou)": ["Console de jeu portable", "Pi\u00e8ces Kia Picanto (filtres)", "T\u00e9l\u00e9phone Redmi Note 13", "C\u00e2ble USB-C", "Ruban LED 5m", "Foulard femme", "Coffret maquillage"], "C023 \u00b7 Sara Cherif (Annaba)": ["Bracelet de montre", "Foulard femme", "Coffret maquillage", "Enceinte Bluetooth", "Batterie externe 10000mAh", "Pi\u00e8ces de rechange auto (plaquettes de frein)", "Set de couteaux de cuisine", "T\u00e9l\u00e9phone Redmi Note 13", "Montre connect\u00e9e"], "C041 \u00b7 Ayoub Benali (Annaba)": ["Lunettes de soleil", "Pi\u00e8ces Kia Picanto (filtres)", "Brosse \u00e0 dents \u00e9lectrique", "Console de jeu portable", "Bracelet de montre", "Parfum 50ml", "\u00c9couteurs sans fil", "S\u00e8che-cheveux", "T\u00e9l\u00e9phone Redmi Note 13", "Baskets", "Smartphone", "Sac \u00e0 main", "Batterie externe 10000mAh"], "C018 \u00b7 Sofiane Taleb (Batna)": ["Parfum 50ml", "Set de couteaux de cuisine", "Coque de t\u00e9l\u00e9phone", "Coffret maquillage", "Smartphone"], "C034 \u00b7 Islam Mansouri (Tizi Ouzou)": ["Foulard femme", "Pi\u00e8ces de rechange auto (plaquettes de frein)", "Enceinte Bluetooth", "Sac \u00e0 main", "Ruban LED 5m", "Coque de t\u00e9l\u00e9phone", "T\u00e9l\u00e9phone Redmi Note 13", "Lunettes de soleil", "S\u00e8che-cheveux", "Smartphone", "\u00c9couteurs sans fil", "T-shirt enfant"], "C015 \u00b7 Houda Ouali (Tizi Ouzou)": ["Enceinte Bluetooth", "Support t\u00e9l\u00e9phone voiture", "Pi\u00e8ces Kia Picanto (filtres)", "Abaya", "Lunettes de soleil", "C\u00e2ble USB-C", "\u00c9couteurs sans fil", "Foulard femme", "Set de couteaux de cuisine", "Parfum 50ml", "Montre connect\u00e9e", "Batterie externe 10000mAh", "Sac \u00e0 main", "Brosse \u00e0 dents \u00e9lectrique"], "C002 \u00b7 Islam Kaci (Oran)": ["Pi\u00e8ces Kia Picanto (filtres)", "Ruban LED 5m", "Montre connect\u00e9e", "\u00c9couteurs sans fil", "Smartphone", "Pi\u00e8ces de rechange auto (plaquettes de frein)", "Enceinte Bluetooth"], "C038 \u00b7 Sofiane Haddad (Blida)": ["Baskets", "\u00c9couteurs sans fil", "Bracelet de montre", "Foulard femme"], "C027 \u00b7 Asma Mansouri (B\u00e9ja\u00efa)": ["Lunettes de soleil", "Baskets", "Coque de t\u00e9l\u00e9phone", "Bracelet de montre"], "C008 \u00b7 Islam Bouzid (Oran)": ["T\u00e9l\u00e9phone Redmi Note 13", "Abaya", "Enceinte Bluetooth", "C\u00e2ble USB-C", "Montre connect\u00e9e", "Coffret maquillage", "Brosse \u00e0 dents \u00e9lectrique", "Sac \u00e0 main", "\u00c9couteurs sans fil", "T-shirt enfant", "Console de jeu portable"], "C036 \u00b7 Riad Kaci (B\u00e9ja\u00efa)": ["S\u00e8che-cheveux", "Sac \u00e0 main", "Console de jeu portable", "T-shirt enfant", "T\u00e9l\u00e9phone Redmi Note 13", "Support t\u00e9l\u00e9phone voiture", "C\u00e2ble USB-C", "Coffret maquillage", "Coque de t\u00e9l\u00e9phone", "Abaya", "Ruban LED 5m"], "C031 \u00b7 Lina Taleb (Oran)": ["Coffret maquillage", "Ruban LED 5m", "Batterie externe 10000mAh", "Montre connect\u00e9e", "Parfum 50ml", "Baskets", "Support t\u00e9l\u00e9phone voiture", "C\u00e2ble USB-C", "Pi\u00e8ces Kia Picanto (filtres)", "Foulard femme", "Pi\u00e8ces de rechange auto (plaquettes de frein)", "S\u00e8che-cheveux", "Console de jeu portable"], "C001 \u00b7 Samir Belkacem (Tizi Ouzou)": ["Lunettes de soleil", "Sac \u00e0 main", "Montre connect\u00e9e", "\u00c9couteurs sans fil", "Smartphone", "S\u00e8che-cheveux", "Pi\u00e8ces de rechange auto (plaquettes de frein)", "Baskets", "Abaya", "Bracelet de montre", "Coffret maquillage", "Enceinte Bluetooth", "Batterie externe 10000mAh"], "C039 \u00b7 Hichem Hamidi (S\u00e9tif)": ["\u00c9couteurs sans fil", "Abaya", "Set de couteaux de cuisine", "Pi\u00e8ces Kia Picanto (filtres)", "Baskets", "Support t\u00e9l\u00e9phone voiture", "Ruban LED 5m", "C\u00e2ble USB-C", "Foulard femme"], "C021 \u00b7 Nour Cherif (Constantine)": ["Abaya", "Coffret maquillage", "T\u00e9l\u00e9phone Redmi Note 13", "Brosse \u00e0 dents \u00e9lectrique", "Baskets", "Bracelet de montre", "Coque de t\u00e9l\u00e9phone"], "C040 \u00b7 Riad Kaci (Oran)": ["Console de jeu portable", "Bracelet de montre", "T-shirt enfant", "Enceinte Bluetooth", "\u00c9couteurs sans fil", "Montre connect\u00e9e", "Pi\u00e8ces de rechange auto (plaquettes de frein)"], "C033 \u00b7 Selma Taleb (B\u00e9ja\u00efa)": ["\u00c9couteurs sans fil", "Pi\u00e8ces Kia Picanto (filtres)"], "C005 \u00b7 Karim Djebbar (Alger)": ["C\u00e2ble USB-C", "Support t\u00e9l\u00e9phone voiture", "T\u00e9l\u00e9phone Redmi Note 13", "Coffret maquillage", "Batterie externe 10000mAh", "Montre connect\u00e9e", "\u00c9couteurs sans fil", "Enceinte Bluetooth", "Parfum 50ml", "Set de couteaux de cuisine"], "C035 \u00b7 Djamel Belkacem (Annaba)": ["Brosse \u00e0 dents \u00e9lectrique", "Montre connect\u00e9e", "Abaya", "Baskets", "Parfum 50ml", "C\u00e2ble USB-C", "T-shirt enfant"], "C003 \u00b7 Meriem Bouzid (El Eulma)": ["Console de jeu portable", "Bracelet de montre", "Montre connect\u00e9e", "Smartphone", "Brosse \u00e0 dents \u00e9lectrique", "Set de couteaux de cuisine", "Baskets", "S\u00e8che-cheveux", "Parfum 50ml", "Pi\u00e8ces Kia Picanto (filtres)", "Ruban LED 5m", "Lunettes de soleil", "Support t\u00e9l\u00e9phone voiture"], "C009 \u00b7 Karim Haddad (Blida)": ["Lunettes de soleil", "T-shirt enfant", "Montre connect\u00e9e", "Baskets", "Batterie externe 10000mAh", "Enceinte Bluetooth", "\u00c9couteurs sans fil", "T\u00e9l\u00e9phone Redmi Note 13", "Coque de t\u00e9l\u00e9phone", "Console de jeu portable"], "C004 \u00b7 Meriem Meziane (B\u00e9ja\u00efa)": ["Brosse \u00e0 dents \u00e9lectrique", "Batterie externe 10000mAh", "T\u00e9l\u00e9phone Redmi Note 13", "Coffret maquillage", "Set de couteaux de cuisine", "C\u00e2ble USB-C", "T-shirt enfant", "Montre connect\u00e9e", "Smartphone", "Abaya"], "C030 \u00b7 Nour Benali (S\u00e9tif)": ["Console de jeu portable", "Montre connect\u00e9e", "Sac \u00e0 main", "Set de couteaux de cuisine", "Brosse \u00e0 dents \u00e9lectrique", "\u00c9couteurs sans fil", "Coque de t\u00e9l\u00e9phone", "Coffret maquillage", "T\u00e9l\u00e9phone Redmi Note 13", "Parfum 50ml"], "C016 \u00b7 Ayoub Saidi (Oran)": ["\u00c9couteurs sans fil", "C\u00e2ble USB-C", "Set de couteaux de cuisine", "S\u00e8che-cheveux", "Console de jeu portable", "Coque de t\u00e9l\u00e9phone", "Pi\u00e8ces de rechange auto (plaquettes de frein)", "Smartphone", "Foulard femme", "Pi\u00e8ces Kia Picanto (filtres)", "T-shirt enfant"], "C026 \u00b7 Imane Belkacem (El Eulma)": ["Lunettes de soleil", "Brosse \u00e0 dents \u00e9lectrique", "Coffret maquillage", "Smartphone", "Foulard femme", "Parfum 50ml", "Set de couteaux de cuisine", "\u00c9couteurs sans fil", "S\u00e8che-cheveux", "Abaya", "T\u00e9l\u00e9phone Redmi Note 13"], "C045 \u00b7 Amina Meziane (Constantine)": ["Abaya", "Lunettes de soleil", "Ruban LED 5m", "S\u00e8che-cheveux", "Coque de t\u00e9l\u00e9phone", "Parfum 50ml", "Sac \u00e0 main", "Coffret maquillage", "Baskets", "\u00c9couteurs sans fil", "T\u00e9l\u00e9phone Redmi Note 13", "Bracelet de montre"], "C028 \u00b7 Khadidja Djebbar (Annaba)": ["Pi\u00e8ces de rechange auto (plaquettes de frein)", "Sac \u00e0 main", "Baskets", "Ruban LED 5m", "Abaya", "C\u00e2ble USB-C"], "C037 \u00b7 Ayoub Benali (Tizi Ouzou)": ["Baskets", "T-shirt enfant", "Brosse \u00e0 dents \u00e9lectrique", "Set de couteaux de cuisine"], "C022 \u00b7 Sara Ziani (Constantine)": ["Pi\u00e8ces Kia Picanto (filtres)", "\u00c9couteurs sans fil", "Coffret maquillage", "Batterie externe 10000mAh", "Coque de t\u00e9l\u00e9phone", "Parfum 50ml"], "C014 \u00b7 Fares Messaoudi (El Eulma)": ["\u00c9couteurs sans fil", "Parfum 50ml", "Console de jeu portable", "Lunettes de soleil"], "C020 \u00b7 Rania Ziani (B\u00e9ja\u00efa)": ["Smartphone", "T-shirt enfant", "Support t\u00e9l\u00e9phone voiture", "S\u00e8che-cheveux", "Enceinte Bluetooth", "Brosse \u00e0 dents \u00e9lectrique", "C\u00e2ble USB-C", "Abaya", "Console de jeu portable", "\u00c9couteurs sans fil"], "C042 \u00b7 Riad Ziani (Alger)": ["Batterie externe 10000mAh", "T-shirt enfant", "Brosse \u00e0 dents \u00e9lectrique", "T\u00e9l\u00e9phone Redmi Note 13", "Baskets", "C\u00e2ble USB-C", "\u00c9couteurs sans fil", "S\u00e8che-cheveux"], "C019 \u00b7 Amina Benali (Constantine)": ["Set de couteaux de cuisine", "Enceinte Bluetooth", "Bracelet de montre", "Baskets", "Support t\u00e9l\u00e9phone voiture", "Batterie externe 10000mAh", "Brosse \u00e0 dents \u00e9lectrique", "T-shirt enfant", "Ruban LED 5m"], "C044 \u00b7 Amina Taleb (Constantine)": ["Enceinte Bluetooth", "Bracelet de montre", "Support t\u00e9l\u00e9phone voiture", "\u00c9couteurs sans fil", "Parfum 50ml", "Ruban LED 5m", "Coffret maquillage", "Console de jeu portable"], "C025 \u00b7 Asma Hamidi (Batna)": ["Abaya", "Brosse \u00e0 dents \u00e9lectrique", "Coffret maquillage", "Foulard femme", "T-shirt enfant", "Support t\u00e9l\u00e9phone voiture"], "C013 \u00b7 Riad Belkacem (Constantine)": ["Enceinte Bluetooth", "Foulard femme", "Pi\u00e8ces Kia Picanto (filtres)", "Baskets", "Coffret maquillage", "S\u00e8che-cheveux", "\u00c9couteurs sans fil", "Parfum 50ml"], "C024 \u00b7 Karim Mansouri (Tizi Ouzou)": ["Parfum 50ml", "T\u00e9l\u00e9phone Redmi Note 13", "\u00c9couteurs sans fil", "T-shirt enfant", "Coque de t\u00e9l\u00e9phone", "S\u00e8che-cheveux"], "C007 \u00b7 Asma Amrani (Blida)": ["Batterie externe 10000mAh", "Ruban LED 5m", "Parfum 50ml", "Coque de t\u00e9l\u00e9phone", "Lunettes de soleil"], "C017 \u00b7 Nour Benali (Oran)": ["Bracelet de montre", "Pi\u00e8ces Kia Picanto (filtres)", "Foulard femme", "Montre connect\u00e9e", "Coffret maquillage", "Enceinte Bluetooth", "Baskets"]}</script>
+  <script id="battery-products" type="application/json">["batterie externe 10000mah", "brosse \u00e0 dents \u00e9lectrique", "console de jeu portable", "enceinte bluetooth", "montre connect\u00e9e", "t\u00e9l\u00e9phone redmi note 13", "\u00e9couteurs sans fil"]</script>
+  <script id="last-cprices" type="application/json">{"p": {"console de jeu portable": ["5300", "piece"], "ruban led 5m": ["4800", "kg"], "brosse \u00e0 dents \u00e9lectrique": ["5000", "kg"], "batterie externe 10000mah": ["4200", "kg"], "lunettes de soleil": ["4200", "kg"], "t\u00e9l\u00e9phone redmi note 13": ["7200", "piece"], "coffret maquillage": ["4200", "kg"], "foulard femme": ["4500", "kg"], "coque de t\u00e9l\u00e9phone": ["4200", "kg"], "support t\u00e9l\u00e9phone voiture": ["4500", "kg"], "pi\u00e8ces de rechange auto (plaquettes de frein)": ["4200", "kg"], "c\u00e2ble usb-c": ["5500", "kg"], "\u00e9couteurs sans fil": ["4200", "kg"], "abaya": ["4200", "kg"], "pi\u00e8ces kia picanto (filtres)": ["4800", "kg"], "bracelet de montre": ["5500", "kg"], "parfum 50ml": ["4200", "kg"], "set de couteaux de cuisine": ["4500", "kg"], "enceinte bluetooth": ["4800", "kg"], "sac \u00e0 main": ["4500", "kg"], "baskets": ["5000", "kg"], "montre connect\u00e9e": ["4200", "kg"], "s\u00e8che-cheveux": ["5500", "kg"], "t-shirt enfant": ["5000", "kg"], "smartphone": ["8300", "piece"]}, "c": {"C012 \u00b7 Lina Ziani (S\u00e9tif)": {"console de jeu portable": ["5300", "piece"], "ruban led 5m": ["4800", "kg"], "t\u00e9l\u00e9phone redmi note 13": ["7800", "piece"], "lunettes de soleil": ["4800", "kg"], "\u00e9couteurs sans fil": ["4800", "kg"], "baskets": ["4800", "kg"], "pi\u00e8ces kia picanto (filtres)": ["5000", "kg"], "bracelet de montre": ["4800", "kg"], "smartphone": ["7900", "piece"], "t-shirt enfant": ["4500", "kg"]}, "C006 \u00b7 Ayoub Larbi (Blida)": {"brosse \u00e0 dents \u00e9lectrique": ["5000", "kg"], "ruban led 5m": ["4500", "kg"], "montre connect\u00e9e": ["4200", "kg"], "coffret maquillage": ["4200", "kg"], "c\u00e2ble usb-c": ["4800", "kg"], "pi\u00e8ces de rechange auto (plaquettes de frein)": ["5000", "kg"], "\u00e9couteurs sans fil": ["4200", "kg"], "t-shirt enfant": ["5000", "kg"], "lunettes de soleil": ["5000", "kg"], "coque de t\u00e9l\u00e9phone": ["4500", "kg"], "pi\u00e8ces kia picanto (filtres)": ["5500", "kg"], "baskets": ["4800", "kg"]}, "C011 \u00b7 Sara Bouzid (Constantine)": {"batterie externe 10000mah": ["4200", "kg"], "lunettes de soleil": ["4200", "kg"], "t\u00e9l\u00e9phone redmi note 13": ["7200", "piece"], "sac \u00e0 main": ["5000", "kg"], "smartphone": ["8200", "piece"], "console de jeu portable": ["4800", "piece"], "c\u00e2ble usb-c": ["4500", "kg"], "parfum 50ml": ["4200", "kg"], "baskets": ["4800", "kg"], "pi\u00e8ces de rechange auto (plaquettes de frein)": ["4800", "kg"], "brosse \u00e0 dents \u00e9lectrique": ["5500", "kg"]}, "C032 \u00b7 Khadidja Haddad (Batna)": {"coffret maquillage": ["4200", "kg"], "foulard femme": ["4500", "kg"], "enceinte bluetooth": ["5500", "kg"], "lunettes de soleil": ["5500", "kg"], "coque de t\u00e9l\u00e9phone": ["4500", "kg"], "parfum 50ml": ["4800", "kg"], "c\u00e2ble usb-c": ["4200", "kg"], "ruban led 5m": ["5500", "kg"], "t\u00e9l\u00e9phone redmi note 13": ["7200", "piece"], "abaya": ["4500", "kg"], "s\u00e8che-cheveux": ["4200", "kg"], "montre connect\u00e9e": ["4200", "kg"], "t-shirt enfant": ["4500", "kg"], "console de jeu portable": ["5400", "piece"]}, "C010 \u00b7 Yasmine Amrani (Blida)": {"coque de t\u00e9l\u00e9phone": ["4200", "kg"], "support t\u00e9l\u00e9phone voiture": ["4500", "kg"], "pi\u00e8ces de rechange auto (plaquettes de frein)": ["4200", "kg"], "c\u00e2ble usb-c": ["4500", "kg"], "baskets": ["4200", "kg"], "sac \u00e0 main": ["4200", "kg"], "console de jeu portable": ["4700", "piece"], "abaya": ["4500", "kg"], "\u00e9couteurs sans fil": ["5500", "kg"], "brosse \u00e0 dents \u00e9lectrique": ["4200", "kg"], "s\u00e8che-cheveux": ["4200", "kg"], "coffret maquillage": ["4800", "kg"], "lunettes de soleil": ["4500", "kg"], "t-shirt enfant": ["5000", "kg"], "batterie externe 10000mah": ["5000", "kg"], "foulard femme": ["4500", "kg"]}, "C043 \u00b7 Yasmine Saidi (Blida)": {"c\u00e2ble usb-c": ["5500", "kg"], "\u00e9couteurs sans fil": ["4200", "kg"], "abaya": ["4200", "kg"], "enceinte bluetooth": ["4200", "kg"], "coffret maquillage": ["4200", "kg"], "s\u00e8che-cheveux": ["5000", "kg"], "parfum 50ml": ["5000", "kg"], "console de jeu portable": ["5100", "piece"], "set de couteaux de cuisine": ["4200", "kg"], "pi\u00e8ces kia picanto (filtres)": ["5500", "kg"], "ruban led 5m": ["5000", "kg"], "foulard femme": ["5000", "kg"], "sac \u00e0 main": ["5000", "kg"]}, "C029 \u00b7 Meriem Brahimi (Tizi Ouzou)": {"console de jeu portable": ["5200", "piece"], "pi\u00e8ces kia picanto (filtres)": ["4800", "kg"], "t\u00e9l\u00e9phone redmi note 13": ["7700", "piece"], "c\u00e2ble usb-c": ["4800", "kg"], "ruban led 5m": ["5000", "kg"], "foulard femme": ["4500", "kg"], "coffret maquillage": ["4500", "kg"]}, "C023 \u00b7 Sara Cherif (Annaba)": {"bracelet de montre": ["5500", "kg"], "foulard femme": ["4800", "kg"], "coffret maquillage": ["4800", "kg"], "enceinte bluetooth": ["4200", "kg"], "batterie externe 10000mah": ["5500", "kg"], "pi\u00e8ces de rechange auto (plaquettes de frein)": ["5000", "kg"], "set de couteaux de cuisine": ["4800", "kg"], "t\u00e9l\u00e9phone redmi note 13": ["7300", "piece"], "montre connect\u00e9e": ["4200", "kg"]}, "C041 \u00b7 Ayoub Benali (Annaba)": {"lunettes de soleil": ["5000", "kg"], "pi\u00e8ces kia picanto (filtres)": ["5500", "kg"], "brosse \u00e0 dents \u00e9lectrique": ["4500", "kg"], "console de jeu portable": ["4600", "piece"], "parfum 50ml": ["4500", "kg"], "\u00e9couteurs sans fil": ["5500", "kg"], "s\u00e8che-cheveux": ["4500", "kg"], "t\u00e9l\u00e9phone redmi note 13": ["7100", "piece"], "baskets": ["4800", "kg"], "smartphone": ["7800", "piece"], "sac \u00e0 main": ["4200", "kg"], "batterie externe 10000mah": ["4500", "kg"]}, "C018 \u00b7 Sofiane Taleb (Batna)": {"parfum 50ml": ["4200", "kg"], "set de couteaux de cuisine": ["4500", "kg"], "coffret maquillage": ["5500", "kg"], "smartphone": ["7500", "piece"]}, "C034 \u00b7 Islam Mansouri (Tizi Ouzou)": {"foulard femme": ["5500", "kg"], "pi\u00e8ces de rechange auto (plaquettes de frein)": ["4200", "kg"], "enceinte bluetooth": ["4800", "kg"], "sac \u00e0 main": ["4500", "kg"], "ruban led 5m": ["5500", "kg"], "coque de t\u00e9l\u00e9phone": ["4200", "kg"], "t\u00e9l\u00e9phone redmi note 13": ["7800", "piece"], "lunettes de soleil": ["5500", "kg"], "s\u00e8che-cheveux": ["4800", "kg"], "smartphone": ["7500", "piece"], "\u00e9couteurs sans fil": ["4500", "kg"], "t-shirt enfant": ["4200", "kg"]}, "C015 \u00b7 Houda Ouali (Tizi Ouzou)": {"enceinte bluetooth": ["5000", "kg"], "support t\u00e9l\u00e9phone voiture": ["4500", "kg"], "pi\u00e8ces kia picanto (filtres)": ["4500", "kg"], "abaya": ["4500", "kg"], "lunettes de soleil": ["5500", "kg"], "c\u00e2ble usb-c": ["4800", "kg"], "\u00e9couteurs sans fil": ["4200", "kg"], "foulard femme": ["5500", "kg"], "set de couteaux de cuisine": ["4800", "kg"], "parfum 50ml": ["4800", "kg"], "montre connect\u00e9e": ["5000", "kg"], "batterie externe 10000mah": ["5500", "kg"], "sac \u00e0 main": ["4800", "kg"], "brosse \u00e0 dents \u00e9lectrique": ["4200", "kg"]}, "C002 \u00b7 Islam Kaci (Oran)": {"pi\u00e8ces kia picanto (filtres)": ["4800", "kg"], "ruban led 5m": ["5500", "kg"], "montre connect\u00e9e": ["4500", "kg"], "\u00e9couteurs sans fil": ["4200", "kg"], "smartphone": ["7700", "piece"], "pi\u00e8ces de rechange auto (plaquettes de frein)": ["5000", "kg"], "enceinte bluetooth": ["4800", "kg"]}, "C038 \u00b7 Sofiane Haddad (Blida)": {"baskets": ["5000", "kg"], "\u00e9couteurs sans fil": ["5000", "kg"], "bracelet de montre": ["5500", "kg"], "foulard femme": ["4200", "kg"]}, "C027 \u00b7 Asma Mansouri (B\u00e9ja\u00efa)": {"lunettes de soleil": ["4800", "kg"], "baskets": ["5500", "kg"], "coque de t\u00e9l\u00e9phone": ["4800", "kg"], "bracelet de montre": ["5500", "kg"]}, "C008 \u00b7 Islam Bouzid (Oran)": {"t\u00e9l\u00e9phone redmi note 13": ["7600", "piece"], "abaya": ["4500", "kg"], "enceinte bluetooth": ["5000", "kg"], "c\u00e2ble usb-c": ["4200", "kg"], "montre connect\u00e9e": ["5500", "kg"], "coffret maquillage": ["5000", "kg"], "sac \u00e0 main": ["4200", "kg"], "\u00e9couteurs sans fil": ["4800", "kg"], "t-shirt enfant": ["5000", "kg"], "console de jeu portable": ["4700", "piece"]}, "C036 \u00b7 Riad Kaci (B\u00e9ja\u00efa)": {"s\u00e8che-cheveux": ["5500", "kg"], "sac \u00e0 main": ["4200", "kg"], "console de jeu portable": ["4600", "piece"], "t-shirt enfant": ["4800", "kg"], "t\u00e9l\u00e9phone redmi note 13": ["7600", "piece"], "support t\u00e9l\u00e9phone voiture": ["4500", "kg"], "c\u00e2ble usb-c": ["4500", "kg"], "coffret maquillage": ["4200", "kg"], "coque de t\u00e9l\u00e9phone": ["4800", "kg"], "abaya": ["5000", "kg"], "ruban led 5m": ["4800", "kg"]}, "C031 \u00b7 Lina Taleb (Oran)": {"coffret maquillage": ["5000", "kg"], "ruban led 5m": ["4800", "kg"], "batterie externe 10000mah": ["5500", "kg"], "montre connect\u00e9e": ["4200", "kg"], "parfum 50ml": ["4500", "kg"], "baskets": ["4800", "kg"], "support t\u00e9l\u00e9phone voiture": ["5500", "kg"], "c\u00e2ble usb-c": ["4800", "kg"], "pi\u00e8ces kia picanto (filtres)": ["4800", "kg"], "foulard femme": ["5500", "kg"], "pi\u00e8ces de rechange auto (plaquettes de frein)": ["4500", "kg"], "s\u00e8che-cheveux": ["4200", "kg"], "console de jeu portable": ["5000", "piece"]}, "C001 \u00b7 Samir Belkacem (Tizi Ouzou)": {"lunettes de soleil": ["5500", "kg"], "sac \u00e0 main": ["5000", "kg"], "montre connect\u00e9e": ["5000", "kg"], "\u00e9couteurs sans fil": ["4500", "kg"], "smartphone": ["8000", "piece"], "s\u00e8che-cheveux": ["4800", "kg"], "pi\u00e8ces de rechange auto (plaquettes de frein)": ["4500", "kg"], "baskets": ["4200", "kg"], "abaya": ["5000", "kg"], "bracelet de montre": ["5000", "kg"], "coffret maquillage": ["4800", "kg"], "enceinte bluetooth": ["5500", "kg"], "batterie externe 10000mah": ["4200", "kg"]}, "C039 \u00b7 Hichem Hamidi (S\u00e9tif)": {"abaya": ["4500", "kg"], "set de couteaux de cuisine": ["4200", "kg"], "\u00e9couteurs sans fil": ["4500", "kg"], "pi\u00e8ces kia picanto (filtres)": ["5500", "kg"], "support t\u00e9l\u00e9phone voiture": ["5500", "kg"], "ruban led 5m": ["5000", "kg"], "c\u00e2ble usb-c": ["5000", "kg"], "foulard femme": ["5500", "kg"], "baskets": ["4200", "kg"]}, "C021 \u00b7 Nour Cherif (Constantine)": {"abaya": ["5500", "kg"], "t\u00e9l\u00e9phone redmi note 13": ["7900", "piece"], "baskets": ["4200", "kg"], "bracelet de montre": ["5500", "kg"], "coffret maquillage": ["4200", "kg"], "coque de t\u00e9l\u00e9phone": ["4800", "kg"]}, "C040 \u00b7 Riad Kaci (Oran)": {"console de jeu portable": ["5300", "piece"], "bracelet de montre": ["4500", "kg"], "t-shirt enfant": ["5000", "kg"], "enceinte bluetooth": ["5500", "kg"], "\u00e9couteurs sans fil": ["4500", "kg"], "montre connect\u00e9e": ["4800", "kg"], "pi\u00e8ces de rechange auto (plaquettes de frein)": ["4500", "kg"]}, "C033 \u00b7 Selma Taleb (B\u00e9ja\u00efa)": {"\u00e9couteurs sans fil": ["4500", "kg"], "pi\u00e8ces kia picanto (filtres)": ["4200", "kg"]}, "C005 \u00b7 Karim Djebbar (Alger)": {"c\u00e2ble usb-c": ["5500", "kg"], "support t\u00e9l\u00e9phone voiture": ["4800", "kg"], "t\u00e9l\u00e9phone redmi note 13": ["7500", "piece"], "coffret maquillage": ["5000", "kg"], "batterie externe 10000mah": ["5500", "kg"], "montre connect\u00e9e": ["4500", "kg"], "\u00e9couteurs sans fil": ["4800", "kg"], "enceinte bluetooth": ["5000", "kg"], "parfum 50ml": ["5000", "kg"], "set de couteaux de cuisine": ["4200", "kg"]}, "C035 \u00b7 Djamel Belkacem (Annaba)": {"brosse \u00e0 dents \u00e9lectrique": ["5500", "kg"], "montre connect\u00e9e": ["4500", "kg"], "abaya": ["4800", "kg"], "baskets": ["4500", "kg"], "parfum 50ml": ["5000", "kg"], "c\u00e2ble usb-c": ["4500", "kg"], "t-shirt enfant": ["4500", "kg"]}, "C003 \u00b7 Meriem Bouzid (El Eulma)": {"console de jeu portable": ["4900", "piece"], "bracelet de montre": ["4200", "kg"], "montre connect\u00e9e": ["4500", "kg"], "brosse \u00e0 dents \u00e9lectrique": ["5500", "kg"], "set de couteaux de cuisine": ["4500", "kg"], "baskets": ["5000", "kg"], "s\u00e8che-cheveux": ["4200", "kg"], "parfum 50ml": ["4500", "kg"], "pi\u00e8ces kia picanto (filtres)": ["4500", "kg"], "ruban led 5m": ["5000", "kg"], "lunettes de soleil": ["4500", "kg"], "support t\u00e9l\u00e9phone voiture": ["4800", "kg"], "smartphone": ["7500", "piece"]}, "C009 \u00b7 Karim Haddad (Blida)": {"lunettes de soleil": ["5000", "kg"], "t-shirt enfant": ["4800", "kg"], "montre connect\u00e9e": ["5500", "kg"], "baskets": ["4200", "kg"], "batterie externe 10000mah": ["5000", "kg"], "enceinte bluetooth": ["5000", "kg"], "\u00e9couteurs sans fil": ["5000", "kg"], "t\u00e9l\u00e9phone redmi note 13": ["7400", "piece"], "coque de t\u00e9l\u00e9phone": ["4800", "kg"], "console de jeu portable": ["4600", "piece"]}, "C004 \u00b7 Meriem Meziane (B\u00e9ja\u00efa)": {"brosse \u00e0 dents \u00e9lectrique": ["5000", "kg"], "batterie externe 10000mah": ["5500", "kg"], "t\u00e9l\u00e9phone redmi note 13": ["7900", "piece"], "coffret maquillage": ["5000", "kg"], "c\u00e2ble usb-c": ["4800", "kg"], "t-shirt enfant": ["4500", "kg"], "montre connect\u00e9e": ["4200", "kg"], "smartphone": ["7500", "piece"], "abaya": ["5000", "kg"]}, "C030 \u00b7 Nour Benali (S\u00e9tif)": {"console de jeu portable": ["4900", "piece"], "montre connect\u00e9e": ["4500", "kg"], "sac \u00e0 main": ["5000", "kg"], "set de couteaux de cuisine": ["4200", "kg"], "brosse \u00e0 dents \u00e9lectrique": ["4200", "kg"], "\u00e9couteurs sans fil": ["4200", "kg"], "coque de t\u00e9l\u00e9phone": ["5000", "kg"], "coffret maquillage": ["5000", "kg"], "t\u00e9l\u00e9phone redmi note 13": ["7000", "piece"], "parfum 50ml": ["5500", "kg"]}, "C016 \u00b7 Ayoub Saidi (Oran)": {"\u00e9couteurs sans fil": ["4800", "kg"], "c\u00e2ble usb-c": ["4800", "kg"], "set de couteaux de cuisine": ["5500", "kg"], "s\u00e8che-cheveux": ["4500", "kg"], "console de jeu portable": ["4800", "piece"], "coque de t\u00e9l\u00e9phone": ["4500", "kg"], "pi\u00e8ces de rechange auto (plaquettes de frein)": ["5000", "kg"], "smartphone": ["7800", "piece"], "foulard femme": ["4800", "kg"], "pi\u00e8ces kia picanto (filtres)": ["4800", "kg"], "t-shirt enfant": ["4200", "kg"]}, "C026 \u00b7 Imane Belkacem (El Eulma)": {"lunettes de soleil": ["4500", "kg"], "brosse \u00e0 dents \u00e9lectrique": ["4800", "kg"], "coffret maquillage": ["4200", "kg"], "smartphone": ["8300", "piece"], "foulard femme": ["4800", "kg"], "parfum 50ml": ["4500", "kg"], "set de couteaux de cuisine": ["4800", "kg"], "\u00e9couteurs sans fil": ["5000", "kg"], "s\u00e8che-cheveux": ["4800", "kg"], "abaya": ["4500", "kg"], "t\u00e9l\u00e9phone redmi note 13": ["7400", "piece"]}, "C045 \u00b7 Amina Meziane (Constantine)": {"lunettes de soleil": ["4800", "kg"], "ruban led 5m": ["5000", "kg"], "s\u00e8che-cheveux": ["4200", "kg"], "coque de t\u00e9l\u00e9phone": ["5500", "kg"], "parfum 50ml": ["4200", "kg"], "sac \u00e0 main": ["4800", "kg"], "coffret maquillage": ["5500", "kg"], "abaya": ["5000", "kg"], "baskets": ["4200", "kg"], "t\u00e9l\u00e9phone redmi note 13": ["7000", "piece"], "bracelet de montre": ["5000", "kg"]}, "C028 \u00b7 Khadidja Djebbar (Annaba)": {"pi\u00e8ces de rechange auto (plaquettes de frein)": ["5000", "kg"], "sac \u00e0 main": ["5000", "kg"], "baskets": ["4500", "kg"], "ruban led 5m": ["5000", "kg"], "abaya": ["4200", "kg"], "c\u00e2ble usb-c": ["4500", "kg"]}, "C037 \u00b7 Ayoub Benali (Tizi Ouzou)": {"baskets": ["4500", "kg"], "t-shirt enfant": ["5500", "kg"], "brosse \u00e0 dents \u00e9lectrique": ["4200", "kg"], "set de couteaux de cuisine": ["5500", "kg"]}, "C022 \u00b7 Sara Ziani (Constantine)": {"pi\u00e8ces kia picanto (filtres)": ["4800", "kg"], "\u00e9couteurs sans fil": ["4200", "kg"], "coffret maquillage": ["5500", "kg"], "batterie externe 10000mah": ["5500", "kg"], "coque de t\u00e9l\u00e9phone": ["4500", "kg"], "parfum 50ml": ["5500", "kg"]}, "C014 \u00b7 Fares Messaoudi (El Eulma)": {"\u00e9couteurs sans fil": ["5000", "kg"], "parfum 50ml": ["4800", "kg"], "console de jeu portable": ["4700", "piece"], "lunettes de soleil": ["5000", "kg"]}, "C020 \u00b7 Rania Ziani (B\u00e9ja\u00efa)": {"smartphone": ["7700", "piece"], "t-shirt enfant": ["5500", "kg"], "support t\u00e9l\u00e9phone voiture": ["5000", "kg"], "s\u00e8che-cheveux": ["4800", "kg"], "brosse \u00e0 dents \u00e9lectrique": ["5000", "kg"], "c\u00e2ble usb-c": ["4800", "kg"], "abaya": ["4800", "kg"], "console de jeu portable": ["4600", "piece"], "\u00e9couteurs sans fil": ["5000", "kg"]}, "C042 \u00b7 Riad Ziani (Alger)": {"batterie externe 10000mah": ["4800", "kg"], "t-shirt enfant": ["4500", "kg"], "brosse \u00e0 dents \u00e9lectrique": ["5000", "kg"], "t\u00e9l\u00e9phone redmi note 13": ["7000", "piece"], "baskets": ["5000", "kg"], "c\u00e2ble usb-c": ["4200", "kg"], "\u00e9couteurs sans fil": ["5000", "kg"], "s\u00e8che-cheveux": ["5500", "kg"]}, "C019 \u00b7 Amina Benali (Constantine)": {"set de couteaux de cuisine": ["5500", "kg"], "enceinte bluetooth": ["4800", "kg"], "bracelet de montre": ["5000", "kg"], "support t\u00e9l\u00e9phone voiture": ["5000", "kg"], "batterie externe 10000mah": ["4200", "kg"], "brosse \u00e0 dents \u00e9lectrique": ["4500", "kg"], "t-shirt enfant": ["4200", "kg"], "ruban led 5m": ["5500", "kg"]}, "C044 \u00b7 Amina Taleb (Constantine)": {"enceinte bluetooth": ["5000", "kg"], "bracelet de montre": ["5500", "kg"], "support t\u00e9l\u00e9phone voiture": ["4500", "kg"], "\u00e9couteurs sans fil": ["4500", "kg"], "parfum 50ml": ["4500", "kg"], "ruban led 5m": ["4500", "kg"], "coffret maquillage": ["4200", "kg"], "console de jeu portable": ["5000", "piece"]}, "C025 \u00b7 Asma Hamidi (Batna)": {"abaya": ["4800", "kg"], "brosse \u00e0 dents \u00e9lectrique": ["4500", "kg"], "coffret maquillage": ["4500", "kg"], "foulard femme": ["4500", "kg"], "t-shirt enfant": ["5000", "kg"], "support t\u00e9l\u00e9phone voiture": ["4500", "kg"]}, "C013 \u00b7 Riad Belkacem (Constantine)": {"enceinte bluetooth": ["4500", "kg"], "foulard femme": ["4200", "kg"], "pi\u00e8ces kia picanto (filtres)": ["5000", "kg"], "baskets": ["4800", "kg"], "coffret maquillage": ["4500", "kg"], "s\u00e8che-cheveux": ["4500", "kg"], "\u00e9couteurs sans fil": ["5500", "kg"], "parfum 50ml": ["4800", "kg"]}, "C024 \u00b7 Karim Mansouri (Tizi Ouzou)": {"parfum 50ml": ["5000", "kg"], "t\u00e9l\u00e9phone redmi note 13": ["7600", "piece"], "\u00e9couteurs sans fil": ["5000", "kg"], "t-shirt enfant": ["4500", "kg"], "coque de t\u00e9l\u00e9phone": ["4200", "kg"], "s\u00e8che-cheveux": ["4500", "kg"]}, "C007 \u00b7 Asma Amrani (Blida)": {"batterie externe 10000mah": ["5500", "kg"], "ruban led 5m": ["4800", "kg"], "parfum 50ml": ["5500", "kg"], "coque de t\u00e9l\u00e9phone": ["4500", "kg"], "lunettes de soleil": ["5500", "kg"]}, "C017 \u00b7 Nour Benali (Oran)": {"pi\u00e8ces kia picanto (filtres)": ["5000", "kg"], "foulard femme": ["4200", "kg"], "montre connect\u00e9e": ["5000", "kg"], "bracelet de montre": ["4200", "kg"], "coffret maquillage": ["5500", "kg"], "enceinte bluetooth": ["4500", "kg"], "baskets": ["4200", "kg"]}}, "s": {"C003 \u00b7 Meriem Bouzid (El Eulma)": "4000", "C026 \u00b7 Imane Belkacem (El Eulma)": "3800", "C031 \u00b7 Lina Taleb (Oran)": "4000", "C021 \u00b7 Nour Cherif (Constantine)": "3800", "C002 \u00b7 Islam Kaci (Oran)": "3800", "C015 \u00b7 Houda Ouali (Tizi Ouzou)": "3800", "C035 \u00b7 Djamel Belkacem (Annaba)": "4000", "C037 \u00b7 Ayoub Benali (Tizi Ouzou)": "3800", "C001 \u00b7 Samir Belkacem (Tizi Ouzou)": "4200"}}</script>
+  
+  
+  <div class="bottom-bar"><button class="btn block" type="submit">Save parcel</button></div>
+</form>
+
+
+</main>
+
+
+
+
+<div id="create" popover class="sheet" role="dialog" aria-label="إنشاء">
+  <div class="sheet-grip"></div>
+  <h2>إنشاء</h2>
+  <div class="sheet-grid">
+    
+    <a href="parcels_new__status-received-scan-1.html"><span class="ico-tile"><svg class="i"><use href="#i-inbox"/></svg></span>استلام طرد<small>امسح أو اكتب رقم التتبع</small></a>
+    <a href="trips_new.html"><span class="ico-tile info"><svg class="i"><use href="#i-plane"/></svg></span>رحلة جديدة<small>جهز مسافرا</small></a>
+    
+    <a href="arrivals.html"><span class="ico-tile"><svg class="i"><use href="#i-clipboard"/></svg></span>فحص الوصول<small>رحلات في الطريق</small></a>
+    <a href="suppliers_new.html"><span class="ico-tile info"><svg class="i"><use href="#i-store"/></svg></span>مورد جديد<small>وي تشات، السوق</small></a>
+    <a href="customers_new.html"><span class="ico-tile"><svg class="i"><use href="#i-user-plus"/></svg></span>زبون جديد<small>الاسم والهاتف</small></a>
+    <a href="travelers_new.html"><span class="ico-tile warn"><svg class="i"><use href="#i-card"/></svg></span>مسافر جديد<small>البطاقة والصلاحية</small></a>
+  </div>
+</div>
+
+<script>window.JISR_T = {
+  "Cancel": "إلغاء",
+  "Are you sure?": "هل أنت متأكد؟",
+  "OK": "حسنا",
+  "Message copied": "تم نسخ الرسالة",
+  "WeChat ID copied": "تم نسخ معرف وي تشات",
+  "Open WeChat, find {id} and paste the message.": "افتح وي تشات، ابحث عن {id} والصق الرسالة.",
+  "Open WeChat and search {id}.": "افتح وي تشات وابحث عن {id}.",
+  "Open WeChat": "افتح وي تشات",
+  "Link copied.": "تم نسخ الرابط.",
+  "told today": "أعلم اليوم",
+  "No internet: nothing was sent. Try again when you are connected.": "لا يوجد إنترنت: لم يرسل شيء. أعد المحاولة عند الاتصال.",
+  "No internet. Saving waits until you are back online.": "لا يوجد إنترنت. الحفظ ينتظر عودة الاتصال.",
+  "Close": "إغلاق",
+  "Point at the QR code on the bag": "وجه الكاميرا إلى رمز QR على الكيس",
+  "Point at the barcode on the courier label": "وجه الكاميرا إلى الرمز الشريطي على ملصق الشحن",
+  "On a phone, open the phone's camera app and point it at the QR code on the bag: it opens the customer's hand-out.": "في الهاتف، افتح تطبيق الكاميرا ووجهه إلى رمز QR على الكيس: يفتح صفحة تسليم الزبون.",
+  "The camera works on this computer (localhost) only, not on the office Wi-Fi address. Type the number.": "الكاميرا تعمل على هذا الحاسوب فقط (localhost)، وليس بعنوان واي فاي المكتب. اكتب الرقم.",
+  "Camera not available. Check the camera permission, or type the number.": "الكاميرا غير متاحة. تحقق من إذن الكاميرا، أو اكتب الرقم.",
+  "{n} boxes to fix": "خانات للتصحيح: {n}",
+};</script>
+
+<script src="../static/core/app.js" defer></script>
+<script src="../static/core/scan.js" data-zxing="/static/core/vendor/zxing-0.21.3.min.js" defer></script>
+<script src="../static/core/suggest.js" defer></script>
+<script src="../static/demo.js" data-lang="ar"></script></body>
+</html>

@@ -1,0 +1,217 @@
+/* Jisr: white theme for the Django admin (back office). The website uses app.css. */
+
+:root {
+  --ink: #16181d;
+  --muted: #5f6672;
+  --line: #e6e8ec;
+  --soft: #f7f8fa;
+  --accent: #0f6b5c;
+  --accent-hover: #0b5649;
+  --accent-soft: #e8f3f0;
+  --danger: #b42318;
+  --danger-soft: #fdf0ef;
+  --warn: #8a5a00;
+  --warn-soft: #fff7e6;
+  --radius: 10px;
+  --space: 24px;
+  --font: "Segoe UI", system-ui, -apple-system, Roboto, "Noto Naskh Arabic", Arial, sans-serif;
+
+  /* Django admin variables, mapped to the theme */
+  --primary: var(--accent);
+  --secondary: var(--accent);
+  --primary-fg: #fff;
+  --body-fg: var(--ink);
+  --body-bg: #fff;
+  --body-quiet-color: var(--muted);
+  --body-medium-color: #3a3f48;
+  --body-loud-color: var(--ink);
+  --header-color: var(--ink);
+  --header-branding-color: var(--ink);
+  --header-bg: #fff;
+  --header-link-color: var(--ink);
+  --breadcrumbs-fg: var(--muted);
+  --breadcrumbs-link-fg: var(--accent);
+  --breadcrumbs-bg: #fff;
+  --link-fg: var(--accent);
+  --link-hover-color: var(--accent-hover);
+  --link-selected-fg: var(--accent-hover);
+  --hairline-color: var(--line);
+  --border-color: #d5d9df;
+  --error-fg: var(--danger);
+  --message-success-bg: var(--accent-soft);
+  --message-warning-bg: var(--warn-soft);
+  --message-error-bg: var(--danger-soft);
+  --darkened-bg: var(--soft);
+  --selected-bg: #eef1f4;
+  --selected-row: #f1f8f6;
+  --button-fg: #fff;
+  --button-bg: var(--accent);
+  --button-hover-bg: var(--accent-hover);
+  --default-button-bg: var(--accent);
+  --default-button-hover-bg: var(--accent-hover);
+  --close-button-bg: #eef0f3;
+  --close-button-hover-bg: #e2e5e9;
+  --delete-button-bg: var(--danger);
+  --delete-button-hover-bg: #912018;
+  --object-tools-fg: var(--ink);
+  --object-tools-bg: #eef0f3;
+  --object-tools-hover-bg: #e2e5e9;
+  --font-family-primary: var(--font);
+  color-scheme: light;
+}
+
+body { font-family: var(--font); color: var(--ink); background: #fff; line-height: 1.5; }
+
+/* ---------- Admin: header & breadcrumbs ---------- */
+#header {
+  background: #fff; color: var(--ink);
+  border-bottom: 1px solid var(--line);
+  padding: 18px 40px; min-height: 0;
+}
+#site-name { font-size: 19px; font-weight: 650; letter-spacing: -0.01em; }
+#site-name a, #site-name a:visited { color: var(--ink); display: inline-flex; align-items: center; gap: 10px; }
+.jisr-mark { width: 22px; height: 22px; border-radius: 6px; background: var(--accent);
+  box-shadow: inset 0 -7px 0 rgba(255,255,255,.28); }
+.jisr-office { font-size: 13px; font-weight: 500; color: var(--muted);
+  background: var(--soft); border: 1px solid var(--line); border-radius: 999px; padding: 2px 10px; }
+#user-tools { font-size: 13px; color: var(--muted); text-transform: none; letter-spacing: 0; }
+#user-tools a, #logout-form button { color: var(--ink) !important; border: 0; }
+#user-tools a:hover, #logout-form button:hover { color: var(--accent) !important; text-decoration: none; }
+div.breadcrumbs {
+  background: #fff; color: var(--muted); border-bottom: 1px solid var(--line);
+  padding: 14px 40px; font-size: 13px;
+}
+div.breadcrumbs a { color: var(--accent); }
+
+/* ---------- Admin: layout ---------- */
+#content { padding: 32px 40px 56px; }
+#content > h1, #content h1 { font-size: 24px; font-weight: 650; color: var(--ink); margin: 0 0 24px; letter-spacing: -0.01em; }
+#content h2 { font-weight: 600; }
+#nav-sidebar { background: #fff; border-inline-end: 1px solid var(--line); padding-top: 16px; }
+#nav-sidebar .module { margin-bottom: 8px; }
+#nav-sidebar .module th a { font-weight: 500; }
+#nav-sidebar .current-model { background: var(--accent-soft); }
+#toggle-nav-sidebar { background: #fff; border-color: var(--line); color: var(--muted); }
+
+/* ---------- Admin: cards (modules) ---------- */
+.module {
+  background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+  overflow: hidden; margin-bottom: var(--space);
+}
+.module h2, .module caption, .inline-group h2 {
+  background: #fff; color: var(--ink); text-transform: none; letter-spacing: 0;
+  font-size: 14px; font-weight: 650; padding: 14px 18px; border-bottom: 1px solid var(--line);
+}
+.module caption a.section, .module h2 a { color: var(--ink); }
+#content-main .module table { width: 100%; }
+.dashboard .module table th, .dashboard .module table td { padding: 12px 18px; }
+.dashboard #content { max-width: 1100px; }
+#content-related .module h2 { background: #fff; }
+a.addlink, a.changelink, a.viewlink { padding-inline-start: 18px; }
+
+/* ---------- Admin: tables & lists ---------- */
+table { border-color: var(--line); }
+td, th { border-bottom: 1px solid var(--line); padding: 12px 14px; font-size: 14px; line-height: 1.45; }
+thead th, tfoot td {
+  background: var(--soft); color: var(--muted); font-weight: 600; font-size: 12px;
+  text-transform: uppercase; letter-spacing: .04em; border-bottom: 1px solid var(--line);
+}
+thead th a:link, thead th a:visited { color: var(--muted); }
+tr:hover td { background: #fbfcfd; }
+#changelist .changelist-form-container { gap: var(--space); }
+#changelist #toolbar { background: #fff; border: 0; padding: 0 0 16px; }
+#changelist #toolbar form input[type="text"] { padding: 9px 12px; min-width: 280px; }
+#changelist .actions { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 16px; margin-bottom: 16px; }
+#changelist .results { border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+#changelist table thead th:first-child, #changelist table tbody td:first-child { padding-inline-start: 18px; }
+#changelist .paginator { border: 0; padding: 16px 4px; color: var(--muted); background: #fff; }
+#changelist-filter {
+  background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 8px 0;
+}
+#changelist-filter h2 { background: #fff; border-bottom: 1px solid var(--line); padding: 10px 18px; font-size: 13px; text-transform: none; }
+#changelist-filter h3 { padding: 0 18px; margin-top: 16px; font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+#changelist-filter li { padding: 4px 18px; }
+#changelist-filter li.selected a { color: var(--accent); font-weight: 600; }
+
+/* ---------- Admin: forms ---------- */
+fieldset.module { padding: 0; }
+.form-row { padding: 16px 18px; border-bottom: 1px solid var(--line); }
+.aligned label { color: var(--body-medium-color); font-weight: 500; padding-top: 8px; }
+input[type=text], input[type=password], input[type=email], input[type=url], input[type=number],
+input[type=tel], input[type=date], input[type=search], textarea, select, .vTextField {
+  border: 1px solid var(--border-color); border-radius: 8px; padding: 8px 11px;
+  background: #fff; color: var(--ink); font-size: 14px;
+}
+select { padding: 7px 10px; height: auto; }
+input:focus, textarea:focus, select:focus {
+  outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft);
+}
+.help, div.help, p.help { color: var(--muted); font-size: 12.5px; }
+.inline-group { margin-bottom: var(--space); }
+.inline-group .tabular td, .inline-group .tabular th { padding: 10px 12px; }
+.inline-group .tabular tr.add-row td { background: #fff; padding: 12px 18px; }
+.submit-row {
+  background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 16px 18px; margin: var(--space) 0 0; gap: 10px;
+}
+
+/* ---------- Buttons ---------- */
+.button, input[type=submit], input[type=button], .submit-row input, a.button, button.button {
+  background: var(--accent); color: #fff; border: 0; border-radius: 8px;
+  padding: 10px 16px; font-weight: 600; font-size: 14px; cursor: pointer;
+}
+.button:hover, input[type=submit]:hover, input[type=button]:hover, a.button:hover { background: var(--accent-hover); }
+.button.default, input[type=submit].default, .submit-row input.default { background: var(--accent); }
+.submit-row input:not(.default) { background: #fff; color: var(--ink); border: 1px solid var(--border-color); }
+.submit-row input:not(.default):hover { background: var(--soft); }
+.submit-row a.deletelink { border-radius: 8px; padding: 10px 16px; height: auto; line-height: 1.4; }
+.object-tools a:link, .object-tools a:visited {
+  background: #fff; color: var(--ink); border: 1px solid var(--border-color);
+  border-radius: 8px; padding: 8px 14px; text-transform: none; letter-spacing: 0; font-weight: 600; font-size: 13px;
+}
+.object-tools a:hover { background: var(--soft); }
+.object-tools a.addlink { background-image: none; padding-inline-start: 14px; }
+
+/* ---------- Messages ---------- */
+ul.messagelist li {
+  border-radius: var(--radius); margin: 0 0 12px; padding: 12px 16px 12px 44px;
+  background-position: 16px center; color: var(--ink); font-size: 14px;
+}
+
+/* ---------- Login ---------- */
+body.login { background: var(--soft); }
+.login #container {
+  border: 1px solid var(--line); border-radius: 14px; overflow: hidden;
+  box-shadow: 0 10px 30px rgba(16, 24, 40, .06); margin-top: 12vh;
+}
+.login #header { padding: 22px 28px; }
+.login #content { padding: 24px 28px 32px; }
+.login .form-row { padding: 8px 0; border: 0; }
+.login .submit-row { border: 0; padding: 16px 0 0; }
+.login .submit-row input { width: 100%; }
+
+
+/* ---------- Fixes after visual check ---------- */
+.login .submit-row input, .login .submit-row input:not(.default) { background: var(--accent); color: #fff; border: 0; }
+.login .submit-row input:hover { background: var(--accent-hover); }
+#changelist.module { border: 0; border-radius: 0; overflow: visible; }
+#changelist .results { overflow-x: auto; }
+#changelist #toolbar input[type=submit], #changelist .actions button {
+  background: #fff; color: var(--ink); border: 1px solid var(--border-color); border-radius: 8px;
+  padding: 8px 14px; font-weight: 600; height: auto; }
+#changelist #toolbar input[type=submit]:hover, #changelist .actions button:hover { background: var(--soft); }
+#nav-sidebar .module { border: 0; border-radius: 0; margin-bottom: 16px; }
+#nav-sidebar .module caption { border-bottom: 0; padding: 8px 18px; font-size: 12px; color: var(--muted);
+  text-transform: uppercase; letter-spacing: .04em; }
+#nav-sidebar th, #nav-sidebar td { border: 0; padding: 8px 18px; }
+#nav-sidebar tr:hover td, #nav-sidebar tr:hover th { background: var(--soft); }
+#nav-filter { margin: 0 18px 12px; width: calc(100% - 36px); border-radius: 8px; padding: 8px 11px;
+  border: 1px solid var(--border-color); }
+#content-related { background: #fff; }
+.submit-row input, #logout-form button, #user-tools { text-transform: none; }
+.inline-group .tabular td.original p { font-size: 11.5px; color: var(--muted); }
+#changelist .changelist-form-container { gap: 20px; }
+#changelist #result_list th, #changelist #result_list td { padding: 12px 10px; }
+#changelist-filter { flex-basis: 220px; }
+#changelist #result_list thead th { white-space: normal; text-transform: none; letter-spacing: 0; font-size: 12.5px; vertical-align: bottom; }
+#changelist #result_list thead th .text a, #changelist #result_list thead th .text span { padding: 0; }
