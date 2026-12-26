@@ -1,5 +1,5 @@
 /* Welcome tour (core/templates/core/_tour.html): one slide at a time; Skip or the last button closes it
-   and tells Jisr it was seen, so it never shows again for this person. */
+   and tells Wassli it was seen, so it never shows again for this person. */
 (function () {
   var box = document.getElementById("tour");
   if (!box || !box.showModal) return;

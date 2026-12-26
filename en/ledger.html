@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0f1513" media="(prefers-color-scheme: dark)">
-<title>Ledger · Jisr</title>
+<title>Ledger · Wassli</title>
 <link rel="stylesheet" href="../static/core/app.css">
 <script>try{var t=localStorage.getItem("jisr-theme");if(t==="dark"||(t!=="light"&&matchMedia("(prefers-color-scheme: dark)").matches))document.documentElement.classList.add("dark")}catch(e){}</script>
 
@@ -54,7 +54,7 @@
 
 <header class="appbar">
   <div class="appbar-in">
-    <a class="brand" href="home.html"><span class="jisr-mark" aria-hidden="true"></span>Jisr</a>
+    <a class="brand" href="home.html"><span class="jisr-mark" aria-hidden="true"></span>Wassli</a>
     <span class="office">Bureau Démo</span>
     <nav class="topnav" aria-label="Main">
       <a href="home.html"><svg class="i"><use href="#i-home"/></svg>Home</a>
@@ -83,7 +83,7 @@
           <a href="office.html"><svg class="i"><use href="#i-settings"/></svg>Office settings</a>
           <a href="staff.html"><svg class="i"><use href="#i-users"/></svg>Staff</a>
           <a href="trash.html"><svg class="i"><use href="#i-x"/></svg>Recently deleted</a>
-          <a href="guide.html"><svg class="i"><use href="#i-book"/></svg>How to use Jisr</a>
+          <a href="guide.html"><svg class="i"><use href="#i-book"/></svg>How to use Wassli</a>
           
           <a href="support.html"><svg class="i"><use href="#i-phone"/></svg>Support</a>
           <a href="#" data-off><svg class="i"><use href="#i-key"/></svg>Change my password</a>
@@ -91,7 +91,7 @@
           
           
           <form method="post" action="/logout/"><button type="submit"><svg class="i"><use href="#i-logout"/></svg>Log out</button></form>
-          <small class="menu-version">Jisr 1.0</small>
+          <small class="menu-version">Wassli 1.0</small>
         </div>
       </details>
     </div>
@@ -109,41 +109,31 @@
   <a class="btn small ghost" href="cash.html"><svg class="i"><use href="#i-wallet"/></svg>Cash count</a></div>
 
 
-<section class="tiles ledger-tiles" aria-label="Balances">
-  <div class="tile hero"><span class="tile-label">Balance in DA (all currencies)</span>
-    <span class="tile-value">12,223,403 <small>DA</small></span></div>
+<dl class="kv-list purse" aria-label="Balances">
+  <div class="total"><dt>Balance in DA (all currencies)</dt><dd>14,928,806 DA</dd></div>
   
-  <a class="tile" href="?cur=DA"><span class="tile-label">DA</span>
-    <span class="tile-value">11,167,218</span>
-    </a>
+  <div><dt>DA</dt><dd>13,151,894</dd></div>
   
-  <a class="tile" href="?cur=CNY"><span class="tile-label">CNY</span>
-    <span class="tile-value text-bad">-4,534</span>
-    <span class="tile-sub">≈ -166,851 DA</span></a>
+  <div class="part"><dt>Cash <small>should be in the drawer</small></dt><dd>6,928,601</dd></div>
   
-  <a class="tile" href="?cur=EUR"><span class="tile-label">EUR</span>
-    <span class="tile-value">2,411</span>
-    <span class="tile-sub">≈ 682,384 DA</span></a>
-  
-  <a class="tile" href="?cur=USDT"><span class="tile-label">USDT</span>
-    <span class="tile-value">2,064</span>
-    <span class="tile-sub">≈ 540,653 DA</span></a>
+  <div class="part"><dt>BaridiMob <small>check with the BaridiMob app</small></dt><dd>6,223,293</dd></div>
   
   
-  <div class="tile"><span class="tile-label">DA · Cash</span>
-    <span class="tile-value">7,672,475</span>
-    <span class="tile-sub">should be in the drawer</span></div>
+  <div><dt>CNY</dt><dd class="text-bad">-4,401<small>≈ -161,957 DA</small></dd></div>
   
-  <div class="tile"><span class="tile-label">DA · BaridiMob</span>
-    <span class="tile-value">3,494,744</span>
-    <span class="tile-sub">check with the BaridiMob app</span></div>
   
-</section>
+  <div><dt>EUR</dt><dd>3,906<small>≈ 1,105,423 DA</small></dd></div>
+  
+  
+  <div><dt>USDT</dt><dd>3,181<small>≈ 833,446 DA</small></dd></div>
+  
+  
+</dl>
 
 
 
 <details class="card-form tight">
-  <summary><svg class="i"><use href="#i-wallet"/></svg>Move BaridiMob → Cash</summary>
+  <summary><svg class="i"><use href="#i-wallet"/></svg>Move BaridiMob money to cash</summary>
   <form method="post" class="stack-form">
     <p class="help">Money taken out at the post office. It leaves BaridiMob and goes in the cash drawer: no money in or out.</p>
     <label class="field"><span>Amount taken out (DA)</span><input name="move_amount" inputmode="decimal" required placeholder="50000"></label>
@@ -159,7 +149,7 @@
 
 <details class="card-form" id="add-entry">
   <summary><svg class="i"><use href="#i-plus"/></svg>Add an entry</summary>
-  <form method="post" class="stack-form" id="ledger-form"><input type="hidden" name="once" value="ac655f62e07a491ab5618f648edc6841">
+  <form method="post" class="stack-form" id="ledger-form"><input type="hidden" name="once" value="9ec48e8edfcc4b1c940c54f752c4e7ef">
     <div class="inout" role="radiogroup" aria-label="Direction">
       <label class="inout-in"><input type="radio" name="e-direction" value="in" id="id_e-direction_0" required checked><span>Money in</span></label><label class="inout-out"><input type="radio" name="e-direction" value="out" id="id_e-direction_1" required><span>Money out</span></label>
     </div>
@@ -198,100 +188,100 @@
   <option value="other" selected>Other</option>
 
 </select></label>
-      <label class="field"><span>Date</span><input type="date" name="e-date" value="2026-12-02" required id="id_e-date"><input type="hidden" name="initial-e-date" value="2026-12-02" id="initial-e-id_e-date"></label>
+      <label class="field"><span>Date</span><input type="date" name="e-date" value="2026-12-26" required id="id_e-date"><input type="hidden" name="initial-e-date" value="2026-12-26" id="initial-e-id_e-date"></label>
     </div>
     <label class="field"><span>Customer <small>optional</small></span><select name="e-customer" id="id_e-customer">
   <option value="" selected>---------</option>
 
-  <option value="581">Amina Benali (Constantine) (C019)</option>
+  <option value="1171">Amina Benali (Constantine) (C019)</option>
 
-  <option value="607">Amina Meziane (Constantine) (C045)</option>
+  <option value="1197">Amina Meziane (Constantine) (C045)</option>
 
-  <option value="606">Amina Taleb (Constantine) (C044)</option>
+  <option value="1196">Amina Taleb (Constantine) (C044)</option>
 
-  <option value="569">Asma Amrani (Blida) (C007)</option>
+  <option value="1159">Asma Amrani (Blida) (C007)</option>
 
-  <option value="587">Asma Hamidi (Batna) (C025)</option>
+  <option value="1177">Asma Hamidi (Batna) (C025)</option>
 
-  <option value="589">Asma Mansouri (Béjaïa) (C027)</option>
+  <option value="1179">Asma Mansouri (Béjaïa) (C027)</option>
 
-  <option value="603">Ayoub Benali (Annaba) (C041)</option>
+  <option value="1193">Ayoub Benali (Annaba) (C041)</option>
 
-  <option value="599">Ayoub Benali (Tizi Ouzou) (C037)</option>
+  <option value="1189">Ayoub Benali (Tizi Ouzou) (C037)</option>
 
-  <option value="568">Ayoub Larbi (Blida) (C006)</option>
+  <option value="1158">Ayoub Larbi (Blida) (C006)</option>
 
-  <option value="578">Ayoub Saidi (Oran) (C016)</option>
+  <option value="1168">Ayoub Saidi (Oran) (C016)</option>
 
-  <option value="597">Djamel Belkacem (Annaba) (C035)</option>
+  <option value="1187">Djamel Belkacem (Annaba) (C035)</option>
 
-  <option value="576">Fares Messaoudi (El Eulma) (C014)</option>
+  <option value="1166">Fares Messaoudi (El Eulma) (C014)</option>
 
-  <option value="601">Hichem Hamidi (Sétif) (C039)</option>
+  <option value="1191">Hichem Hamidi (Sétif) (C039)</option>
 
-  <option value="577">Houda Ouali (Tizi Ouzou) (C015)</option>
+  <option value="1167">Houda Ouali (Tizi Ouzou) (C015)</option>
 
-  <option value="588">Imane Belkacem (El Eulma) (C026)</option>
+  <option value="1178">Imane Belkacem (El Eulma) (C026)</option>
 
-  <option value="570">Islam Bouzid (Oran) (C008)</option>
+  <option value="1160">Islam Bouzid (Oran) (C008)</option>
 
-  <option value="564">Islam Kaci (Oran) (C002)</option>
+  <option value="1154">Islam Kaci (Oran) (C002)</option>
 
-  <option value="596">Islam Mansouri (Tizi Ouzou) (C034)</option>
+  <option value="1186">Islam Mansouri (Tizi Ouzou) (C034)</option>
 
-  <option value="567">Karim Djebbar (Alger) (C005)</option>
+  <option value="1157">Karim Djebbar (Alger) (C005)</option>
 
-  <option value="571">Karim Haddad (Blida) (C009)</option>
+  <option value="1161">Karim Haddad (Blida) (C009)</option>
 
-  <option value="586">Karim Mansouri (Tizi Ouzou) (C024)</option>
+  <option value="1176">Karim Mansouri (Tizi Ouzou) (C024)</option>
 
-  <option value="590">Khadidja Djebbar (Annaba) (C028)</option>
+  <option value="1180">Khadidja Djebbar (Annaba) (C028)</option>
 
-  <option value="594">Khadidja Haddad (Batna) (C032)</option>
+  <option value="1184">Khadidja Haddad (Batna) (C032)</option>
 
-  <option value="593">Lina Taleb (Oran) (C031)</option>
+  <option value="1183">Lina Taleb (Oran) (C031)</option>
 
-  <option value="574">Lina Ziani (Sétif) (C012)</option>
+  <option value="1164">Lina Ziani (Sétif) (C012)</option>
 
-  <option value="565">Meriem Bouzid (El Eulma) (C003)</option>
+  <option value="1155">Meriem Bouzid (El Eulma) (C003)</option>
 
-  <option value="591">Meriem Brahimi (Tizi Ouzou) (C029)</option>
+  <option value="1181">Meriem Brahimi (Tizi Ouzou) (C029)</option>
 
-  <option value="566">Meriem Meziane (Béjaïa) (C004)</option>
+  <option value="1156">Meriem Meziane (Béjaïa) (C004)</option>
 
-  <option value="579">Nour Benali (Oran) (C017)</option>
+  <option value="1169">Nour Benali (Oran) (C017)</option>
 
-  <option value="592">Nour Benali (Sétif) (C030)</option>
+  <option value="1182">Nour Benali (Sétif) (C030)</option>
 
-  <option value="583">Nour Cherif (Constantine) (C021)</option>
+  <option value="1173">Nour Cherif (Constantine) (C021)</option>
 
-  <option value="582">Rania Ziani (Béjaïa) (C020)</option>
+  <option value="1172">Rania Ziani (Béjaïa) (C020)</option>
 
-  <option value="575">Riad Belkacem (Constantine) (C013)</option>
+  <option value="1165">Riad Belkacem (Constantine) (C013)</option>
 
-  <option value="598">Riad Kaci (Béjaïa) (C036)</option>
+  <option value="1188">Riad Kaci (Béjaïa) (C036)</option>
 
-  <option value="602">Riad Kaci (Oran) (C040)</option>
+  <option value="1192">Riad Kaci (Oran) (C040)</option>
 
-  <option value="604">Riad Ziani (Alger) (C042)</option>
+  <option value="1194">Riad Ziani (Alger) (C042)</option>
 
-  <option value="563">Samir Belkacem (Tizi Ouzou) (C001)</option>
+  <option value="1153">Samir Belkacem (Tizi Ouzou) (C001)</option>
 
-  <option value="573">Sara Bouzid (Constantine) (C011)</option>
+  <option value="1163">Sara Bouzid (Constantine) (C011)</option>
 
-  <option value="585">Sara Cherif (Annaba) (C023)</option>
+  <option value="1175">Sara Cherif (Annaba) (C023)</option>
 
-  <option value="584">Sara Ziani (Constantine) (C022)</option>
+  <option value="1174">Sara Ziani (Constantine) (C022)</option>
 
-  <option value="595">Selma Taleb (Béjaïa) (C033)</option>
+  <option value="1185">Selma Taleb (Béjaïa) (C033)</option>
 
-  <option value="600">Sofiane Haddad (Blida) (C038)</option>
+  <option value="1190">Sofiane Haddad (Blida) (C038)</option>
 
-  <option value="580">Sofiane Taleb (Batna) (C018)</option>
+  <option value="1170">Sofiane Taleb (Batna) (C018)</option>
 
-  <option value="572">Yasmine Amrani (Blida) (C010)</option>
+  <option value="1162">Yasmine Amrani (Blida) (C010)</option>
 
-  <option value="605">Yasmine Saidi (Blida) (C043)</option>
+  <option value="1195">Yasmine Saidi (Blida) (C043)</option>
 
 </select></label>
     <label class="field"><span>Note <small>optional</small></span><input type="text" name="e-note" maxlength="200" id="id_e-note"></label>
@@ -311,57 +301,39 @@
   <li class="rows-head" aria-hidden="true"><span></span><span>Who</span><span>Kind</span><span>Date</span><span>Account</span><span>Note</span><span>Amount</span></li>
   
   <li class="month-head"><strong>December 2026</strong>
-    <span><b class="text-ok">+1,686,722</b> &middot; <b class="text-bad">-251,450</b> DA</span></li>
-  <li class="line">
-    <span class="flow out"><svg class="i"><use href="#i-logout"/></svg></span>
-    <div class="line-main"><strong>Other</strong>
-      <span class="c-sub"><span class="c-kind"></span><span class="c-date">2 Dec 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Frais USDT</span></span></div>
-    <div class="row-side"><strong class="text-bad">-795.00 USDT</strong>
-      <small>@ 262 · -208,290 DA</small></div>
-  </li>
-  
-  
+    <span><b class="text-ok">+11,075,497</b> &middot; <b class="text-bad">-1,444,378</b> DA</span></li>
   <li class="line">
     <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
-    <div class="line-main"><strong>Transfer China/Algeria</strong>
-      <span class="c-sub"><span class="c-kind"></span><span class="c-date">2 Dec 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Virement Algérie vers Chine</span></span></div>
-    <div class="row-side"><strong class="text-ok">+1,394,770 DA</strong>
-      </div>
-  </li>
-  
-  
-  <li class="line">
-    <span class="flow out"><svg class="i"><use href="#i-logout"/></svg></span>
-    <div class="line-main"><strong>Expense</strong>
-      <span class="c-sub"><span class="c-kind"></span><span class="c-date">2 Dec 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Taxi et scotch</span></span></div>
-    <div class="row-side"><strong class="text-bad">-5,992 DA</strong>
-      </div>
-  </li>
-  
-  
-  <li class="line">
-    <span class="flow out"><svg class="i"><use href="#i-logout"/></svg></span>
-    <div class="line-main"><strong>Expense</strong>
-      <span class="c-sub"><span class="c-kind"></span><span class="c-date">2 Dec 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Loyer du bureau à Guangzhou</span></span></div>
-    <div class="row-side"><strong class="text-bad">-1,010.00 CNY</strong>
-      <small>@ 36.8000 · -37,168 DA</small></div>
-  </li>
-  
-  
-  <li class="line">
-    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
-    <div class="line-main"><strong>Karim Haddad (Blida)</strong>
-      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">1 Dec 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Virement CCP</span></span></div>
-    <div class="row-side"><strong class="text-ok">+47,000 DA</strong>
+    <div class="line-main"><strong>Amina Taleb (Constantine)</strong>
+      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">26 Dec 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Virement CCP</span></span></div>
+    <div class="row-side"><strong class="text-ok">+13,000 DA</strong>
       </div>
   </li>
   
   
   <li class="line">
     <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
-    <div class="line-main"><strong>Khadidja Haddad (Batna)</strong>
-      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">1 Dec 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">BaridiMob</span></span></div>
-    <div class="row-side"><strong class="text-ok">+24,000 DA</strong>
+    <div class="line-main"><strong>Nour Benali (Sétif)</strong>
+      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">26 Dec 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">BaridiMob</span></span></div>
+    <div class="row-side"><strong class="text-ok">+2,306.40 USDT</strong>
+      <small>@ 262 · 604,277 DA</small></div>
+  </li>
+  
+  
+  <li class="line">
+    <span class="flow out"><svg class="i"><use href="#i-logout"/></svg></span>
+    <div class="line-main"><strong>Trip #770</strong>
+      <span class="c-sub"><span class="c-kind">Traveler payment</span><i class="dot"> · </i><span class="c-date">26 Dec 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Voyage n°770 payé à Sofiane Hamidi</span></span></div>
+    <div class="row-side"><strong class="text-bad">-112,516 DA</strong>
+      </div>
+  </li>
+  
+  
+  <li class="line">
+    <span class="flow out"><svg class="i"><use href="#i-logout"/></svg></span>
+    <div class="line-main"><strong>Trip #763</strong>
+      <span class="c-sub"><span class="c-kind">Traveler payment</span><i class="dot"> · </i><span class="c-date">26 Dec 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Voyage n°763 payé à Samir Ouali</span></span></div>
+    <div class="row-side"><strong class="text-bad">-80,535 DA</strong>
       </div>
   </li>
   
@@ -369,333 +341,8 @@
   <li class="line">
     <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
     <div class="line-main"><strong>Selma Taleb (Béjaïa)</strong>
-      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">1 Dec 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Espèces au bureau</span></span></div>
-    <div class="row-side"><strong class="text-ok">+37,000 DA</strong>
-      </div>
-  </li>
-  
-  
-  <li class="line">
-    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
-    <div class="line-main"><strong>Sara Bouzid (Constantine)</strong>
-      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">1 Dec 2026</span><i class="dot"> · </i><span class="c-acct"><b>BaridiMob</b></span><i class="dot"> · </i><span class="c-note">Virement CCP</span></span></div>
-    <div class="row-side"><strong class="text-ok">+183,952 DA</strong>
-      </div>
-  </li>
-  
-  <li class="month-head"><strong>November 2026</strong>
-    <span><b class="text-ok">+9,318,968</b> &middot; <b class="text-bad">-2,156,832</b> DA</span></li>
-  <li class="line">
-    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
-    <div class="line-main"><strong>Meriem Bouzid (El Eulma)</strong>
-      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">30 Nov 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Espèces au bureau</span></span></div>
-    <div class="row-side"><strong class="text-ok">+7,000 DA</strong>
-      </div>
-  </li>
-  
-  
-  <li class="line">
-    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
-    <div class="line-main"><strong>Khadidja Djebbar (Annaba)</strong>
-      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">30 Nov 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Espèces au bureau</span></span></div>
-    <div class="row-side"><strong class="text-ok">+8,000 DA</strong>
-      </div>
-  </li>
-  
-  
-  <li class="line">
-    <span class="flow out"><svg class="i"><use href="#i-logout"/></svg></span>
-    <div class="line-main"><strong>Trip #382</strong>
-      <span class="c-sub"><span class="c-kind">Traveler payment</span><i class="dot"> · </i><span class="c-date">30 Nov 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Voyage n°382 payé à Samir Ouali</span></span></div>
-    <div class="row-side"><strong class="text-bad">-110,096 DA</strong>
-      </div>
-  </li>
-  
-  
-  <li class="line">
-    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
-    <div class="line-main"><strong>Asma Hamidi (Batna)</strong>
-      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">29 Nov 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Virement CCP</span></span></div>
-    <div class="row-side"><strong class="text-ok">+10,000 DA</strong>
-      </div>
-  </li>
-  
-  
-  <li class="line">
-    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
-    <div class="line-main"><strong>Riad Kaci (Béjaïa)</strong>
-      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">29 Nov 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Espèces au bureau</span></span></div>
-    <div class="row-side"><strong class="text-ok">+298,293 DA</strong>
-      </div>
-  </li>
-  
-  
-  <li class="line">
-    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
-    <div class="line-main"><strong>Karim Mansouri (Tizi Ouzou)</strong>
-      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">29 Nov 2026</span><i class="dot"> · </i><span class="c-acct"><b>BaridiMob</b></span><i class="dot"> · </i><span class="c-note">Virement CCP</span></span></div>
-    <div class="row-side"><strong class="text-ok">+93,635 DA</strong>
-      </div>
-  </li>
-  
-  
-  <li class="line">
-    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
-    <div class="line-main"><strong>Amina Taleb (Constantine)</strong>
-      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">28 Nov 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Espèces au bureau</span></span></div>
-    <div class="row-side"><strong class="text-ok">+91,795 DA</strong>
-      </div>
-  </li>
-  
-  
-  <li class="line">
-    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
-    <div class="line-main"><strong>Ayoub Benali (Annaba)</strong>
-      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">27 Nov 2026</span><i class="dot"> · </i><span class="c-acct"><b>BaridiMob</b></span><i class="dot"> · </i><span class="c-note">BaridiMob</span></span></div>
-    <div class="row-side"><strong class="text-ok">+317,997 DA</strong>
-      </div>
-  </li>
-  
-  
-  <li class="line">
-    <span class="flow out"><svg class="i"><use href="#i-logout"/></svg></span>
-    <div class="line-main"><strong>Trip #381</strong>
-      <span class="c-sub"><span class="c-kind">Traveler payment</span><i class="dot"> · </i><span class="c-date">27 Nov 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Voyage n°381 payé à Sofiane Hamidi</span></span></div>
-    <div class="row-side"><strong class="text-bad">-172,866 DA</strong>
-      </div>
-  </li>
-  
-  
-  <li class="line">
-    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
-    <div class="line-main"><strong>Lina Taleb (Oran)</strong>
-      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">26 Nov 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Payé au retrait</span></span></div>
-    <div class="row-side"><strong class="text-ok">+174,426 DA</strong>
-      </div>
-  </li>
-  
-  
-  <li class="line">
-    <span class="flow out"><svg class="i"><use href="#i-logout"/></svg></span>
-    <div class="line-main"><strong>Other</strong>
-      <span class="c-sub"><span class="c-kind"></span><span class="c-date">25 Nov 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Frais USDT</span></span></div>
-    <div class="row-side"><strong class="text-bad">-753.00 USDT</strong>
-      <small>@ 262 · -197,286 DA</small></div>
-  </li>
-  
-  
-  <li class="line">
-    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
-    <div class="line-main"><strong>Transfer China/Algeria</strong>
-      <span class="c-sub"><span class="c-kind"></span><span class="c-date">25 Nov 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Virement Algérie vers Chine</span></span></div>
-    <div class="row-side"><strong class="text-ok">+1,855,690 DA</strong>
-      </div>
-  </li>
-  
-  
-  <li class="line">
-    <span class="flow out"><svg class="i"><use href="#i-logout"/></svg></span>
-    <div class="line-main"><strong>Expense</strong>
-      <span class="c-sub"><span class="c-kind"></span><span class="c-date">25 Nov 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Taxi et scotch</span></span></div>
-    <div class="row-side"><strong class="text-bad">-6,446 DA</strong>
-      </div>
-  </li>
-  
-  
-  <li class="line">
-    <span class="flow out"><svg class="i"><use href="#i-logout"/></svg></span>
-    <div class="line-main"><strong>Expense</strong>
-      <span class="c-sub"><span class="c-kind"></span><span class="c-date">25 Nov 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Loyer du bureau à Guangzhou</span></span></div>
-    <div class="row-side"><strong class="text-bad">-743.00 CNY</strong>
-      <small>@ 36.8000 · -27,342 DA</small></div>
-  </li>
-  
-  
-  <li class="line">
-    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
-    <div class="line-main"><strong>Ayoub Benali (Annaba)</strong>
-      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">25 Nov 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Payé au retrait</span></span></div>
-    <div class="row-side"><strong class="text-ok">+317,997 DA</strong>
-      </div>
-  </li>
-  
-  
-  <li class="line">
-    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
-    <div class="line-main"><strong>Yasmine Saidi (Blida)</strong>
-      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">24 Nov 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Virement CCP</span></span></div>
-    <div class="row-side"><strong class="text-ok">+317.51 USDT</strong>
-      <small>@ 262 · 83,188 DA</small></div>
-  </li>
-  
-  
-  <li class="line">
-    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
-    <div class="line-main"><strong>Rania Ziani (Béjaïa)</strong>
-      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">24 Nov 2026</span><i class="dot"> · </i><span class="c-acct"><b>BaridiMob</b></span><i class="dot"> · </i><span class="c-note">Virement CCP</span></span></div>
-    <div class="row-side"><strong class="text-ok">+115,777 DA</strong>
-      </div>
-  </li>
-  
-  
-  <li class="line">
-    <span class="flow out"><svg class="i"><use href="#i-logout"/></svg></span>
-    <div class="line-main"><strong>Trip #372</strong>
-      <span class="c-sub"><span class="c-kind">Traveler payment</span><i class="dot"> · </i><span class="c-date">23 Nov 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Voyage n°372 payé à Karim Ziani</span></span></div>
-    <div class="row-side"><strong class="text-bad">-342,659 DA</strong>
-      </div>
-  </li>
-  
-  
-  <li class="line">
-    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
-    <div class="line-main"><strong>Yasmine Saidi (Blida)</strong>
-      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">22 Nov 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Payé au retrait</span></span></div>
-    <div class="row-side"><strong class="text-ok">+83,188 DA</strong>
-      </div>
-  </li>
-  
-  
-  <li class="line">
-    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
-    <div class="line-main"><strong>Lina Taleb (Oran)</strong>
-      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">22 Nov 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Payé au retrait</span></span></div>
-    <div class="row-side"><strong class="text-ok">+174,426 DA</strong>
-      </div>
-  </li>
-  
-  
-  <li class="line">
-    <span class="flow out"><svg class="i"><use href="#i-logout"/></svg></span>
-    <div class="line-main"><strong>Trip #376</strong>
-      <span class="c-sub"><span class="c-kind">Traveler payment</span><i class="dot"> · </i><span class="c-date">21 Nov 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Voyage n°376 payé à Yasmine Messaoudi</span></span></div>
-    <div class="row-side"><strong class="text-bad">-127,777 DA</strong>
-      </div>
-  </li>
-  
-  
-  <li class="line">
-    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
-    <div class="line-main"><strong>Sofiane Taleb (Batna)</strong>
-      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">20 Nov 2026</span><i class="dot"> · </i><span class="c-acct"><b>BaridiMob</b></span><i class="dot"> · </i><span class="c-note">BaridiMob</span></span></div>
-    <div class="row-side"><strong class="text-ok">+4,296 DA</strong>
-      </div>
-  </li>
-  
-  
-  <li class="line">
-    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
-    <div class="line-main"><strong>Islam Kaci (Oran)</strong>
-      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">20 Nov 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Espèces au bureau</span></span></div>
-    <div class="row-side"><strong class="text-ok">+77,519 DA</strong>
-      </div>
-  </li>
-  
-  
-  <li class="line">
-    <span class="flow out"><svg class="i"><use href="#i-logout"/></svg></span>
-    <div class="line-main"><strong>Trip #385</strong>
-      <span class="c-sub"><span class="c-kind">Traveler payment</span><i class="dot"> · </i><span class="c-date">20 Nov 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Voyage n°385 payé à Yasmine Messaoudi</span></span></div>
-    <div class="row-side"><strong class="text-bad">-275,586 DA</strong>
-      </div>
-  </li>
-  
-  
-  <li class="line">
-    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
-    <div class="line-main"><strong>Ayoub Larbi (Blida)</strong>
-      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">19 Nov 2026</span><i class="dot"> · </i><span class="c-acct"><b>BaridiMob</b></span><i class="dot"> · </i><span class="c-note">Virement CCP</span></span></div>
-    <div class="row-side"><strong class="text-ok">+255,140 DA</strong>
-      </div>
-  </li>
-  
-  
-  <li class="line">
-    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
-    <div class="line-main"><strong>Nour Benali (Sétif)</strong>
-      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">18 Nov 2026</span><i class="dot"> · </i><span class="c-acct"><b>BaridiMob</b></span><i class="dot"> · </i><span class="c-note">BaridiMob</span></span></div>
-    <div class="row-side"><strong class="text-ok">+174,247 DA</strong>
-      </div>
-  </li>
-  
-  
-  <li class="line">
-    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
-    <div class="line-main"><strong>Nour Cherif (Constantine)</strong>
-      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">18 Nov 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Virement CCP</span></span></div>
-    <div class="row-side"><strong class="text-ok">+155.13 EUR</strong>
-      <small>@ 283 · 43,902 DA</small></div>
-  </li>
-  
-  
-  <li class="line">
-    <span class="flow out"><svg class="i"><use href="#i-logout"/></svg></span>
-    <div class="line-main"><strong>Trip #384</strong>
-      <span class="c-sub"><span class="c-kind">Traveler payment</span><i class="dot"> · </i><span class="c-date">18 Nov 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Voyage n°384 payé à Nour Rahmani</span></span></div>
-    <div class="row-side"><strong class="text-bad">-464,478 DA</strong>
-      </div>
-  </li>
-  
-  
-  <li class="line">
-    <span class="flow out"><svg class="i"><use href="#i-logout"/></svg></span>
-    <div class="line-main"><strong>Trip #371</strong>
-      <span class="c-sub"><span class="c-kind">Traveler payment</span><i class="dot"> · </i><span class="c-date">17 Nov 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Voyage n°371 payé à Yasmine Messaoudi</span></span></div>
-    <div class="row-side"><strong class="text-bad">-268,492 DA</strong>
-      </div>
-  </li>
-  
-  
-  <li class="line">
-    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
-    <div class="line-main"><strong>Hichem Hamidi (Sétif)</strong>
-      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">16 Nov 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Espèces au bureau</span></span></div>
-    <div class="row-side"><strong class="text-ok">+75,672 DA</strong>
-      </div>
-  </li>
-  
-  
-  <li class="line">
-    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
-    <div class="line-main"><strong>Nour Cherif (Constantine)</strong>
-      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">16 Nov 2026</span><i class="dot"> · </i><span class="c-acct"><b>BaridiMob</b></span><i class="dot"> · </i><span class="c-note">BaridiMob</span></span></div>
-    <div class="row-side"><strong class="text-ok">+43,903 DA</strong>
-      </div>
-  </li>
-  
-  
-  <li class="line">
-    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
-    <div class="line-main"><strong>Lina Ziani (Sétif)</strong>
-      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">16 Nov 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Virement CCP</span></span></div>
-    <div class="row-side"><strong class="text-ok">+1,893.76 USDT</strong>
-      <small>@ 262 · 496,165 DA</small></div>
-  </li>
-  
-  
-  <li class="line">
-    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
-    <div class="line-main"><strong>Meriem Bouzid (El Eulma)</strong>
-      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">16 Nov 2026</span><i class="dot"> · </i><span class="c-acct"><b>BaridiMob</b></span><i class="dot"> · </i><span class="c-note">BaridiMob</span></span></div>
-    <div class="row-side"><strong class="text-ok">+266,511 DA</strong>
-      </div>
-  </li>
-  
-  
-  <li class="line">
-    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
-    <div class="line-main"><strong>Sara Bouzid (Constantine)</strong>
-      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">15 Nov 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Espèces au bureau</span></span></div>
-    <div class="row-side"><strong class="text-ok">+183,952 DA</strong>
-      </div>
-  </li>
-  
-  
-  <li class="line">
-    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
-    <div class="line-main"><strong>Amina Benali (Constantine)</strong>
-      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">14 Nov 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Payé au retrait</span></span></div>
-    <div class="row-side"><strong class="text-ok">+27,375 DA</strong>
+      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">25 Dec 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Virement CCP</span></span></div>
+    <div class="row-side"><strong class="text-ok">+58,000 DA</strong>
       </div>
   </li>
   
@@ -703,8 +350,44 @@
   <li class="line">
     <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
     <div class="line-main"><strong>Ayoub Saidi (Oran)</strong>
-      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">14 Nov 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Payé au retrait</span></span></div>
-    <div class="row-side"><strong class="text-ok">+186,142 DA</strong>
+      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">25 Dec 2026</span><i class="dot"> · </i><span class="c-acct"><b>BaridiMob</b></span><i class="dot"> · </i><span class="c-note">BaridiMob</span></span></div>
+    <div class="row-side"><strong class="text-ok">+534,511 DA</strong>
+      </div>
+  </li>
+  
+  
+  <li class="line">
+    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
+    <div class="line-main"><strong>Sara Ziani (Constantine)</strong>
+      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">24 Dec 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Espèces au bureau</span></span></div>
+    <div class="row-side"><strong class="text-ok">+44,000 DA</strong>
+      </div>
+  </li>
+  
+  
+  <li class="line">
+    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
+    <div class="line-main"><strong>Asma Amrani (Blida)</strong>
+      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">24 Dec 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Payé au retrait</span></span></div>
+    <div class="row-side"><strong class="text-ok">+369,908 DA</strong>
+      </div>
+  </li>
+  
+  
+  <li class="line">
+    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
+    <div class="line-main"><strong>Karim Djebbar (Alger)</strong>
+      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">24 Dec 2026</span><i class="dot"> · </i><span class="c-acct"><b>BaridiMob</b></span><i class="dot"> · </i><span class="c-note">Virement CCP</span></span></div>
+    <div class="row-side"><strong class="text-ok">+792,422 DA</strong>
+      </div>
+  </li>
+  
+  
+  <li class="line">
+    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
+    <div class="line-main"><strong>Ayoub Larbi (Blida)</strong>
+      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">23 Dec 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Espèces au bureau</span></span></div>
+    <div class="row-side"><strong class="text-ok">+57,000 DA</strong>
       </div>
   </li>
   
@@ -712,53 +395,44 @@
   <li class="line">
     <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
     <div class="line-main"><strong>Islam Bouzid (Oran)</strong>
-      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">14 Nov 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Payé au retrait</span></span></div>
-    <div class="row-side"><strong class="text-ok">+1,184.02 EUR</strong>
-      <small>@ 283 · 335,078 DA</small></div>
+      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">22 Dec 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">BaridiMob</span></span></div>
+    <div class="row-side"><strong class="text-ok">+7,000 DA</strong>
+      </div>
   </li>
   
   
   <li class="line">
-    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
-    <div class="line-main"><strong>Nour Benali (Sétif)</strong>
-      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">13 Nov 2026</span><i class="dot"> · </i><span class="c-acct"><b>BaridiMob</b></span><i class="dot"> · </i><span class="c-note">Virement CCP</span></span></div>
-    <div class="row-side"><strong class="text-ok">+174,247 DA</strong>
+    <span class="flow out"><svg class="i"><use href="#i-logout"/></svg></span>
+    <div class="line-main"><strong>Trip #776</strong>
+      <span class="c-sub"><span class="c-kind">Traveler payment</span><i class="dot"> · </i><span class="c-date">22 Dec 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Voyage n°776 payé à Samir Ouali</span></span></div>
+    <div class="row-side"><strong class="text-bad">-153,003 DA</strong>
       </div>
   </li>
   
   
   <li class="line">
     <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
-    <div class="line-main"><strong>Houda Ouali (Tizi Ouzou)</strong>
-      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">13 Nov 2026</span><i class="dot"> · </i><span class="c-acct"><b>BaridiMob</b></span><i class="dot"> · </i><span class="c-note">BaridiMob</span></span></div>
-    <div class="row-side"><strong class="text-ok">+144,636 DA</strong>
+    <div class="line-main"><strong>Yasmine Saidi (Blida)</strong>
+      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">21 Dec 2026</span><i class="dot"> · </i><span class="c-acct"><b>BaridiMob</b></span><i class="dot"> · </i><span class="c-note">BaridiMob</span></span></div>
+    <div class="row-side"><strong class="text-ok">+728,293 DA</strong>
       </div>
   </li>
   
   
   <li class="line">
     <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
-    <div class="line-main"><strong>Islam Kaci (Oran)</strong>
-      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">13 Nov 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Payé au retrait</span></span></div>
-    <div class="row-side"><strong class="text-ok">+295.87 USDT</strong>
-      <small>@ 262 · 77,518 DA</small></div>
+    <div class="line-main"><strong>Asma Amrani (Blida)</strong>
+      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">21 Dec 2026</span><i class="dot"> · </i><span class="c-acct"><b>BaridiMob</b></span><i class="dot"> · </i><span class="c-note">Virement CCP</span></span></div>
+    <div class="row-side"><strong class="text-ok">+369,908 DA</strong>
+      </div>
   </li>
   
   
   <li class="line">
     <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
-    <div class="line-main"><strong>Ayoub Benali (Tizi Ouzou)</strong>
-      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">12 Nov 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Payé au retrait</span></span></div>
-    <div class="row-side"><strong class="text-ok">+74.17 USDT</strong>
-      <small>@ 262 · 19,433 DA</small></div>
-  </li>
-  
-  
-  <li class="line">
-    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
-    <div class="line-main"><strong>Meriem Meziane (Béjaïa)</strong>
-      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">12 Nov 2026</span><i class="dot"> · </i><span class="c-acct"><b>BaridiMob</b></span><i class="dot"> · </i><span class="c-note">Virement CCP</span></span></div>
-    <div class="row-side"><strong class="text-ok">+241,783 DA</strong>
+    <div class="line-main"><strong>Yasmine Amrani (Blida)</strong>
+      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">20 Dec 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Virement CCP</span></span></div>
+    <div class="row-side"><strong class="text-ok">+11,000 DA</strong>
       </div>
   </li>
   
@@ -766,8 +440,26 @@
   <li class="line">
     <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
     <div class="line-main"><strong>Karim Haddad (Blida)</strong>
-      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">11 Nov 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Espèces au bureau</span></span></div>
-    <div class="row-side"><strong class="text-ok">+152,179 DA</strong>
+      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">20 Dec 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Espèces au bureau</span></span></div>
+    <div class="row-side"><strong class="text-ok">+141,856 DA</strong>
+      </div>
+  </li>
+  
+  
+  <li class="line">
+    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
+    <div class="line-main"><strong>Selma Taleb (Béjaïa)</strong>
+      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">19 Dec 2026</span><i class="dot"> · </i><span class="c-acct"><b>BaridiMob</b></span><i class="dot"> · </i><span class="c-note">BaridiMob</span></span></div>
+    <div class="row-side"><strong class="text-ok">+78,469 DA</strong>
+      </div>
+  </li>
+  
+  
+  <li class="line">
+    <span class="flow out"><svg class="i"><use href="#i-logout"/></svg></span>
+    <div class="line-main"><strong>Trip #761</strong>
+      <span class="c-sub"><span class="c-kind">Traveler payment</span><i class="dot"> · </i><span class="c-date">19 Dec 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Voyage n°761 payé à Nour Rahmani</span></span></div>
+    <div class="row-side"><strong class="text-bad">-250,678 DA</strong>
       </div>
   </li>
   
@@ -775,53 +467,170 @@
   <li class="line">
     <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
     <div class="line-main"><strong>Djamel Belkacem (Annaba)</strong>
-      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">10 Nov 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Espèces au bureau</span></span></div>
-    <div class="row-side"><strong class="text-ok">+128,227 DA</strong>
+      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">18 Dec 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Espèces au bureau</span></span></div>
+    <div class="row-side"><strong class="text-ok">+101,959 DA</strong>
       </div>
   </li>
   
   
   <li class="line">
     <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
-    <div class="line-main"><strong>Meriem Bouzid (El Eulma)</strong>
-      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">10 Nov 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Espèces au bureau</span></span></div>
-    <div class="row-side"><strong class="text-ok">+266,511 DA</strong>
+    <div class="line-main"><strong>Nour Benali (Sétif)</strong>
+      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">18 Dec 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Espèces au bureau</span></span></div>
+    <div class="row-side"><strong class="text-ok">+604,276 DA</strong>
       </div>
+  </li>
+  
+  
+  <li class="line">
+    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
+    <div class="line-main"><strong>Karim Haddad (Blida)</strong>
+      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">18 Dec 2026</span><i class="dot"> · </i><span class="c-acct"><b>BaridiMob</b></span><i class="dot"> · </i><span class="c-note">Virement CCP</span></span></div>
+    <div class="row-side"><strong class="text-ok">+141,856 DA</strong>
+      </div>
+  </li>
+  
+  
+  <li class="line">
+    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
+    <div class="line-main"><strong>Hichem Hamidi (Sétif)</strong>
+      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">17 Dec 2026</span><i class="dot"> · </i><span class="c-acct"><b>BaridiMob</b></span><i class="dot"> · </i><span class="c-note">BaridiMob</span></span></div>
+    <div class="row-side"><strong class="text-ok">+393,256 DA</strong>
+      </div>
+  </li>
+  
+  
+  <li class="line">
+    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
+    <div class="line-main"><strong>Meriem Brahimi (Tizi Ouzou)</strong>
+      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">17 Dec 2026</span><i class="dot"> · </i><span class="c-acct"><b>BaridiMob</b></span><i class="dot"> · </i><span class="c-note">Virement CCP</span></span></div>
+    <div class="row-side"><strong class="text-ok">+16,814 DA</strong>
+      </div>
+  </li>
+  
+  
+  <li class="line">
+    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
+    <div class="line-main"><strong>Asma Mansouri (Béjaïa)</strong>
+      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">17 Dec 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Payé au retrait</span></span></div>
+    <div class="row-side"><strong class="text-ok">+205,209 DA</strong>
+      </div>
+  </li>
+  
+  
+  <li class="line">
+    <span class="flow out"><svg class="i"><use href="#i-logout"/></svg></span>
+    <div class="line-main"><strong>Other</strong>
+      <span class="c-sub"><span class="c-kind"></span><span class="c-date">16 Dec 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Frais USDT</span></span></div>
+    <div class="row-side"><strong class="text-bad">-653.00 USDT</strong>
+      <small>@ 262 · -171,086 DA</small></div>
+  </li>
+  
+  
+  <li class="line">
+    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
+    <div class="line-main"><strong>Transfer China/Algeria</strong>
+      <span class="c-sub"><span class="c-kind"></span><span class="c-date">16 Dec 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Virement Algérie vers Chine</span></span></div>
+    <div class="row-side"><strong class="text-ok">+1,564,418 DA</strong>
+      </div>
+  </li>
+  
+  
+  <li class="line">
+    <span class="flow out"><svg class="i"><use href="#i-logout"/></svg></span>
+    <div class="line-main"><strong>Expense</strong>
+      <span class="c-sub"><span class="c-kind"></span><span class="c-date">16 Dec 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Taxi et scotch</span></span></div>
+    <div class="row-side"><strong class="text-bad">-3,990 DA</strong>
+      </div>
+  </li>
+  
+  
+  <li class="line">
+    <span class="flow out"><svg class="i"><use href="#i-logout"/></svg></span>
+    <div class="line-main"><strong>Expense</strong>
+      <span class="c-sub"><span class="c-kind"></span><span class="c-date">16 Dec 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Loyer du bureau à Guangzhou</span></span></div>
+    <div class="row-side"><strong class="text-bad">-700.00 CNY</strong>
+      <small>@ 36.8000 · -25,760 DA</small></div>
   </li>
   
   
   <li class="line">
     <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
     <div class="line-main"><strong>Riad Ziani (Alger)</strong>
-      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">9 Nov 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">BaridiMob</span></span></div>
-    <div class="row-side"><strong class="text-ok">+603.82 USDT</strong>
-      <small>@ 262 · 158,201 DA</small></div>
-  </li>
-  
-  
-  <li class="line">
-    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
-    <div class="line-main"><strong>Sara Ziani (Constantine)</strong>
-      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">9 Nov 2026</span><i class="dot"> · </i><span class="c-acct"><b>BaridiMob</b></span><i class="dot"> · </i><span class="c-note">BaridiMob</span></span></div>
-    <div class="row-side"><strong class="text-ok">+95,118 DA</strong>
+      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">15 Dec 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Payé au retrait</span></span></div>
+    <div class="row-side"><strong class="text-ok">+396,357 DA</strong>
       </div>
   </li>
   
   
   <li class="line">
     <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
-    <div class="line-main"><strong>Riad Ziani (Alger)</strong>
-      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">7 Nov 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Espèces au bureau</span></span></div>
-    <div class="row-side"><strong class="text-ok">+158,200 DA</strong>
+    <div class="line-main"><strong>Islam Bouzid (Oran)</strong>
+      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">15 Dec 2026</span><i class="dot"> · </i><span class="c-acct"><b>BaridiMob</b></span><i class="dot"> · </i><span class="c-note">Virement CCP</span></span></div>
+    <div class="row-side"><strong class="text-ok">+339,161 DA</strong>
       </div>
   </li>
   
   
   <li class="line">
     <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
-    <div class="line-main"><strong>Khadidja Haddad (Batna)</strong>
-      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">7 Nov 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Payé au retrait</span></span></div>
-    <div class="row-side"><strong class="text-ok">+168,567 DA</strong>
+    <div class="line-main"><strong>Yasmine Saidi (Blida)</strong>
+      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">14 Dec 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Espèces au bureau</span></span></div>
+    <div class="row-side"><strong class="text-ok">+728,293 DA</strong>
+      </div>
+  </li>
+  
+  
+  <li class="line">
+    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
+    <div class="line-main"><strong>Meriem Brahimi (Tizi Ouzou)</strong>
+      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">14 Dec 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Payé au retrait</span></span></div>
+    <div class="row-side"><strong class="text-ok">+16,814 DA</strong>
+      </div>
+  </li>
+  
+  
+  <li class="line">
+    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
+    <div class="line-main"><strong>Djamel Belkacem (Annaba)</strong>
+      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">13 Dec 2026</span><i class="dot"> · </i><span class="c-acct"><b>BaridiMob</b></span><i class="dot"> · </i><span class="c-note">Virement CCP</span></span></div>
+    <div class="row-side"><strong class="text-ok">+101,959 DA</strong>
+      </div>
+  </li>
+  
+  
+  <li class="line">
+    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
+    <div class="line-main"><strong>Imane Belkacem (El Eulma)</strong>
+      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">12 Dec 2026</span><i class="dot"> · </i><span class="c-acct"><b>BaridiMob</b></span><i class="dot"> · </i><span class="c-note">Virement CCP</span></span></div>
+    <div class="row-side"><strong class="text-ok">+236,643 DA</strong>
+      </div>
+  </li>
+  
+  
+  <li class="line">
+    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
+    <div class="line-main"><strong>Yasmine Amrani (Blida)</strong>
+      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">12 Dec 2026</span><i class="dot"> · </i><span class="c-acct"><b>BaridiMob</b></span><i class="dot"> · </i><span class="c-note">BaridiMob</span></span></div>
+    <div class="row-side"><strong class="text-ok">+163,504 DA</strong>
+      </div>
+  </li>
+  
+  
+  <li class="line">
+    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
+    <div class="line-main"><strong>Sara Bouzid (Constantine)</strong>
+      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">11 Dec 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Virement CCP</span></span></div>
+    <div class="row-side"><strong class="text-ok">+87.37 EUR</strong>
+      <small>@ 283 · 24,726 DA</small></div>
+  </li>
+  
+  
+  <li class="line">
+    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
+    <div class="line-main"><strong>Asma Mansouri (Béjaïa)</strong>
+      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">10 Dec 2026</span><i class="dot"> · </i><span class="c-acct"><b>BaridiMob</b></span><i class="dot"> · </i><span class="c-note">Virement CCP</span></span></div>
+    <div class="row-side"><strong class="text-ok">+205,209 DA</strong>
       </div>
   </li>
   
@@ -829,31 +638,212 @@
   <li class="line">
     <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
     <div class="line-main"><strong>Ayoub Benali (Tizi Ouzou)</strong>
-      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">6 Nov 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Espèces au bureau</span></span></div>
-    <div class="row-side"><strong class="text-ok">+74.17 USDT</strong>
-      <small>@ 262 · 19,433 DA</small></div>
+      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">9 Dec 2026</span><i class="dot"> · </i><span class="c-acct"><b>BaridiMob</b></span><i class="dot"> · </i><span class="c-note">BaridiMob</span></span></div>
+    <div class="row-side"><strong class="text-ok">+36,550 DA</strong>
+      </div>
   </li>
   
   
   <li class="line">
     <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
-    <div class="line-main"><strong>Karim Djebbar (Alger)</strong>
-      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">6 Nov 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Payé au retrait</span></span></div>
-    <div class="row-side"><strong class="text-ok">+1,317.36 USDT</strong>
-      <small>@ 262 · 345,148 DA</small></div>
+    <div class="line-main"><strong>Selma Taleb (Béjaïa)</strong>
+      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">8 Dec 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Espèces au bureau</span></span></div>
+    <div class="row-side"><strong class="text-ok">+78,469 DA</strong>
+      </div>
   </li>
   
   
   <li class="line">
     <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
-    <div class="line-main"><strong>Samir Belkacem (Tizi Ouzou)</strong>
-      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">6 Nov 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Payé au retrait</span></span></div>
-    <div class="row-side"><strong class="text-ok">+759,528 DA</strong>
+    <div class="line-main"><strong>Karim Mansouri (Tizi Ouzou)</strong>
+      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">8 Dec 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">BaridiMob</span></span></div>
+    <div class="row-side"><strong class="text-ok">+1,565.18 USDT</strong>
+      <small>@ 262 · 410,077 DA</small></div>
+  </li>
+  
+  
+  <li class="line">
+    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
+    <div class="line-main"><strong>Sara Bouzid (Constantine)</strong>
+      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">8 Dec 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Virement CCP</span></span></div>
+    <div class="row-side"><strong class="text-ok">+94.37 USDT</strong>
+      <small>@ 262 · 24,725 DA</small></div>
+  </li>
+  
+  
+  <li class="line">
+    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
+    <div class="line-main"><strong>Ayoub Benali (Tizi Ouzou)</strong>
+      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">7 Dec 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Espèces au bureau</span></span></div>
+    <div class="row-side"><strong class="text-ok">+36,550 DA</strong>
+      </div>
+  </li>
+  
+  
+  <li class="line">
+    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
+    <div class="line-main"><strong>Meriem Bouzid (El Eulma)</strong>
+      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">7 Dec 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Virement CCP</span></span></div>
+    <div class="row-side"><strong class="text-ok">+511.91 USDT</strong>
+      <small>@ 262 · 134,120 DA</small></div>
+  </li>
+  
+  
+  <li class="line">
+    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
+    <div class="line-main"><strong>Sara Cherif (Annaba)</strong>
+      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">6 Dec 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Virement CCP</span></span></div>
+    <div class="row-side"><strong class="text-ok">+2,466.20 EUR</strong>
+      <small>@ 283 · 697,935 DA</small></div>
+  </li>
+  
+  
+  <li class="line">
+    <span class="flow out"><svg class="i"><use href="#i-logout"/></svg></span>
+    <div class="line-main"><strong>Trip #765</strong>
+      <span class="c-sub"><span class="c-kind">Traveler payment</span><i class="dot"> · </i><span class="c-date">6 Dec 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Voyage n°765 payé à Karim Ziani</span></span></div>
+    <div class="row-side"><strong class="text-bad">-285,552 DA</strong>
+      </div>
+  </li>
+  
+  
+  <li class="line">
+    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
+    <div class="line-main"><strong>Nour Cherif (Constantine)</strong>
+      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">5 Dec 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Payé au retrait</span></span></div>
+    <div class="row-side"><strong class="text-ok">+404.36 USDT</strong>
+      <small>@ 262 · 105,942 DA</small></div>
+  </li>
+  
+  
+  <li class="line">
+    <span class="flow out"><svg class="i"><use href="#i-logout"/></svg></span>
+    <div class="line-main"><strong>Trip #766</strong>
+      <span class="c-sub"><span class="c-kind">Traveler payment</span><i class="dot"> · </i><span class="c-date">5 Dec 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Voyage n°766 payé à Meriem Bouzid</span></span></div>
+    <div class="row-side"><strong class="text-bad">-164,483 DA</strong>
+      </div>
+  </li>
+  
+  
+  <li class="line">
+    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
+    <div class="line-main"><strong>Islam Bouzid (Oran)</strong>
+      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">4 Dec 2026</span><i class="dot"> · </i><span class="c-acct"><b>BaridiMob</b></span><i class="dot"> · </i><span class="c-note">BaridiMob</span></span></div>
+    <div class="row-side"><strong class="text-ok">+339,161 DA</strong>
+      </div>
+  </li>
+  
+  
+  <li class="line">
+    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
+    <div class="line-main"><strong>Islam Mansouri (Tizi Ouzou)</strong>
+      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">3 Dec 2026</span><i class="dot"> · </i><span class="c-acct"><b>BaridiMob</b></span><i class="dot"> · </i><span class="c-note">Virement CCP</span></span></div>
+    <div class="row-side"><strong class="text-ok">+161,877 DA</strong>
+      </div>
+  </li>
+  
+  
+  <li class="line">
+    <span class="flow out"><svg class="i"><use href="#i-logout"/></svg></span>
+    <div class="line-main"><strong>Trip #777</strong>
+      <span class="c-sub"><span class="c-kind">Traveler payment</span><i class="dot"> · </i><span class="c-date">3 Dec 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Voyage n°777 payé à Karim Taleb</span></span></div>
+    <div class="row-side"><strong class="text-bad">-196,776 DA</strong>
+      </div>
+  </li>
+  
+  <li class="month-head"><strong>November 2026</strong>
+    <span><b class="text-ok">+2,897,417</b> &middot; <b class="text-bad">-1,529,467</b> DA</span></li>
+  <li class="line">
+    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
+    <div class="line-main"><strong>Nour Benali (Oran)</strong>
+      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">25 Nov 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Espèces au bureau</span></span></div>
+    <div class="row-side"><strong class="text-ok">+318,842 DA</strong>
+      </div>
+  </li>
+  
+  
+  <li class="line">
+    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
+    <div class="line-main"><strong>Nour Cherif (Constantine)</strong>
+      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">21 Nov 2026</span><i class="dot"> · </i><span class="c-acct"><b>BaridiMob</b></span><i class="dot"> · </i><span class="c-note">BaridiMob</span></span></div>
+    <div class="row-side"><strong class="text-ok">+105,943 DA</strong>
+      </div>
+  </li>
+  
+  
+  <li class="line">
+    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
+    <div class="line-main"><strong>Khadidja Djebbar (Annaba)</strong>
+      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">20 Nov 2026</span><i class="dot"> · </i><span class="c-acct"><b>BaridiMob</b></span><i class="dot"> · </i><span class="c-note">BaridiMob</span></span></div>
+    <div class="row-side"><strong class="text-ok">+301,388 DA</strong>
+      </div>
+  </li>
+  
+  
+  <li class="line">
+    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
+    <div class="line-main"><strong>Riad Belkacem (Constantine)</strong>
+      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">19 Nov 2026</span><i class="dot"> · </i><span class="c-acct"><b>BaridiMob</b></span><i class="dot"> · </i><span class="c-note">BaridiMob</span></span></div>
+    <div class="row-side"><strong class="text-ok">+119,997 DA</strong>
+      </div>
+  </li>
+  
+  
+  <li class="line">
+    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
+    <div class="line-main"><strong>Houda Ouali (Tizi Ouzou)</strong>
+      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">12 Nov 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Espèces au bureau</span></span></div>
+    <div class="row-side"><strong class="text-ok">+45,233 DA</strong>
+      </div>
+  </li>
+  
+  
+  <li class="line">
+    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
+    <div class="line-main"><strong>Houda Ouali (Tizi Ouzou)</strong>
+      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">12 Nov 2026</span><i class="dot"> · </i><span class="c-acct"><b>BaridiMob</b></span><i class="dot"> · </i><span class="c-note">BaridiMob</span></span></div>
+    <div class="row-side"><strong class="text-ok">+45,233 DA</strong>
+      </div>
+  </li>
+  
+  
+  <li class="line">
+    <span class="flow out"><svg class="i"><use href="#i-logout"/></svg></span>
+    <div class="line-main"><strong>Trip #769</strong>
+      <span class="c-sub"><span class="c-kind">Traveler payment</span><i class="dot"> · </i><span class="c-date">11 Nov 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Voyage n°769 payé à Karim Ziani</span></span></div>
+    <div class="row-side"><strong class="text-bad">-212,429 DA</strong>
+      </div>
+  </li>
+  
+  
+  <li class="line">
+    <span class="flow out"><svg class="i"><use href="#i-logout"/></svg></span>
+    <div class="line-main"><strong>Trip #768</strong>
+      <span class="c-sub"><span class="c-kind">Traveler payment</span><i class="dot"> · </i><span class="c-date">11 Nov 2026</span><span class="c-acct"></span><i class="dot"> · </i><span class="c-note">Voyage n°768 payé à Karim Taleb</span></span></div>
+    <div class="row-side"><strong class="text-bad">-276,662 DA</strong>
+      </div>
+  </li>
+  
+  
+  <li class="line">
+    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
+    <div class="line-main"><strong>Amina Taleb (Constantine)</strong>
+      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">7 Nov 2026</span><i class="dot"> · </i><span class="c-acct"><b>BaridiMob</b></span><i class="dot"> · </i><span class="c-note">Virement CCP</span></span></div>
+    <div class="row-side"><strong class="text-ok">+72,904 DA</strong>
+      </div>
+  </li>
+  
+  
+  <li class="line">
+    <span class="flow in"><svg class="i"><use href="#i-inbox"/></svg></span>
+    <div class="line-main"><strong>Islam Kaci (Oran)</strong>
+      <span class="c-sub"><span class="c-kind">Customer payment</span><i class="dot"> · </i><span class="c-date">6 Nov 2026</span><i class="dot"> · </i><span class="c-acct"><b>BaridiMob</b></span><i class="dot"> · </i><span class="c-note">BaridiMob</span></span></div>
+    <div class="row-side"><strong class="text-ok">+571,262 DA</strong>
       </div>
   </li>
   
 </ul>
-<a class="btn ghost block" href="?all=1">Show all 107 entries</a>
+<a class="btn ghost block" href="?all=1">Show all 105 entries</a>
 
 <script id="rates" type="application/json">{"DA": "1", "EUR": "285", "CNY": "36.7742", "USDT": "262"}</script>
 

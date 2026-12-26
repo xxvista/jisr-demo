@@ -260,7 +260,7 @@
     var t = trail(), path = location.pathname;
     for (var i = 0; i < t.length; i++) if (t[i].path === path) { t = t.slice(0, i); break; }  // came back here
     if (!document.body.hasAttribute("data-no-trail")) {
-      t.push({path: path, url: path + location.search, title: document.title.replace(/\s*\u00b7\s*Jisr$/, "")});
+      t.push({path: path, url: path + location.search, title: document.title.replace(/\s*\u00b7\s*(Wassli|\u0648\u0635\u0644\u064a)$/, "")});
     }
     save(t);
     window.jisrBack();

@@ -12,7 +12,7 @@
   }
   function fit(text, max, size, weight) {
     var s = size;
-    do { ctx.font = weight + " " + s + "px 'Jisr Arabic', 'Segoe UI', Arial, sans-serif"; s -= 2; }
+    do { ctx.font = weight + " " + s + "px 'Wassli Arabic', 'Segoe UI', Arial, sans-serif"; s -= 2; }
     while (ctx.measureText(text).width > max && s > 18);
   }
   function draw() {
@@ -72,5 +72,5 @@
       setTimeout(function () { URL.revokeObjectURL(a.href); }, 2000);
     }, "image/png");
   });
-  (document.fonts ? document.fonts.load("400 40px 'Jisr Arabic'") : Promise.resolve()).then(function () { pick("fr"); }, function () { pick("fr"); });
+  (document.fonts ? document.fonts.load("400 40px 'Wassli Arabic'") : Promise.resolve()).then(function () { pick("fr"); }, function () { pick("fr"); });
 })();

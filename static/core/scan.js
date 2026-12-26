@@ -31,7 +31,7 @@
     if (!input) return;
     var opens = btn.hasAttribute("data-scan-open");
     if (!window.isSecureContext || !navigator.mediaDevices) {
-      // phones open Jisr on the office Wi-Fi (http): the browser does not give the camera to such pages
+      // phones open Wassli on the office Wi-Fi (http): the browser does not give the camera to such pages
       alert(opens ? t("On a phone, open the phone's camera app and point it at the QR code on the bag: it opens the customer's hand-out.")
                   : t("The camera works on this computer (localhost) only, not on the office Wi-Fi address. Type the number."));
       return;

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0f1513" media="(prefers-color-scheme: dark)">
-<title>Nouveau voyage · Jisr</title>
+<title>Nouveau voyage · Wassli</title>
 <link rel="stylesheet" href="../static/core/app.css">
 <script>try{var t=localStorage.getItem("jisr-theme");if(t==="dark"||(t!=="light"&&matchMedia("(prefers-color-scheme: dark)").matches))document.documentElement.classList.add("dark")}catch(e){}</script>
 
@@ -54,7 +54,7 @@
 
 <header class="appbar">
   <div class="appbar-in">
-    <a class="brand" href="home.html"><span class="jisr-mark" aria-hidden="true"></span>Jisr</a>
+    <a class="brand" href="home.html"><span class="jisr-mark" aria-hidden="true"></span>Wassli</a>
     <span class="office">Bureau Démo</span>
     <nav class="topnav" aria-label="Main">
       <a href="home.html"><svg class="i"><use href="#i-home"/></svg>Accueil</a>
@@ -83,7 +83,7 @@
           <a href="office.html"><svg class="i"><use href="#i-settings"/></svg>Réglages du bureau</a>
           <a href="staff.html"><svg class="i"><use href="#i-users"/></svg>Équipe</a>
           <a href="trash.html"><svg class="i"><use href="#i-x"/></svg>Supprimés récemment</a>
-          <a href="guide.html"><svg class="i"><use href="#i-book"/></svg>Comment utiliser Jisr</a>
+          <a href="guide.html"><svg class="i"><use href="#i-book"/></svg>Comment utiliser Wassli</a>
           
           <a href="support.html"><svg class="i"><use href="#i-phone"/></svg>Assistance</a>
           <a href="#" data-off><svg class="i"><use href="#i-key"/></svg>Changer mon mot de passe</a>
@@ -91,7 +91,7 @@
           
           
           <form method="post" action="/logout/"><button type="submit"><svg class="i"><use href="#i-logout"/></svg>Se déconnecter</button></form>
-          <small class="menu-version">Jisr 1.0</small>
+          <small class="menu-version">Wassli 1.0</small>
         </div>
       </details>
     </div>
@@ -112,9 +112,9 @@
 <form method="post" class="stack-form">
   
   
-  <div class="pick" data-pick><div class="seg-pick" role="radiogroup" aria-label="Existing traveler ou new traveler">
-  <label><input type="radio" name="traveler_pick" value="old" data-pick-choice checked><span>Existing traveler</span></label>
-  <label><input type="radio" name="traveler_pick" value="new" data-pick-choice><span><svg class="i sm"><use href="#i-plus"/></svg>New traveler</span></label>
+  <div class="pick" data-pick><div class="seg-pick" role="radiogroup" aria-label="Voyageur existant ou nouveau voyageur">
+  <label><input type="radio" name="traveler_pick" value="old" data-pick-choice checked><span>Voyageur existant</span></label>
+  <label><input type="radio" name="traveler_pick" value="new" data-pick-choice><span><svg class="i sm"><use href="#i-plus"/></svg>Nouveau voyageur</span></label>
 </div>
 <div data-pick-pane="old">
   
@@ -124,23 +124,23 @@
     <select name="traveler" id="id_traveler">
   <option value="" selected>Choose a traveler…</option>
 
-  <option value="183">Asma Brahimi</option>
+  <option value="340">Asma Brahimi</option>
 
-  <option value="181">Asma Brahimi · 5★</option>
+  <option value="338">Asma Brahimi · 5★</option>
 
-  <option value="178">Karim Taleb · 5★</option>
+  <option value="335">Karim Taleb · 5★</option>
 
-  <option value="175">Karim Ziani · 3★</option>
+  <option value="332">Karim Ziani · 3★</option>
 
-  <option value="179">Meriem Bouzid · 5★</option>
+  <option value="336">Meriem Bouzid · 4★</option>
 
-  <option value="176">Nour Rahmani · 4★</option>
+  <option value="333">Nour Rahmani · 3★</option>
 
-  <option value="177">Samir Ouali · regular (no card) · 3★</option>
+  <option value="334">Samir Ouali · regular (no card) · 3★</option>
 
-  <option value="182">Sofiane Hamidi · 3★</option>
+  <option value="339">Sofiane Hamidi · 3★</option>
 
-  <option value="180">Yasmine Messaoudi · regular (no card) · 3★</option>
+  <option value="337">Yasmine Messaoudi · regular (no card) · 3★</option>
 
 </select>
     
@@ -262,7 +262,7 @@
   
   <label class="field">
     <span>Date de départ</span>
-    <input type="date" name="departure_date" value="2026-12-02" required id="id_departure_date">
+    <input type="date" name="departure_date" value="2026-12-26" required id="id_departure_date">
     
   </label>
   
@@ -272,7 +272,7 @@
   
   
   
-  <details class="more">
+  <details class="card-form">
     <summary>Taux &middot; 1 EUR = 285 DA = 7.75 CNY</summary>
   
   <label class="field">
@@ -298,9 +298,9 @@
   
   <datalist id="airlines"><option value="Air Algérie"><option value="Turkish Airlines"><option value="Qatar Airways"><option value="Saudia"><option value="EgyptAir"></datalist>
   <p class="help">Ensuite vous ajoutez les produits et fixez le prix voyageur de chacun (au kg ou à la pièce).</p>
-  <div class="bottom-bar"><button class="btn block" type="submit">Suivant : préparer les bagages &rarr;</button></div>
+  <div class="bottom-bar"><button class="btn block" type="submit">Ensuite : préparer les bagages</button></div>
 </form>
-<script id="tinfo" type="application/json">{"183": {"rating": null, "notes": "", "trips": 0, "lost": 0, "airline": "", "text": "Pas encore de note \u00b7 0 voyage"}, "181": {"rating": 5, "notes": "", "trips": 2, "lost": 0, "airline": "Qatar Airways", "text": "5\u2605 \u00b7 2 voyages"}, "178": {"rating": 5, "notes": "", "trips": 3, "lost": 0, "airline": "Qatar Airways", "text": "5\u2605 \u00b7 3 voyages"}, "175": {"rating": 3, "notes": "", "trips": 3, "lost": 3, "airline": "Qatar Airways", "text": "3\u2605 \u00b7 3 voyages \u00b7 produits perdus ou cass\u00e9s sur 3 voyages"}, "179": {"rating": 5, "notes": "", "trips": 1, "lost": 0, "airline": "Qatar Airways", "text": "5\u2605 \u00b7 1 voyage"}, "176": {"rating": 4, "notes": "", "trips": 6, "lost": 2, "airline": "Qatar Airways", "text": "4\u2605 \u00b7 6 voyages \u00b7 produits perdus ou cass\u00e9s sur 2 voyages"}, "177": {"rating": 3, "notes": "", "trips": 1, "lost": 1, "airline": "Turkish Airlines", "text": "3\u2605 \u00b7 1 voyage \u00b7 produits perdus ou cass\u00e9s sur 1 voyage"}, "182": {"rating": 3, "notes": "", "trips": 4, "lost": 3, "airline": "Qatar Airways", "text": "3\u2605 \u00b7 4 voyages \u00b7 produits perdus ou cass\u00e9s sur 3 voyages"}, "180": {"rating": 3, "notes": "", "trips": 7, "lost": 4, "airline": "Qatar Airways", "text": "3\u2605 \u00b7 7 voyages \u00b7 produits perdus ou cass\u00e9s sur 4 voyages"}}</script>
+<script id="tinfo" type="application/json">{"340": {"rating": null, "notes": "", "trips": 0, "lost": 0, "airline": "", "text": "Pas encore de note \u00b7 0 voyage"}, "338": {"rating": 5, "notes": "", "trips": 1, "lost": 0, "airline": "Turkish Airlines", "text": "5\u2605 \u00b7 1 voyage"}, "335": {"rating": 5, "notes": "", "trips": 2, "lost": 0, "airline": "Saudia", "text": "5\u2605 \u00b7 2 voyages"}, "332": {"rating": 3, "notes": "", "trips": 5, "lost": 2, "airline": "Saudia", "text": "3\u2605 \u00b7 5 voyages \u00b7 produits perdus ou cass\u00e9s sur 2 voyages"}, "336": {"rating": 4, "notes": "", "trips": 5, "lost": 1, "airline": "Qatar Airways", "text": "4\u2605 \u00b7 5 voyages \u00b7 produits perdus ou cass\u00e9s sur 1 voyage"}, "333": {"rating": 3, "notes": "", "trips": 4, "lost": 2, "airline": "Air Alg\u00e9rie", "text": "3\u2605 \u00b7 4 voyages \u00b7 produits perdus ou cass\u00e9s sur 2 voyages"}, "334": {"rating": 3, "notes": "", "trips": 6, "lost": 3, "airline": "Turkish Airlines", "text": "3\u2605 \u00b7 6 voyages \u00b7 produits perdus ou cass\u00e9s sur 3 voyages"}, "339": {"rating": 3, "notes": "", "trips": 1, "lost": 1, "airline": "Qatar Airways", "text": "3\u2605 \u00b7 1 voyage \u00b7 produits perdus ou cass\u00e9s sur 1 voyage"}, "337": {"rating": 3, "notes": "", "trips": 3, "lost": 1, "airline": "Qatar Airways", "text": "3\u2605 \u00b7 3 voyages \u00b7 produits perdus ou cass\u00e9s sur 1 voyage"}}</script>
 
 </main>
 

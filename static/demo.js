@@ -1,4 +1,4 @@
-// Jisr static demo (tools/static-demo): the screens work, nothing is saved. Forms and links that need the server
+// Wassli static demo (tools/static-demo): the screens work, nothing is saved. Forms and links that need the server
 // show a short message instead; the language menu opens the same page in the other language.
 (function () {
   var lang = (document.currentScript && document.currentScript.dataset.lang) || "fr";

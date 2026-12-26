@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0f1513" media="(prefers-color-scheme: dark)">
-<title>Comptage de caisse · Jisr</title>
+<title>Comptage de caisse · Wassli</title>
 <link rel="stylesheet" href="../static/core/app.css">
 <script>try{var t=localStorage.getItem("jisr-theme");if(t==="dark"||(t!=="light"&&matchMedia("(prefers-color-scheme: dark)").matches))document.documentElement.classList.add("dark")}catch(e){}</script>
 
@@ -54,7 +54,7 @@
 
 <header class="appbar">
   <div class="appbar-in">
-    <a class="brand" href="home.html"><span class="jisr-mark" aria-hidden="true"></span>Jisr</a>
+    <a class="brand" href="home.html"><span class="jisr-mark" aria-hidden="true"></span>Wassli</a>
     <span class="office">Bureau Démo</span>
     <nav class="topnav" aria-label="Main">
       <a href="home.html"><svg class="i"><use href="#i-home"/></svg>Accueil</a>
@@ -83,7 +83,7 @@
           <a href="office.html"><svg class="i"><use href="#i-settings"/></svg>Réglages du bureau</a>
           <a href="staff.html"><svg class="i"><use href="#i-users"/></svg>Équipe</a>
           <a href="trash.html"><svg class="i"><use href="#i-x"/></svg>Supprimés récemment</a>
-          <a href="guide.html"><svg class="i"><use href="#i-book"/></svg>Comment utiliser Jisr</a>
+          <a href="guide.html"><svg class="i"><use href="#i-book"/></svg>Comment utiliser Wassli</a>
           
           <a href="support.html"><svg class="i"><use href="#i-phone"/></svg>Assistance</a>
           <a href="#" data-off><svg class="i"><use href="#i-key"/></svg>Changer mon mot de passe</a>
@@ -91,7 +91,7 @@
           
           
           <form method="post" action="/logout/"><button type="submit"><svg class="i"><use href="#i-logout"/></svg>Se déconnecter</button></form>
-          <small class="menu-version">Jisr 1.0</small>
+          <small class="menu-version">Wassli 1.0</small>
         </div>
       </details>
     </div>
@@ -115,7 +115,7 @@
 
 <form method="post" class="stack-form card-form cash-form" id="count">
   <input type="hidden" name="currency" value="DA">
-  <div class="cash-expected"><span>Caisse selon le registre</span><strong>7,672,475 DA</strong></div>
+  <div class="cash-expected"><span>Caisse selon le registre</span><strong>6,928,601 DA</strong></div>
   <label class="field"><span>Caisse comptée (DA)</span><input name="counted" inputmode="decimal" autocomplete="off" required placeholder="0"></label>
   <label class="field"><span>Note <small>facultatif</small></span><input name="note" placeholder="ex. 2 000 DA rendus à un client"></label>
   <button class="btn block" type="submit">Enregistrer le comptage du jour</button>
@@ -124,14 +124,14 @@
 
 <section class="tight">
   <h2 id="day-summary-title">Résumé du jour pour le patron</h2>
-  <textarea id="day-summary" rows="7" readonly class="summary-box" aria-labelledby="day-summary-title">Jisr · mer 2 décembre 2026
+  <textarea id="day-summary" rows="7" readonly class="summary-box" aria-labelledby="day-summary-title">Wassli · sam 26 décembre 2026
 Caisse : pas encore comptée
-BaridiMob : 3,494,744 DA
-Reçu des clients : 0 DA (espèces 0 · BaridiMob 0)
-Remis : 12 colis · 11 clients
-Dépenses : 43,160 DA</textarea>
+BaridiMob : 6,223,293 DA
+Reçu des clients : 617,277 DA (espèces 617,277 · BaridiMob 0)
+Remis : 13 colis · 12 clients
+Voyageurs payés : 193,051 DA (2 voyages)</textarea>
   <div class="actions wrap">
-    <a class="btn small" href="https://wa.me/?text=Jisr%20%C2%B7%20mer%202%20d%C3%A9cembre%202026%0ACaisse%20%3A%20pas%20encore%20compt%C3%A9e%0ABaridiMob%20%3A%203%2C494%2C744%20DA%0ARe%C3%A7u%20des%20clients%20%3A%200%20DA%20%28esp%C3%A8ces%200%20%C2%B7%20BaridiMob%200%29%0ARemis%20%3A%2012%20colis%20%C2%B7%2011%20clients%0AD%C3%A9penses%20%3A%2043%2C160%20DA" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>Envoyer sur WhatsApp</a>
+    <a class="btn small" href="#" data-off target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>Envoyer sur WhatsApp</a>
     <button class="btn ghost small" type="button" data-copy="#day-summary" data-copied="Résumé copié."><svg class="i"><use href="#i-clipboard"/></svg>Copier</button>
   </div>
   <p class="help">Comptez d'abord la caisse : le résumé dira si elle correspond. WhatsApp demande à qui l'envoyer.</p>
